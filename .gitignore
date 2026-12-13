@@ -1,0 +1,57 @@
+# ===== macOS =====
+.DS_Store
+._*
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Virtual environments =====
+.venv/
+venv/
+env/
+.conda/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Secrets =====
+.env
+.env.*
+!.env.example
+
+# ===== Editors =====
+.vscode/
+.idea/
+
+# ===== Model / training artifacts =====
+checkpoints/
+outputs/
+runs/
+wandb/
+lightning_logs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# ===== Retrieval indexes / embedding caches =====
+*.faiss
+*.index
+*.npy
+*.npz
+cache/
+.cache/
+
+# ===== Excel temp files =====
+~$*.xlsx
+
+# ===== graphify =====
+graphify-out/
+
+# DATA/ is intentionally tracked
