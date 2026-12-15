@@ -54,4 +54,6 @@ cache/
 # ===== graphify =====
 graphify-out/
 
-# DATA/ is intentionally tracked
+
+*.csv
+*.parquet
