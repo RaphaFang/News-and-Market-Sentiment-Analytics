@@ -1,0 +1,90 @@
+chars 26046 wall 137.8
+prompt_tokens 9801 prompt_s 95.9 out_tokens 1165 out_s 41.8 load_s 0.0
+thinking_chars 0
+{
+ "profit_loss": {
+  "as_shown": "13.265.635",
+  "scale": "units",
+  "evidence": "Årets resultat | 13.265.635 | 2.176.579"
+ },
+ "equity": {
+  "as_shown": "45.581.781",
+  "scale": "units",
+  "evidence": "Egenkapital i alt | 45.581.781 | 32.801.358"
+ },
+ "total_assets": {
+  "as_shown": "82.369.151",
+  "scale": "units",
+  "evidence": "Aktiver i alt | 82.369.151 | 67.174.805"
+ },
+ "gross_profit": {
+  "as_shown": "2.518.934",
+  "scale": "units",
+  "evidence": "Bruttofortjeneste | 2.518.934 | 3.033.677"
+ },
+ "cash": {
+  "as_shown": "4.295.146",
+  "scale": "units",
+  "evidence": "4 | Likvide beholdninger | 4.295.146 | 4.350.470"
+ },
+ "short_term_liabilities": {
+  "as_shown": "4.986.142",
+  "scale": "units",
+  "evidence": "Kortfristede gældsforpligtelser i alt | 4.986.142 | 4.675.871"
+ },
+ "avg_employees": {
+  "status": "not_stated",
+  "value": null,
+  "evidence": null
+ },
+ "auditor_assistance": {
+  "value": "none",
+  "evidence": null
+ },
+ "going_concern_uncertainty": {
+  "value": "no",
+  "evidence": "Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2020 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2020 i overensstemmelse med årsregnskabsloven."
+ },
+ "assets_pledged": {
+  "value": "yes",
+  "evidence": "Til sikkerhed for gæld til realkreditinstitutter, 21.298 t.kr., er der givet pant i grunde og bygninger, hvis regnskabsmæssige værdi pr. 31. december 2020 udgør 76.920 t.kr."
+ },
+ "pledge_amounts": [
+  {
+   "as_shown": "76.920",
+   "scale": "thousands",
+   "evidence": "Til sikkerhed for gæld til realkreditinstitutter, 21.298 t.kr., er der givet pant i grunde og bygninger, hvis regnskabsmæssige værdi pr. 31. december 2020 udgør 76.920 t.kr."
+  },
+  {
+   "as_shown": "13.595",
+   "scale": "thousands",
+   "evidence": "Selskabet har deponeret ejerpantebreve på i alt 13.595 t.kr. til sikkerhed for bankgæld."
+  }
+ ],
+ "lease_obligation": {
+  "value": "no",
+  "evidence": null
+ },
+ "annual_lease_amount": {
+  "as_shown": null,
+  "scale": null,
+  "evidence": null
+ },
+ "operating_status": {
+  "value": "active",
+  "evidence": "J. Halds Gaard A/S ejer og administrerer ejendomme, der alle er udlejet til beboelse samt enkelte erhvervslejemål."
+ },
+ "funding_dependency": [
+  {
+   "item": "none_mentioned",
+   "evidence": null
+  }
+ ],
+ "risk_factors": [
+  {
+   "item": "none_mentioned",
+   "evidence": null
+  }
+ ],
+ "outlook": {
+  "value": "positive",

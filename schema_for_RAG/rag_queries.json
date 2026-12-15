@@ -1,0 +1,22 @@
+{
+  "instruct": "Given a question about a Danish company's annual report, retrieve the passage that answers it",
+  "queries": {
+    "profit_loss": "Årets resultat i resultatopgørelsen",
+    "equity": "Egenkapital i alt",
+    "total_assets": "Aktiver i alt (balancesum)",
+    "gross_profit": "Bruttofortjeneste eller bruttotab i resultatopgørelsen",
+    "cash": "Likvide beholdninger",
+    "short_term_liabilities": "Kortfristede gældsforpligtelser i alt",
+    "avg_employees": "Gennemsnitligt antal heltidsansatte i året",
+    "auditor_assistance": "Revisors erklæring: revisionspåtegning, udvidet gennemgang, review eller opstilling af årsregnskabet",
+    "going_concern_uncertainty": "Væsentlig usikkerhed om selskabets evne til at fortsætte driften",
+    "assets_pledged": "Pantsætning af aktiver og sikkerhedsstillelse for gæld, virksomhedspant",
+    "pledge_amounts": "Beløb for virksomhedspant og pant i aktiver stillet som sikkerhed",
+    "lease_obligation": "Leje- og leasingforpligtelser for lokaler, biler og udstyr",
+    "annual_lease_amount": "Årlig husleje eller leasingydelse",
+    "operating_status": "Virksomhedens væsentligste aktiviteter i året",
+    "funding_dependency": "Selskabets fortsatte drift afhænger af finansiering fra banken, ejeren eller moderselskabet eller af offentlig støtte",
+    "risk_factors": "Særlige risici: likviditet, efterspørgsel, kunder, omkostninger, nøglepersoner og lovgivning",
+    "outlook": "Forventet udvikling og forventninger til det kommende år"
+  }
+}

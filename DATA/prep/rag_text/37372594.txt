@@ -1,0 +1,233 @@
+ASEK A/S
+Otto Rosingvej 8, 3950 Aasiaat
+CVR-nr. 20 48 06 96
+Årsrapport
+1. april 2024 - 31. marts 2025
+Årsrapporten er fremlagt og godkendt på selskabets ordinære generalforsamling den 30. april 2025.
+Bjarne Skytte Jespersen
+Dirigent
+Indholdsfortegnelse
+Side
+Påtegninger
+Ledelsespåtegning | 1
+Revisors erklæring om opstilling af årsregnskab | 2
+Ledelsesberetning
+Selskabsoplysninger | 3
+Ledelsesberetning | 4
+Årsregnskab 1. april 2024 - 31. marts 2025
+Anvendt regnskabspraksis | 5
+Resultatopgørelse | 9
+Balance | 10
+Egenkapitalopgørelse | 12
+Noter | 13
+ASEK A/S · Årsrapport for 2024/25
+Ledelsespåtegning
+Bestyrelse og direktion har dags dato aflagt årsrapporten for regnskabsåret 1. april 2024 - 31. marts 2025
+for ASEK A/S.
+Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven.
+Vi anser den valgte regnskabspraksis for hensigtsmæssig, og efter vores opfattelse giver årsregnskabet et
+retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. marts 2025 samt af resulta-
+tet af selskabets aktiviteter for regnskabsåret 1. april 2024 - 31. marts 2025.
+Bestyrelse og direktion anser betingelserne for at undlade revision af årsregnskabet for 2024/25 for op
+fyldt.
+Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, som be-
+retningen omhandler.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Aasiaat, den 30. april 2025
+Direktion
+Bjarne Skytte Jespersen
+Bestyrelse
+Paninnguak Alaufesen | Bjarne Skytte Jespersen | Pauline Alaufesen Jespersen
+Revisors erklæring om opstilling af årsregnskab
+Til kapitalejerne i ASEK A/S
+Vi har opstillet årsregnskabet for ASEK A/S for regnskabsåret 1. april 2024 - 31. marts 2025 på grundlag
+af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.
+Årsregnskabet omfatter anvendt regnskabspraksis, resultatopgørelse, balance, egenkapitalopgørelse og
+noter.
+Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplys-
+ninger.
+Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet
+i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og
+International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske
+adfærd (IESBA Code), herunder principper om integritet, objektivitet, professionel kompetence og fornø-
+den omhu.
+Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillingen
+af årsregnskabet, er Deres ansvar.
+Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi
+ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til
+brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvor-
+vidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+Nykøbing Mors, den 30. april 2025
+RSM Danmark
+Statsautoriseret Revisionspartnerselskab
+CVR-nr. 25 49 21 45
+Flemming Hansen
+statsautoriseret revisor
+mne32244
+Selskabsoplysninger
+Selskabet | ASEK A/S
+Otto Rosingvej 8
+3950 Aasiaat
+CVR-nr.: | 20 48 06 96
+Regnskabsår: | 1. april - 31. marts
+Bestyrelse | Paninnguak Alaufesen
+Bjarne Skytte Jespersen
+Pauline Alaufesen Jespersen
+Direktion | Bjarne Skytte Jespersen
+Revisor | RSM Danmark Statsautoriseret Revisionspartnerselskab
+Limfjordsvej 42
+7900 Nykøbing Mors
+Ledelsesberetning
+Selskabets væsentligste aktiviteter
+Selskabets aktivitet har i lighed med tidligere år bestået i udlejning af ejendomme.
+Usikkerhed ved indregning eller måling
+Der har ikke været usikkerhed ved indregning og måling.
+Væsentlige ændringer i virksomhedens aktiviteter og økonomiske forhold
+Der har ikke været væsentlige ændringer i aktiviteter og økonomiske forhold.
+Årets bruttofortjeneste udgør 584.182 mod -145.437 sidste år. Det ordinære resultat efter skat udgør
+528.214 mod -69.055 sidste år. Udviklingen skal sammenholdes med, at selskabet i årsrapporten for
+2023/24 forventede en bruttofortjeneste for 2024/25 i niveauet og et ordinært resultat efter skat på Le-
+delsen anser årets resultat for tilfredsstillende.
+Regnskabsåret har været præget af...
+Selskabets likvider er i 2024/25 steget med 797.196, nemlig fra 1.036.782 til 1.833.978
+Begivenheder efter regnskabsårets udløb
+Der er ikke efter statusdagen indtruffet forhold som har indflydelse på den aflagte årsrapport.
+Anvendt regnskabspraksis
+Årsrapporten for ASEK A/S er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for en
+klasse B-virksomhed.
+Generelt om indregning og måling
+I resultatopgørelsen indregnes indtægter i takt med, at de indtjenes. Herunder indregnes værdiregulerin-
+[...]
+Resultatopgørelsen
+Bruttofortjeneste
+Bruttofortjeneste indeholder nettoomsætning, ændring i lagre af færdigvarer og varer under fremstilling,
+arbejde udført for egen regning og opført under aktiver, andre driftsindtægter samt eksterne omkostnin
+ger.
+Selskabet har som fortolkningsbidrag for indregning af nettoomsætning valgt IAS 11 og IAS 18.
+Nettoomsætning indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet
+sted inden årets udgang, og såfremt indtægten kan opgøres pålideligt og forventes modtaget. Nettoomsæt-
+ningen måles til dagsværdien af det aftalte vederlag eksklusive moms og afgifter og med fradrag af rabat-
+ter i forbindelse med salget.
+Andre driftsindtægter indeholder regnskabsposter af sekundær karakter i forhold til virksomhedens ho-
+vedaktiviteter, herunder driftstabs- og konflikterstatninger samt modtagne lønrefusioner. Erstatninger
+indregnes, når det er overvejende sandsynligt, at virksomheden vil modtage erstatningen.
+[...]
+Anvendt regnskabspraksis
+Periodeafgrænsningsposter
+Periodeafgrænsningsposter, som er indregnet under aktiver, omfatter afholdte omkostninger vedrørende
+efterfølgende regnskabsår.
+Likvide beholdninger
+Likvide beholdninger omfatter indeståender i pengeinstitutter og kontantbeholdninger.
+Egenkapital
+Udbytte
+Udbytte, som forventes udbetalt for året, vises som en særskilt post under egenkapitalen.
+Selskabsskat og udskudt skat
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets
+skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster og for betalte aconto-
+skatter.
+Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellem regn-
+skabsmæssig og skattemæssig værdi af aktiver og forpligtelser opgjort på grundlag af den planlagte an-
+vendelse af aktivet henholdsvis afvikling af forpligtelsen. Udskudt skat måles til nettorealisationsværdi.
+[...]
+elle udskudte nettoskatteaktiver måles til nettorealisationsværdi.
+Gældsforpligtelser
+Øvrige gældsforpligtelser, som omfatter gæld til leverandører, tilknyttede virksomheder samt anden gæld,
+måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+Resultatopgørelse 1. april - 31. marts
+Note | 2024/25 | 2023/24
+Bruttofortjeneste | 584.182 | -145.437
+1 | Personaleomkostninger | -123.220 | -130.920
+Af- og nedskrivninger af materielle anlægsaktiver | -23.607 | 206.510
+Driftsresultat | 437.355 | -69.847
+Andre finansielle indtægter | 194.778 | 17.089
+2 | Øvrige finansielle omkostninger | -18.485 | -25.931
+Resultat før skat | 613.648 | -78.689
+3 | Skat af årets resultat | -85.434 | 9.634
+Ordinært resultat efter skat | 528.214 | -69.055
+Årets resultat | 528.214 | -69.055
+Forslag til resultatdisponering:
+Udbytte for regnskabsåret | 574.952 | 0
+Disponeret fra overført resultat | -46.738 | -69.055
+Disponeret i alt | 528.214 | -69.055
+Balance 31. marts
+Aktiver
+Note | 2025 | 2024
+Anlægsaktiver
+4 | Grunde og bygninger | 4.567.056 | 4.773.663
+Materielle anlægsaktiver i alt | 4.567.056 | 4.773.663
+Anlægsaktiver i alt | 4.567.056 | 4.773.663
+Omsætningsaktiver
+Tilgodehavender fra salg og tjenesteydelser | 35.973 | 35.973
+Tilgodehavende selskabsskat | 0 | 5.300
+Andre tilgodehavender | 17.300 | 12.000
+Tilgodehavender i alt | 53.273 | 53.273
+Likvide beholdninger | 1.833.978 | 1.036.782
+Omsætningsaktiver i alt | 1.887.251 | 1.090.055
+Aktiver i alt | 6.454.307 | 5.863.718
+Balance 31. marts
+Passiver
+Note | 2025 | 2024
+Egenkapital
+Virksomhedskapital | 500.000 | 500.000
+Overført resultat | 4.425.221 | 4.471.959
+Foreslået udbytte for regnskabsåret | 574.952 | 0
+Egenkapital i alt | 5.500.173 | 4.971.959
+Hensatte forpligtelser
+6 | Hensættelser til udskudt skat | 170.868 | 85.434
+Hensatte forpligtelser i alt | 170.868 | 85.434
+Gældsforpligtelser
+Leverandører af varer og tjenesteydelser | 30.000 | 30.000
+Anden gæld | 753.266 | 776.325
+Kortfristede gældsforpligtelser i alt | 783.266 | 806.325
+Gældsforpligtelser i alt | 783.266 | 806.325
+Passiver i alt | 6.454.307 | 5.863.718
+Egenkapitalopgørelse
+Foreslået udbyt-
+Virksomhedska- | Overført resul- te for regnskabs-
+pital | tat | året | I alt
+Egenkapital 1. april 2023 | 500.000 | 4.541.014 | 164.000 | 5.205.014
+Udloddet udbytte | 0 | 0 | -164.000 | -164.000
+Årets overførte overskud eller
+underskud | 0 | -69.055 | 0 | -69.055
+Egenkapital 1. april 2024 | 500.000 | 4.471.959 | 0 | 4.971.959
+Årets overførte overskud eller
+underskud | 0 | -46.738 | 574.952 | 528.214
+500.000 | 4.425.221 | 574.952 | 5.500.173
+Noter
+2024/25 | 2023/24
+1. | Personaleomkostninger
+Lønninger og gager | 120.000 | 120.000
+Pensioner | 1.600 | 9.600
+Personaleomkostninger i øvrigt | 1.620 | 1.320
+123.220 | 130.920
+Gennemsnitligt antal beskæftigede medarbejdere | 1 | 1
+2. | Øvrige finansielle omkostninger
+Andre finansielle omkostninger | 18.485 | 25.931
+18.485 | 25.931
+3. | Skat af årets resultat
+Årets regulering af udskudt skat | 85.434 | -9.634
+85.434 | -9.634
+4. | Grunde og bygninger
+Kostpris 1. april 2024 | 5.898.110 | 5.898.110
+Afgang i årets løb | -433.000 | 0
+Kostpris 31. marts 2025 | 5.465.110 | 5.898.110
+Af- og nedskrivninger 1. april 2024 | -1.124.447 | -1.110.290
+Årets af-/nedskrivninger | -23.607 | -14.157
+Af-/nedskrivninger, afhændede aktiver | 250.000 | 0
+Af- og nedskrivninger 31. marts 2025 | -898.054 | -1.124.447
+Regnskabsmæssig værdi 31. marts 2025 | 4.567.056 | 4.773.663
+Noter
+31/3 2025 | 31/3 2024
+5. | Andre anlæg, driftsmateriel og inventar
+Kostpris 1. april 2024 | 58.923 | 518.923
+Afgang i årets løb | 0 | -460.000
+Kostpris 31. marts 2025 | 58.923 | 58.923
+Af- og nedskrivninger 1. april 2024 | -58.923 | -414.590
+Årets af-/nedskrivninger | 0 | -62.000
+Af-/nedskrivninger, afhændede aktiver | 0 | 417.667
+Af- og nedskrivninger 31. marts 2025 | -58.923 | -58.923
+Regnskabsmæssig værdi 31. marts 2025 | 0 | 0
+6. | Hensættelser til udskudt skat
+Hensættelser til udskudt skat 1. april 2024 | 85.434 | 95.068
+Udskudt skat af årets resultat | 85.434 | -9.634
+170.868 | 85.434

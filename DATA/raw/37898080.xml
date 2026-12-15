@@ -1,0 +1,859 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:ixt2="http://www.xbrl.org/inlineXBRL/transformation/2011-07-31"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20231001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByFunctionIncludingManagementsReviewStatisticsAndTax20231001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="D0">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="D5">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+                <cmn:auditorIdentifier>auditor_1</cmn:auditorIdentifier>
+              </xbrldi:typedMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D6">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+                <cmn:auditorIdentifier>auditor_2</cmn:auditorIdentifier>
+              </xbrldi:typedMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D1">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+                <cmn:memberOfBoardIdentifier>memberOfBoardIdentifier_1</cmn:memberOfBoardIdentifier>
+              </xbrldi:typedMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D2">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+                <cmn:memberOfBoardIdentifier>memberOfBoardIdentifier_1</cmn:memberOfBoardIdentifier>
+              </xbrldi:typedMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D3">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+                <cmn:memberOfBoardIdentifier>memberOfBoardIdentifier_2</cmn:memberOfBoardIdentifier>
+              </xbrldi:typedMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D4">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+                <cmn:memberOfBoardIdentifier>memberOfBoardIdentifier_3</cmn:memberOfBoardIdentifier>
+              </xbrldi:typedMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D7">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2023-01-01</xbrli:startDate>
+              <xbrli:endDate>2023-12-31</xbrli:endDate>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="D8">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2022-01-01</xbrli:startDate>
+              <xbrli:endDate>2022-12-31</xbrli:endDate>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="D9">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2021-07-01</xbrli:startDate>
+              <xbrli:endDate>2021-12-31</xbrli:endDate>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="D10">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2020-07-01</xbrli:startDate>
+              <xbrli:endDate>2021-06-30</xbrli:endDate>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="I0">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="I1">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="I2">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2022-12-31</xbrli:instant>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="I3">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2021-12-31</xbrli:instant>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="I4">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2021-06-30</xbrli:instant>
+            </xbrli:period>
+          </xbrli:context>
+   <xbrli:context id="I5">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I6">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I7">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D11">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D12">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D13">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I8">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I9">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I10">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I11">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:LandAndBuildingsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I12">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:FixturesFittingsToolsAndEquipmentMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I13">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:PlanesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I14">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:LandAndBuildingsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I15">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:FixturesFittingsToolsAndEquipmentMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I16">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:PlanesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D14">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:LandAndBuildingsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D15">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:FixturesFittingsToolsAndEquipmentMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D16">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:PlanesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I17">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:LandAndBuildingsMember</xbrldi:explicitMember>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLeasingDimension">fsa:LeasedAssetsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I18">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:FixturesFittingsToolsAndEquipmentMember</xbrldi:explicitMember>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLeasingDimension">fsa:LeasedAssetsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I19">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:PlanesMember</xbrldi:explicitMember>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLeasingDimension">fsa:LeasedAssetsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I20">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInGroupEnterprisesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="D17">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:startDate>2024-01-01</xbrli:startDate>
+              <xbrli:endDate>2024-12-31</xbrli:endDate>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInGroupEnterprisesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I21">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInGroupEnterprisesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I22">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:LongtermTaxPayablesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I23">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:LongtermTaxPayablesMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I24">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:LongtermLeaseCommitmentsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I25">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:LongtermLeaseCommitmentsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I26">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2024-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:DepositsLongtermLiabilitiesOtherThanProvisionsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:context id="I27">
+            <xbrli:entity>
+              <xbrli:identifier scheme="http://www.dcca.dk/cvr">19398994</xbrli:identifier>
+            </xbrli:entity>
+            <xbrli:period>
+              <xbrli:instant>2023-12-31</xbrli:instant>
+            </xbrli:period>
+            <xbrli:scenario>
+              <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:DepositsLongtermLiabilitiesOtherThanProvisionsMember</xbrldi:explicitMember>
+            </xbrli:scenario>
+          </xbrli:context>
+   <xbrli:unit id="U-iso4217-USD">
+            <xbrli:measure>iso4217:USD</xbrli:measure>
+          </xbrli:unit>
+   <xbrli:unit id="U-pure">
+            <xbrli:measure>pure</xbrli:measure>
+          </xbrli:unit>
+   <gsd:InformationOnTypeOfSubmittedReport contextRef="D0">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+   <gsd:ReportingPeriodStartDate contextRef="D0">2024-01-01</gsd:ReportingPeriodStartDate>
+   <gsd:PrecedingReportingPeriodStartDate contextRef="D0">2023-01-01</gsd:PrecedingReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="D0">2024-12-31</gsd:ReportingPeriodEndDate>
+   <gsd:PredingReportingPeriodEndDate contextRef="D0">2023-12-31</gsd:PredingReportingPeriodEndDate>
+   <sob:PlaceOfSignatureOfStatement contextRef="D0">2025-06-30</sob:PlaceOfSignatureOfStatement>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="D0">19398994</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:DateOfGeneralMeeting contextRef="D0">2025-06-30</gsd:DateOfGeneralMeeting>
+   <gsd:DateOfFoundationOfReportingEntity contextRef="D0">1996-06-26</gsd:DateOfFoundationOfReportingEntity>
+   <fsa:ClassOfReportingEntity contextRef="D0">Reporting class C, medium-size enterprise</fsa:ClassOfReportingEntity>
+   <gsd:NameOfSubmittingEnterprise contextRef="D0">KPMG</gsd:NameOfSubmittingEnterprise>
+   <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="D0">7000 Fredericia</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="D0">Vesterballevej 27, 2</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="D0">25578198</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+   <cmn:TypeOfAuditorAssistance contextRef="D0" xml:lang="en">Auditor's report on audited financial statements</cmn:TypeOfAuditorAssistance>
+   <arr:SignatureOfAuditorsPlace contextRef="D0">Fredericia</arr:SignatureOfAuditorsPlace>
+   <arr:SignatureOfAuditorsDate contextRef="D0">2025-06-30</arr:SignatureOfAuditorsDate>
+   <cmn:NameOfAuditFirm contextRef="D5">KPMG</cmn:NameOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="D5">25578198</cmn:IdentificationNumberCvrOfAuditFirm>
+   <gsd:AddressOfAuditorStreetName contextRef="D5">Vesterballevej</gsd:AddressOfAuditorStreetName>
+   <gsd:AddressOfAuditorStreetBuildingIdentifier contextRef="D5">27, 2</gsd:AddressOfAuditorStreetBuildingIdentifier>
+   <gsd:AddressOfAuditorPostCodeIdentifier contextRef="D5">7000</gsd:AddressOfAuditorPostCodeIdentifier>
+   <cmn:NameOfAuditFirm contextRef="D6">KPMG</cmn:NameOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="D6">25578198</cmn:IdentificationNumberCvrOfAuditFirm>
+   <gsd:AddressOfAuditorStreetName contextRef="D6">Vesterballevej</gsd:AddressOfAuditorStreetName>
+   <gsd:AddressOfAuditorStreetBuildingIdentifier contextRef="D6">27, 2</gsd:AddressOfAuditorStreetBuildingIdentifier>
+   <gsd:AddressOfAuditorPostCodeIdentifier contextRef="D6">7000</gsd:AddressOfAuditorPostCodeIdentifier>
+   <fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="D0">true</fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod>
+   <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="D0">Bitten Korntved Koch</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <sob:IdentificationOfApprovedAnnualReport contextRef="D0" xml:lang="en">The Board of Directors and the Executive Board have today discussed and approved the annual report for NORDIC AVIATION CAPITAL A/S for the financial year 1 January - 31 December 2024.</sob:IdentificationOfApprovedAnnualReport>
+   <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="D0" xml:lang="en">The annual report has been prepared in accordance with the Danish Financial Statements Act.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+   <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="D0" xml:lang="en">In our opinion, the financial statements give a true and fair view of the Company's assets, liabilities and financial position at 31 December 2024 and of the results of the Company's operations  for the financial year 1 January - 31 December 2024.Further, in our opinion, the Management's review gives a fair review of the development in the Company's activities and financial matters, of the results for the year and of the Company's financial position.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+   <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="D0" xml:lang="en">We recommend that the annual report be approved at the annual general meeting.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="D1">Lyn Marie Cheung</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="D1" xml:lang="en">Director</cmn:TitleOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="D2">Thomas Buskop</cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <cmn:TitleOfMemberOfSupervisoryBoard contextRef="D2" xml:lang="en">Chairman</cmn:TitleOfMemberOfSupervisoryBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="D3">Lyn Marie Cheung</cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <cmn:TitleOfMemberOfSupervisoryBoard contextRef="D3" xml:lang="en"></cmn:TitleOfMemberOfSupervisoryBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="D4">Orla Elizabeth Gillen</cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <cmn:TitleOfMemberOfSupervisoryBoard contextRef="D4" xml:lang="en"></cmn:TitleOfMemberOfSupervisoryBoard>
+   <arr:IndependentAuditorsReportsAudit contextRef="D0" xml:lang="en">Independent auditor's report</arr:IndependentAuditorsReportsAudit>
+   <arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements contextRef="D0" xml:lang="en">To the shareholder of NORDIC AVIATION CAPITAL A/S</arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements>
+   <arr:TypeOfModifiedOpinionOnAuditedFinancialStatements contextRef="D0" xml:lang="en">Opinion</arr:TypeOfModifiedOpinionOnAuditedFinancialStatements>
+   <arr:OpinionOnAuditedFinancialStatements contextRef="D0" xml:lang="en">We have audited the financial statements of NORDIC AVIATION CAPITAL A/S for the financial year 1 January - 31 December 2024, comprising income statement, balance sheet, statement of changes in equity and notes, including accounting policies. The financial statements are prepared in accordance with the Danish Financial Statements Act. In our opinion, the financial statements give a true and fair view of the Company's assets, liabilities and financial position at 31 December 2024 and of the results of the Company's operations  for the financial year 1 January - 31 December 2024 in accordance with the Danish Financial Statements Act.</arr:OpinionOnAuditedFinancialStatements>
+   <arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements contextRef="D0" xml:lang="en">Basis for Opinion</arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements>
+   <arr:DescriptionOfQualificationsOfAuditedFinancialStatements contextRef="D0" xml:lang="en">We conducted our audit in accordance with International Standards on Auditing (ISAs) and the additional requirements applicable in Denmark. Our responsibilities under those standards and requirements are further described in the "Auditor's responsibilities for the audit of the financial statements" section of our report.We are independent of the Company in accordance with the International Ethics Standards Board for Accountants' International Code of Ethics for Professional Accountants (IESBA Code) and the additional ethical requirements applicable in Denmark, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the IESBA Code. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion.</arr:DescriptionOfQualificationsOfAuditedFinancialStatements>
+   <arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements contextRef="D0" xml:lang="en">Management's responsibility for the financial statementsManagement is responsible for the preparation of financial statements that give a true and fair view in accordance with the Danish Financial Statements Act and for such internal control that Management determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements, Management is responsible for assessing the Company's ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting in preparing the financial statements unless Management either intends to liquidate the Company or to cease operations, or has no realistic alternative but to do so.</arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements>
+   <arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed contextRef="D0" xml:lang="en">Auditor's responsibilities for the audit of the financial statementsOur objectives are to obtain reasonable assurance as to whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an auditor's report that includes our opinion. Reasonable assurance is a high level of assurance but is not a guarantee that an audit conducted in accordance with ISAs and the additional requirements in Denmark will always detect a material misstatement when it exists. Misstatements may arise from fraud or error and are considered material if, individually or in the aggregate, they could reasonably be expected to influence the economic decisions of financial statement users made on the basis of these financial statements.As part of an audit conducted in accordance with ISAs and the additional requirements applicable in Denmark, we exercise professional judgement and maintain professional scepticism throughout the audit. We alsoidentify and assess the risks of material misstatement of the company financial statements, whether due to fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error as fraud may involve collusion, forgery, intentional omissions, misrepresentations or the override of internal control.obtain an understanding of internal control relevant to the audit in order to design audit procedures that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness of the Company's internal control.evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates and related disclosures made by Management.conclude on the appropriateness of Management's use of the going concern basis of accounting in preparing the financial statements and, based on the audit evidence obtained, whether a material uncertainty exists related to events or conditions that may cast significant doubt on the Company's ability to continue as a going concern. If we conclude that a material uncertainty exists, we are required to draw attention in our auditor's report to the related disclosures in the financial statements or, if such disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence obtained up to the date of our auditor's report. However, future events or conditions may cause the Company to cease to continue as a going concern.evaluate the overall presentation, structure and contents of the financial statements, including the disclosures, and whether the financial statements represent the underlying transactions and events in a manner that gives a true and fair view.We communicate with those charged with governance regarding, among other matters, the planned scope and timing of the audit and significant audit findings, including any significant deficiencies in internal control that we identify during our audit.</arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed>
+   <arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements contextRef="D0" xml:lang="en">Statement on the Management's reviewManagement is responsible for the Management's review.Our opinion on the financial statements does not cover the Management's review, and we do not express any form of assurance conclusion thereon.In connection with our audit of the financial statements, our responsibility is to read the Management's review and, in doing so, consider whether the Management's review is materially inconsistent with the financial statements or our knowledge obtained during the audit, or otherwise appears to be materially misstated.Moreover, it is our responsibility to consider whether the Management's review provides the information required under the Danish Financial Statements Act. Based on the work we have performed, we conclude that the Management's review is in accordance with the financial statements and has been prepared in accordance with the requirements of the Danish Financial Statement Act. We did not identify any material misstatement of the Management's review.</arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements>
+   <cmn:NameAndSurnameOfAuditor contextRef="D5">Nikolaj Møller Hansen</cmn:NameAndSurnameOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="D5">mne33220</cmn:IdentificationNumberOfAuditor>
+   <cmn:NameAndSurnameOfAuditor contextRef="D6">Michael Lund Siegumfeldt</cmn:NameAndSurnameOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="D6">mne28662</cmn:IdentificationNumberOfAuditor>
+   <gsd:NameOfReportingEntity contextRef="D0">NORDIC AVIATION CAPITAL A/S</gsd:NameOfReportingEntity>
+   <gsd:AddressOfReportingEntityStreetName contextRef="D0">Orla Lehmannsgade </gsd:AddressOfReportingEntityStreetName>
+   <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="D0">1, 4.</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="D0">DK-7100  </gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="D0">Vejle</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:TelephoneNumberOfReportingEntity contextRef="D0">76 51 12 00</gsd:TelephoneNumberOfReportingEntity>
+   <gsd:RegisteredOfficeOfReportingEntity contextRef="D0">Vejle</gsd:RegisteredOfficeOfReportingEntity>
+   <fsa:Revenue contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">3340000</fsa:Revenue>
+   <fsa:Revenue contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">11677000</fsa:Revenue>
+   <fsa:Revenue contextRef="D8" decimals="-3" unitRef="U-iso4217-USD">21088000</fsa:Revenue>
+   <fsa:Revenue contextRef="D9" decimals="-3" unitRef="U-iso4217-USD">19756000</fsa:Revenue>
+   <fsa:Revenue contextRef="D10" decimals="-3" unitRef="U-iso4217-USD">34352000</fsa:Revenue>
+   <fsa:GrossProfitLoss contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-382000</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">5859000</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="D8" decimals="-3" unitRef="U-iso4217-USD">-2827000</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="D9" decimals="-3" unitRef="U-iso4217-USD">-12361000</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="D10" decimals="-3" unitRef="U-iso4217-USD">11010000</fsa:GrossProfitLoss>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-3877000</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">821000</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="D8" decimals="-3" unitRef="U-iso4217-USD">75813000</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="D9" decimals="-3" unitRef="U-iso4217-USD">-104372000</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="D10" decimals="-3" unitRef="U-iso4217-USD">-6535000</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ResultsFromNetFinancials contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-276560000</fsa:ResultsFromNetFinancials>
+   <fsa:ResultsFromNetFinancials contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">18275000</fsa:ResultsFromNetFinancials>
+   <fsa:ResultsFromNetFinancials contextRef="D8" decimals="-3" unitRef="U-iso4217-USD">29429000</fsa:ResultsFromNetFinancials>
+   <fsa:ResultsFromNetFinancials contextRef="D9" decimals="-3" unitRef="U-iso4217-USD">1280000</fsa:ResultsFromNetFinancials>
+   <fsa:ResultsFromNetFinancials contextRef="D10" decimals="-3" unitRef="U-iso4217-USD">-13452000</fsa:ResultsFromNetFinancials>
+   <fsa:ProfitLoss contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-264557000</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">14467000</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D8" decimals="-3" unitRef="U-iso4217-USD">111217000</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D9" decimals="-3" unitRef="U-iso4217-USD">-101636000</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D10" decimals="-3" unitRef="U-iso4217-USD">-39879000</fsa:ProfitLoss>
+   <fsa:Assets contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">156386000</fsa:Assets>
+   <fsa:Assets contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">467169000</fsa:Assets>
+   <fsa:Assets contextRef="I2" decimals="-3" unitRef="U-iso4217-USD">469675000</fsa:Assets>
+   <fsa:Assets contextRef="I3" decimals="-3" unitRef="U-iso4217-USD">405393000</fsa:Assets>
+   <fsa:Assets contextRef="I4" decimals="-3" unitRef="U-iso4217-USD">512681000</fsa:Assets>
+   <fsa:InvestmentInPropertyPlantAndEquipment contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">0</fsa:InvestmentInPropertyPlantAndEquipment>
+   <fsa:InvestmentInPropertyPlantAndEquipment contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">520000</fsa:InvestmentInPropertyPlantAndEquipment>
+   <fsa:InvestmentInPropertyPlantAndEquipment contextRef="D8" decimals="-3" unitRef="U-iso4217-USD">923000</fsa:InvestmentInPropertyPlantAndEquipment>
+   <fsa:InvestmentInPropertyPlantAndEquipment contextRef="D9" decimals="-3" unitRef="U-iso4217-USD">0</fsa:InvestmentInPropertyPlantAndEquipment>
+   <fsa:InvestmentInPropertyPlantAndEquipment contextRef="D10" decimals="-3" unitRef="U-iso4217-USD">20386000</fsa:InvestmentInPropertyPlantAndEquipment>
+   <fsa:Equity contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">148086000</fsa:Equity>
+   <fsa:Equity contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">412643000</fsa:Equity>
+   <fsa:Equity contextRef="I2" decimals="-3" unitRef="U-iso4217-USD">398176000</fsa:Equity>
+   <fsa:Equity contextRef="I3" decimals="-3" unitRef="U-iso4217-USD">286959000</fsa:Equity>
+   <fsa:Equity contextRef="I4" decimals="-3" unitRef="U-iso4217-USD">388595000</fsa:Equity>
+   <mrv:EquityRatio contextRef="D0" decimals="-3" unitRef="U-pure">-944</mrv:EquityRatio>
+   <mrv:EquityRatio contextRef="D7" decimals="-3" unitRef="U-pure">36</mrv:EquityRatio>
+   <mrv:EquityRatio contextRef="D8" decimals="-3" unitRef="U-pure">324</mrv:EquityRatio>
+   <mrv:EquityRatio contextRef="D9" decimals="-3" unitRef="U-pure">-302</mrv:EquityRatio>
+   <mrv:EquityRatio contextRef="D10" decimals="-3" unitRef="U-pure">98</mrv:EquityRatio>
+   <mrv:SolvencyRatio contextRef="D0" decimals="-3" unitRef="U-pure">947</mrv:SolvencyRatio>
+   <mrv:SolvencyRatio contextRef="D7" decimals="-3" unitRef="U-pure">883</mrv:SolvencyRatio>
+   <mrv:SolvencyRatio contextRef="D8" decimals="-3" unitRef="U-pure">848</mrv:SolvencyRatio>
+   <mrv:SolvencyRatio contextRef="D9" decimals="-3" unitRef="U-pure">709</mrv:SolvencyRatio>
+   <mrv:SolvencyRatio contextRef="D10" decimals="-3" unitRef="U-pure">758</mrv:SolvencyRatio>
+   <fsa:AverageNumberOfEmployees contextRef="D0" decimals="-3" unitRef="U-pure">7000</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="D7" decimals="-3" unitRef="U-pure">20000</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="D8" decimals="-3" unitRef="U-pure">50000</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="D9" decimals="-3" unitRef="U-pure">75000</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="D10" decimals="-3" unitRef="U-pure">83000</fsa:AverageNumberOfEmployees>
+   <mrv:InformationOnCalculationOfKeyFiguresAndFinancialRatios contextRef="D0">The financial ratios have been calculated as follows:Return on equityProfit/loss after tax x 100 / Average equitySolvency ratioEquity at year end x 100 / Total equity and liabilities at year end</mrv:InformationOnCalculationOfKeyFiguresAndFinancialRatios>
+   <mrv:DescriptionOfPrimaryActivitiesOfEntity contextRef="D0" xml:lang="en"> Principal activities                                   Nordic Aviation Capital A/S' (the Company) activities consist of providing shared services to the other members of the Group. The services are primarily investing, technical and financial services
+
+                  Additionally, the Company has an aircraft on lease with an external customer. In consideration of the volume of transactions with other group members, this Management's review includes group considerations. Accordingly, the sections below include company information as well as commentary from Nordic Aviation Capital DAC’s annual report for the 2024 financial year (‘Consolidated financial statements’). 
+
+                  The Company’s activities are predominantly denominated in USD, and this is the Company's functional currency. The financial statements are presented in USD.</mrv:DescriptionOfPrimaryActivitiesOfEntity>
+   <mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs contextRef="D0" xml:lang="en"> Development in activities and financial position  Loss for the year (including comparison with forecasts previously announced)                                   The Company's income statement for 2024 shows a loss of USD 264,557 thousand as against a profit of USD 14,467 thousand in 2023. Equity in the Company's balance sheet at 31 December 2024 stood at USD 148,086 thousand as against USD 412,643 thousand at 31 December 2023.                                  ● Revenue for the financial year 2024 shows a 45% decrease compared to the financial year 2023.                                  ● Production costs -The past financial year for the Company was characterised by a significant decrease in aircraft handling costs compared to previous years.                                  ● Administrative expenses show a negative variance of USD 1.5m. This results from a reduction in staff costs due to staff decrease.                                  ● Income from equity investments in group entities shows a net negative variance of USD 287.5m., which consists of a dividend of USD 10.2m and an impairment of USD 298.7m. This results from management assessing the carrying values of the investment in subsidiaries in the AOEs created by the capital contributions. This resulted in an impairment being recognized in the P&amp;L.</mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs>
+   <mrv:DescriptionOfExpectedDevelopment contextRef="D0" xml:lang="en"> Outlook                                   Financing                                  The Group’s business activities, together with factors likely to affect its future development, performance, and position, are set out above along with the financial position. In addition, note 20 to the consolidated financial statements includes the objectives, policies and processes for managing financial risks; details of financial instruments and hedging activities; and the exposure to credit risks and liquidity risks, to the extent these existed on 31 December 2024. The group financial statement is filled together with the annual report of Nordic Aviation Capital A/S.                                  The recovery in travel bodes well for a continued normal growth pattern in 2025.                                  While the macroeconomic outlook appears to be stabilizing, geopolitical tensions, including conflicts in Ukraine and the Middle East and ongoing disputes between China and the West, could further disrupt the aviation landscape. Careful review of exposure concentration and country risk will be crucial for mitigating risk.                                  During 2024, management assessed the carrying values of the investment in subsidiaries in the AOEs created by the capital contributions. This resulted in an impairment of US$298,7m being recognised in the P&amp;L.                                  For 2025, it is expected that results will be profitable in the range of 2%-4% of net revenue. Net revenues are expected to be in the range of USD 1-2 million. This is dependent on the mix of services required from the Group as a whole and the revenue generated from the aircraft on lease the guidance on outcome is difficult. In addition, the one-off gain from a tax case settlement in Q1 2024 will not be repeated.                                  Considering the going concern assessment made by NAC DAC and after having considered the adequacy of the Company’s operating cash flows and borrowing facilities, the Directors of the Company are satisfied that the financial statements are prepared on a going concern basis and that the Directors' plans for the business are realisable.</mrv:DescriptionOfExpectedDevelopment>
+   <mrv:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod contextRef="D0" xml:lang="en"> Events after the balance sheet date                                   On 7 May 2025, Dubai Aerospace Enterprise (DAE) Ltd (“DAE”), through one of its subsidiaries, acquired the shares of Nordic Aviation Capital DAC. As a result, the Company became a wholly owned subsidiary of DAE.                                  The Company will be merged with NAC Services Denmark A/S on June 30th, 2025, to continue the rationalisation and simplification of the group structure.</mrv:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod>
+   <fsa:Revenue contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">3340000</fsa:Revenue>
+   <fsa:Revenue contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">11677000</fsa:Revenue>
+   <fsa:CostOfProduction contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">3722000</fsa:CostOfProduction>
+   <fsa:CostOfProduction contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">5818000</fsa:CostOfProduction>
+   <fsa:GrossProfitLoss contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-382000</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">5859000</fsa:GrossProfitLoss>
+   <fsa:AdministrativeExpenses contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">3495000</fsa:AdministrativeExpenses>
+   <fsa:AdministrativeExpenses contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">5038000</fsa:AdministrativeExpenses>
+   <fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-3877000</fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments>
+   <fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">821000</fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments>
+   <fsa:IncomeFromInvestmentsInGroupEnterprises contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">0</fsa:IncomeFromInvestmentsInGroupEnterprises>
+   <fsa:IncomeFromInvestmentsInGroupEnterprises contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">4114000</fsa:IncomeFromInvestmentsInGroupEnterprises>
+   <fsa:OtherFinanceIncome contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">22325000</fsa:OtherFinanceIncome>
+   <fsa:OtherFinanceIncome contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">19106000</fsa:OtherFinanceIncome>
+   <fsa:OtherFinanceExpenses contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">298885000</fsa:OtherFinanceExpenses>
+   <fsa:OtherFinanceExpenses contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">4945000</fsa:OtherFinanceExpenses>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-280437000</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">19096000</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:TaxExpense contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-15880000</fsa:TaxExpense>
+   <fsa:TaxExpense contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">4629000</fsa:TaxExpense>
+   <fsa:ProfitLoss contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-264557000</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">14467000</fsa:ProfitLoss>
+   <fsa:LandAndBuildings contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">347000</fsa:LandAndBuildings>
+   <fsa:LandAndBuildings contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LandAndBuildings>
+   <fsa:FixturesFittingsToolsAndEquipment contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">0</fsa:FixturesFittingsToolsAndEquipment>
+   <fsa:FixturesFittingsToolsAndEquipment contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:FixturesFittingsToolsAndEquipment>
+   <fsa:Planes contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">1503000</fsa:Planes>
+   <fsa:Planes contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:Planes>
+   <fsa:LongtermInvestmentsInGroupEnterprises contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermInvestmentsInGroupEnterprises>
+   <fsa:LongtermInvestmentsInGroupEnterprises contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermInvestmentsInGroupEnterprises>
+   <fsa:RawMaterialsAndConsumables contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">1019000</fsa:RawMaterialsAndConsumables>
+   <fsa:RawMaterialsAndConsumables contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:RawMaterialsAndConsumables>
+   <fsa:ShorttermTradeReceivables contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">146000</fsa:ShorttermTradeReceivables>
+   <fsa:ShorttermTradeReceivables contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:ShorttermTradeReceivables>
+   <fsa:ShorttermReceivablesFromGroupEnterprises contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">152517000</fsa:ShorttermReceivablesFromGroupEnterprises>
+   <fsa:ShorttermReceivablesFromGroupEnterprises contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:ShorttermReceivablesFromGroupEnterprises>
+   <fsa:OtherShorttermReceivables contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">27000</fsa:OtherShorttermReceivables>
+   <fsa:OtherShorttermReceivables contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:OtherShorttermReceivables>
+   <fsa:CashAndCashEquivalents contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">827000</fsa:CashAndCashEquivalents>
+   <fsa:CashAndCashEquivalents contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">737000</fsa:CashAndCashEquivalents>
+   <fsa:Assets contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">156386000</fsa:Assets>
+   <fsa:Assets contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">467169000</fsa:Assets>
+   <fsa:ContributedCapital contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">747000</fsa:ContributedCapital>
+   <fsa:ContributedCapital contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">747000</fsa:ContributedCapital>
+   <fsa:RetainedEarnings contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">339000</fsa:RetainedEarnings>
+   <fsa:RetainedEarnings contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">411896000</fsa:RetainedEarnings>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">147000000</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:Equity contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">148086000</fsa:Equity>
+   <fsa:Equity contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">412643000</fsa:Equity>
+   <fsa:DeferredTaxLiabilitiesLongterm contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">307000</fsa:DeferredTaxLiabilitiesLongterm>
+   <fsa:DeferredTaxLiabilitiesLongterm contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">353000</fsa:DeferredTaxLiabilitiesLongterm>
+   <fsa:Provisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">307000</fsa:Provisions>
+   <fsa:Provisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">353000</fsa:Provisions>
+   <fsa:LongtermTaxPayables contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermTaxPayables>
+   <fsa:LongtermTaxPayables contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">43417000</fsa:LongtermTaxPayables>
+   <fsa:LongtermLeaseCommitments contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">224000</fsa:LongtermLeaseCommitments>
+   <fsa:LongtermLeaseCommitments contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">340000</fsa:LongtermLeaseCommitments>
+   <fsa:DepositsLongtermLiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">0</fsa:DepositsLongtermLiabilitiesOtherThanProvisions>
+   <fsa:DepositsLongtermLiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">80000</fsa:DepositsLongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">224000</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">43837000</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermTradePayables contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">347000</fsa:ShorttermTradePayables>
+   <fsa:ShorttermTradePayables contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">584000</fsa:ShorttermTradePayables>
+   <fsa:ShorttermPayablesToGroupEnterprises contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">3587000</fsa:ShorttermPayablesToGroupEnterprises>
+   <fsa:ShorttermPayablesToGroupEnterprises contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">2650000</fsa:ShorttermPayablesToGroupEnterprises>
+   <fsa:ShorttermTaxPayables contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">174000</fsa:ShorttermTaxPayables>
+   <fsa:ShorttermTaxPayables contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">4473000</fsa:ShorttermTaxPayables>
+   <fsa:ShorttermLeaseCommitments contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">104000</fsa:ShorttermLeaseCommitments>
+   <fsa:ShorttermLeaseCommitments contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">116000</fsa:ShorttermLeaseCommitments>
+   <fsa:DepositsShorttermLiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">80000</fsa:DepositsShorttermLiabilitiesOtherThanProvisions>
+   <fsa:DepositsShorttermLiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:DepositsShorttermLiabilitiesOtherThanProvisions>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">3447000</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">2318000</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:ShorttermDeferredIncome contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">30000</fsa:ShorttermDeferredIncome>
+   <fsa:ShorttermDeferredIncome contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">195000</fsa:ShorttermDeferredIncome>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">7769000</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">10336000</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">7993000</fsa:LiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">54173000</fsa:LiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesAndEquity contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">156386000</fsa:LiabilitiesAndEquity>
+   <fsa:LiabilitiesAndEquity contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">467169000</fsa:LiabilitiesAndEquity>
+   <fsa:Equity contextRef="I5" decimals="-3" unitRef="U-iso4217-USD">747000</fsa:Equity>
+   <fsa:Equity contextRef="I6" decimals="-3" unitRef="U-iso4217-USD">411896000</fsa:Equity>
+   <fsa:Equity contextRef="I7" decimals="-3" unitRef="U-iso4217-USD">0</fsa:Equity>
+   <fsa:ProfitLoss contextRef="D11" decimals="-3" unitRef="U-iso4217-USD">0</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D12" decimals="-3" unitRef="U-iso4217-USD">-411557000</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="D13" decimals="-3" unitRef="U-iso4217-USD">147000000</fsa:ProfitLoss>
+   <fsa:Equity contextRef="I8" decimals="-3" unitRef="U-iso4217-USD">747000</fsa:Equity>
+   <fsa:Equity contextRef="I9" decimals="-3" unitRef="U-iso4217-USD">339000</fsa:Equity>
+   <fsa:Equity contextRef="I10" decimals="-3" unitRef="U-iso4217-USD">147000000</fsa:Equity>
+   <fsa:DisclosureOfAccountingPolicies contextRef="D0" xml:lang="en">The annual report of NORDIC AVIATION CAPITAL A/S for 2024 has been prepared in accordance with the provisions applying to reporting class C medium-sized entities under the Danish Financial Statements Act.The accounting policies used in the preparation of the financial statements are consistent with those of last year.The financial statements are presented in USD as the Company's most significant transactions are settled in USD. At the balance sheet date, the DKK/USD exchange rate was 714. For the year 2023 the DKK/USD exchange rate at the balance sheet date was 674.Change of reporting classThe annual report of NORDIC AVIATION CAPITAL A/S for 1 January - 31 December 2024 has been prepared in accordance with the provisions applying to reporting class C entities under the Danish Financial Statements Act. The transition compared to the previous financial year from the provisions applying to reporting class C entities under the Danish Financial Statements Act has not resulted in changes to recognition and measurement.</fsa:DisclosureOfAccountingPolicies>
+   <fsa:InformationOnOmissionOfConsolidatedFinancialStatement contextRef="D0" xml:lang="en">Omission of presentation of consolidated financial statementsPursuant to section 112(1) of the Danish Financial Statements Act, no consolidated financial statements have been prepared. The financial statements of NORDIC AVIATION CAPITAL A/S and group entities are included in the consolidated financial statements of Nordic Aviation Capital Designated Activity Company, Ireland.</fsa:InformationOnOmissionOfConsolidatedFinancialStatement>
+   <fsa:ExplanationOfNotDisclosingCashFlowsStatements contextRef="D0" xml:lang="en">Omission of cash flow statementPursuant to section 86(4) of the Danish Financial Statements Act, no cash flow statement has been prepared. The Company's cash flows are included in the cash flow statement in the consolidated financial statements of Nordic Aviation Capital Designated Activity Company.</fsa:ExplanationOfNotDisclosingCashFlowsStatements>
+   <fsa:DescriptionOfMethodsOfForeignCurrencies contextRef="D0" xml:lang="en"> Foreign currency translation On initial recognition, transactions denominated in foreign currencies are translated at the exchange rates at the transaction date. Foreign exchange differences arising between the exchange rates at the transaction date and the date of payment are recognised in the income statement as financial income or financial expenses.  Receivables, payables and other monetary items denominated in foreign currencies are translated at the exchange rates at the balance sheet date. The difference between the exchange rates at the balance sheet date and the date at which the receivable or payable arose or was recognised in the latest financial statements is recognised in the income statement as financial income or financial expenses.</fsa:DescriptionOfMethodsOfForeignCurrencies>
+   <fsa:DescriptionOfAccountingPoliciesRelatedToDerivativeFinancialInstruments contextRef="D0" xml:lang="en"> Derivative financial instruments  On initial recognition, derivative financial instruments are recognised in the balance sheet at cost and are subsequently measured at fair value. Positive and negative fair values of derivative financial instruments are recognised as other receivables and other payables, respectively.</fsa:DescriptionOfAccountingPoliciesRelatedToDerivativeFinancialInstruments>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="D0" xml:lang="en"> Revenue The Company leases airplane principally under operating leases and records rental income on a straightline basis over the life of the lease as it is earned. In some cases, lease agreements provide for rentals based on airplane usage which may be calculated based on hours or on cycles operated. The Company accounts for lease rentals under such agreements on a basis that represents the time pattern in which revenue is earned. Most of the Company's lease contracts require lease payments to be paid in advance. Additional payments are paid in arrears. Rentals received but unearned at the reporting date are recorded as deferred income. Generally, lease contracts require a lessee to redeliver airplane in specified maintenance condition (normal wear and tear excepted), with reference to major life-limited components of the airplane . To the extent that such components are redelivered in a different condition than specified, there is generally an end-of-lease compensation adjustment for the monetary difference. Amounts received or paid as part of these redelivery adjustments are recorded as lease rental income on lease termination. The Company recognises amounts recorded as maintenance payments that are not expected to be reimbursed to lessees as revenue.  Other revenue comprises group fee from group entities.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCostOfProduction contextRef="D0" xml:lang="en"> Production costs  Production costs comprise costs, including depreciation, amortisation, wages and salaries, incurred to generate revenue for the year. Such costs include direct costs of acquisition/value adjustments (regarding airplane recognised as current assets) and maintenance of airplane.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCostOfProduction>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAdministrativeExpenses contextRef="D0" xml:lang="en"> Administrative expenses  Administrative expenses comprise expenses incurred during the year for management and administration of the Group, including expenses for administrative staff, management, office premises, office expenses and amortisation/depreciation of assets used for administrative purposes.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAdministrativeExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="D0" xml:lang="en"> Financial income and expenses  Financial income and expenses are recognised in the income statement at the amounts that relate to the financial reporting period. The items comprise interest income and expenses, e.g. from group entities and associates, declared dividends from other securities and investments, financial expenses relating to finance leases, realised and unrealised capital gains and losses relating to other securities and investments, exchange gains and losses.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="D0" xml:lang="en"> Tax on profit/loss for the year The Company is subject to the Danish rules on compulsory joint taxation of the Group's Danish subsidiaries. The subsidiaries are included in the joint taxation from the date on which they are included in the consolidated financial statements and up to the date on which they are excluded from the consolidation. The Company is the administrative company for the joint taxation and accordingly settles all payments of corporation tax to the tax authorities. On payment of joint taxation contributions, current Danish corporation tax is allocated between the jointly taxed entities in proportion to their taxable income. Entities with tax losses receive joint taxation contributions from entities that have used the losses to reduce their own taxable profit.  Tax for the year comprises current corporation tax for the year and changes in deferred tax, including changes in tax rates. The tax expense relating to the profit/loss for the year is recognised in the income statement, and the tax expense relating to amounts directly recognised in equity is recognised directly in equity.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="D0" xml:lang="en">Property, plant and equipmentBuildings, airplanes and fixtures and fittings, tools and equipment are measured at cost less accumulated depreciation and impairment losses.Cost comprises the purchase price and any costs directly attributable to the acquisition until the date on which the asset is available for use.Where individual components of an item of property, plant and equipment have different useful lives, they are accounted for as separate items, which are depreciated separately.The basis of depreciation is cost less any projected residual value after the end of the useful life. Depreciation is provided on a straight-line basis over the estimated useful life. The estimated useful lives are as follows:Buildings22 yearsFixtures and fittings, tools and equipment5 yearsAirplanes25-30 yearsThe useful life and residual value are reassessed annually. Changes are accounted for as accounting estimates, and the effect on depreciation is recognised prospectively. Gains and losses on the disposal of property, plant and equipment are stated as the difference between the selling price less selling costs and the carrying amount at the date of disposal. Gains and losses are recognised in the income statement as other operating income or other operating costs, respectively.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+   <fsa:DescriptionOfMethodsOfLeases contextRef="D0" xml:lang="en"> Leases When entering into a contract, the Company assesses whether the contract is a lease or contains a lease component. A lease is defined as a contract or part of a contract that conveys the right to control the use of an identified asset for a period of time in exchange for consideration. When an assessing whether a contract contains a lease component, it must be considered whether, during the period of use, the lessee has the right to substantially all economic benefits from the use of the identified asset and the right to direct the use of the identified asset. The Company recognises a right-of-use asset and a lease liability at the commencement date.  Lease liabilities recognised as "Credit institutions and interest-bearing liabilities" are initially measured at the present value of the lease payments that are not paid at that date. The lease payments are discounted using the interest rate implicit in the lease, if that rate can be readily determined. If that rate cannot be readily determined, the Company uses its incremental borrowing rate.</fsa:DescriptionOfMethodsOfLeases>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates contextRef="D0" xml:lang="en"> Financial assets Dividends from equity investments in group entities measured at cost are recognised as income in the Parent Company's income statement in the financial year when the dividends are declared.  In case of indication of impairment, an impairment test is conducted. Indication of impairment exists if distributed dividend exceeds profit for the year or if the carrying amount of equity investments exceeds the consolidated carrying amounts of the net assets in the subsidiary.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates>
+   <fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets contextRef="D0" xml:lang="en"> Impairment of fixed assets The carrying amount of property, plant and equipment as well as equity investments in group entities is subject to an annual test for indications of impairment other than the decrease in value reflected by depreciation or amortisation. Impairment tests are conducted of individual assets or groups of assets when there is an indication that they may be impaired. Write-down is made to the recoverable amount if this is lower than the carrying amount.  The recoverable amount is the higher of an asset's net selling price and its value in use. The value in use is determined as the present value of the forecast net cash flows from the use of the asset or the group of assets, including forecast net cash flows from the disposal of the asset or the group of assets after the end of the useful life.</fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories contextRef="D0" xml:lang="en"> Inventories Inventories are measured at cost in accordance with the FIFO method. Where the net realisable value is lower than cost, inventories are written down to this lower value. The net realisable value of inventories is calculated as the sales amount less costs of completion and costs necessary to make the sale and is determined taking into account marketability, obsolescence and development in expected selling price.  Finished goods and work in progress are measured at cost, comprising the cost of raw materials, consumables, direct wages and salaries and indirect production overheads. Indirect production overheads comprise indirect materials and wages and salaries as well as the maintenance of depreciation of production machinery, buildings and equipment as well as factory administration and management. Borrowing costs are not included in cost.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="D0" xml:lang="en"> Receivables Receivables are measured at amortised cost. An impairment loss is recognised if there is objective evidence that a receivable or a group of receivables is impaired. If there is objective evidence that an individual receivable is impaired, an impairment loss is recognised on an individual basis. Receivables with no objective indication of individual impairment are assessed for objective indication of impairment on a portfolio basis. The portfolios are primarily based on the debtors' registered offices and credit rating in accordance with the Company's credit risk management policy. The objective indicators used in relation to portfolios are determined on the basis of historical loss experience.  Impairment losses are calculated as the difference between the carrying amount of receivables and the present value of forecast cash flows, including the realisable value of any collateral received. The effective interest rate for the individual receivable or portfolio is used as discount rate.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="D0" xml:lang="en"> Cash at bank and in hand  Cash comprises bank deposits.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity contextRef="D0" xml:lang="en">EquityDividends The expected dividend payment for the year is disclosed as a separate item under equity.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="D0" xml:lang="en"> Corporation tax and deferred tax Current tax payable and receivable is recognised in the balance sheet as tax computed on the taxable income for the year, adjusted for tax on the taxable income of prior years and for tax paid on account. Deferred tax is measured using the balance sheet liability method on all temporary differences between the carrying amount and the tax value of assets and liabilities based on the planned use of the asset or settlement of the liability. However, deferred tax is not recognised on temporary differences relating to goodwill non-deductible for tax purposes and on office premises and other items where the temporary differences arise at the date of acquisition without affecting either profit/loss or taxable income. Deferred tax assets, including the tax value of tax loss carryforwards, are recognised at the expected value of their utilisation within the foreseeable future; either as a set-off against tax on future income or as a set-off against deferred tax liabilities in the same legal tax entity. Any deferred net assets are measured at net realisable value.  Deferred tax is measured in accordance with the tax rules and at the tax rates applicable at the balance sheet date when the deferred tax is expected to crystallise as current tax. Changes in deferred tax as a result of changes in tax rates are recognised in the income statement or equity, respectively.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="D0" xml:lang="en"> Liabilities other than provisions Financial liabilities are recognised at cost at the date of borrowing, corresponding to the proceeds received less transaction costs paid. In subsequent periods, the financial liabilities are measured at amortised cost using the effective interest method. Accordingly, the difference between cost and the nominal value is recognised in the income statement over the term of the loan together with interest expenses.  Other liabilities are measured at amortised cost.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeLiabilities contextRef="D0" xml:lang="en"> Deferred income  Deferred income comprises payments received regarding income in subsequent years.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeLiabilities>
+   <fsa:WagesAndSalaries contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">2006000</fsa:WagesAndSalaries>
+   <fsa:WagesAndSalaries contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">4083000</fsa:WagesAndSalaries>
+   <fsa:PostemploymentBenefitExpense contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">20000</fsa:PostemploymentBenefitExpense>
+   <fsa:PostemploymentBenefitExpense contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">79000</fsa:PostemploymentBenefitExpense>
+   <fsa:SocialSecurityContributions contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">11000</fsa:SocialSecurityContributions>
+   <fsa:SocialSecurityContributions contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">10000</fsa:SocialSecurityContributions>
+   <fsa:DisclosureOfEmployeeBenefitsExpense contextRef="D0" xml:lang="en">Production costs 0 1,045Administrative expenses 2,037 3,127</fsa:DisclosureOfEmployeeBenefitsExpense>
+   <fsa:AverageNumberOfEmployees contextRef="D0" decimals="0" unitRef="U-pure">7</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="D7" decimals="0" unitRef="U-pure">20</fsa:AverageNumberOfEmployees>
+   <fsa:InterestIncomeFromGroupEnterprises contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-6520000</fsa:InterestIncomeFromGroupEnterprises>
+   <fsa:InterestIncomeFromGroupEnterprises contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">-19062000</fsa:InterestIncomeFromGroupEnterprises>
+   <fsa:OtherInterestIncome contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-4003000</fsa:OtherInterestIncome>
+   <fsa:OtherInterestIncome contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">-39000</fsa:OtherInterestIncome>
+   <fsa:ExchangeRateProfit contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-1600000</fsa:ExchangeRateProfit>
+   <fsa:ExchangeRateProfit contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">-5000</fsa:ExchangeRateProfit>
+   <fsa:IncomeFromSecuritiesAsNoncurrentAssets contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-10202000</fsa:IncomeFromSecuritiesAsNoncurrentAssets>
+   <fsa:IncomeFromSecuritiesAsNoncurrentAssets contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">0</fsa:IncomeFromSecuritiesAsNoncurrentAssets>
+   <fsa:OtherInterestExpenses contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">33000</fsa:OtherInterestExpenses>
+   <fsa:OtherInterestExpenses contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">2643000</fsa:OtherInterestExpenses>
+   <fsa:ExchangeRateLoss contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">162000</fsa:ExchangeRateLoss>
+   <fsa:ExchangeRateLoss contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">2302000</fsa:ExchangeRateLoss>
+   <fsa:ImpairmentOfFinancialAssets contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">298690000</fsa:ImpairmentOfFinancialAssets>
+   <fsa:ImpairmentOfFinancialAssets contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">0</fsa:ImpairmentOfFinancialAssets>
+   <fsa:CurrentTaxExpense contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">596000</fsa:CurrentTaxExpense>
+   <fsa:CurrentTaxExpense contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">4386000</fsa:CurrentTaxExpense>
+   <fsa:AdjustmentsForDeferredTax contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-46000</fsa:AdjustmentsForDeferredTax>
+   <fsa:AdjustmentsForDeferredTax contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">-44000</fsa:AdjustmentsForDeferredTax>
+   <fsa:AdjustmentsForCurrentTaxOfPriorPeriod contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-16430000</fsa:AdjustmentsForCurrentTaxOfPriorPeriod>
+   <fsa:AdjustmentsForCurrentTaxOfPriorPeriod contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">287000</fsa:AdjustmentsForCurrentTaxOfPriorPeriod>
+   <fsa:DisclosureOfTaxExpenses contextRef="D0" xml:lang="en"> 
+                                           Adjustment of tax concerning previous years is relating to finalization of transfer pricing case being closed.</fsa:DisclosureOfTaxExpenses>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">147000000</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">0</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:TransferredToFromRetainedEarnings contextRef="D0" decimals="-3" unitRef="U-iso4217-USD">-411557000</fsa:TransferredToFromRetainedEarnings>
+   <fsa:TransferredToFromRetainedEarnings contextRef="D7" decimals="-3" unitRef="U-iso4217-USD">14467000</fsa:TransferredToFromRetainedEarnings>
+   <fsa:PropertyPlantAndEquipmentGross contextRef="I11" decimals="-3" unitRef="U-iso4217-USD">18099000</fsa:PropertyPlantAndEquipmentGross>
+   <fsa:PropertyPlantAndEquipmentGross contextRef="I12" decimals="-3" unitRef="U-iso4217-USD">2218000</fsa:PropertyPlantAndEquipmentGross>
+   <fsa:PropertyPlantAndEquipmentGross contextRef="I13" decimals="-3" unitRef="U-iso4217-USD">36813000</fsa:PropertyPlantAndEquipmentGross>
+   <fsa:PropertyPlantAndEquipmentGross contextRef="I14" decimals="-3" unitRef="U-iso4217-USD">18099000</fsa:PropertyPlantAndEquipmentGross>
+   <fsa:PropertyPlantAndEquipmentGross contextRef="I15" decimals="-3" unitRef="U-iso4217-USD">2218000</fsa:PropertyPlantAndEquipmentGross>
+   <fsa:PropertyPlantAndEquipmentGross contextRef="I16" decimals="-3" unitRef="U-iso4217-USD">36813000</fsa:PropertyPlantAndEquipmentGross>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="I11" decimals="-3" unitRef="U-iso4217-USD">-17636000</fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="I12" decimals="-3" unitRef="U-iso4217-USD">-2218000</fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="I13" decimals="-3" unitRef="U-iso4217-USD">-35047000</fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment>
+   <fsa:DepreciationOfPropertyPlantAndEquipment contextRef="D14" decimals="-3" unitRef="U-iso4217-USD">-116000</fsa:DepreciationOfPropertyPlantAndEquipment>
+   <fsa:DepreciationOfPropertyPlantAndEquipment contextRef="D15" decimals="-3" unitRef="U-iso4217-USD">0</fsa:DepreciationOfPropertyPlantAndEquipment>
+   <fsa:DepreciationOfPropertyPlantAndEquipment contextRef="D16" decimals="-3" unitRef="U-iso4217-USD">-263000</fsa:DepreciationOfPropertyPlantAndEquipment>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="I14" decimals="-3" unitRef="U-iso4217-USD">-17752000</fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="I15" decimals="-3" unitRef="U-iso4217-USD">-2218000</fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="I16" decimals="-3" unitRef="U-iso4217-USD">-35310000</fsa:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="I14" decimals="-3" unitRef="U-iso4217-USD">347000</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="I15" decimals="-3" unitRef="U-iso4217-USD">0</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="I16" decimals="-3" unitRef="U-iso4217-USD">1503000</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="I17" decimals="-3" unitRef="U-iso4217-USD">328000</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="I18" decimals="-3" unitRef="U-iso4217-USD">0</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="I19" decimals="-3" unitRef="U-iso4217-USD">0</fsa:PropertyPlantAndEquipment>
+   <fsa:InvestmentsGross contextRef="I20" decimals="-3" unitRef="U-iso4217-USD">6811000</fsa:InvestmentsGross>
+   <fsa:AdditionsToInvestments contextRef="D17" decimals="-3" unitRef="U-iso4217-USD">298617000</fsa:AdditionsToInvestments>
+   <fsa:InvestmentsGross contextRef="I21" decimals="-3" unitRef="U-iso4217-USD">305428000</fsa:InvestmentsGross>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfInvestments contextRef="I20" decimals="-3" unitRef="U-iso4217-USD">-6738000</fsa:AccumulatedImpairmentLossesAndDepreciationOfInvestments>
+   <fsa:ImpairmentLossesOfInvestments contextRef="D17" decimals="-3" unitRef="U-iso4217-USD">-298690000</fsa:ImpairmentLossesOfInvestments>
+   <fsa:AccumulatedImpairmentLossesAndDepreciationOfInvestments contextRef="I21" decimals="-3" unitRef="U-iso4217-USD">-305428000</fsa:AccumulatedImpairmentLossesAndDepreciationOfInvestments>
+   <fsa:LongtermInvestmentsAndReceivables contextRef="I21" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermInvestmentsAndReceivables>
+   <fsa:DisclosureOfInvestments contextRef="D0" xml:lang="en"> 
+                                           The figures for the entities above are based on the last published annual reports for the year end 31 December 2023.</fsa:DisclosureOfInvestments>
+   <fsa:DisclosureOfContributedCapital contextRef="D0" xml:lang="en">Contributed capital consists of:4,500 shares of a nominel value of DKK 1000 each 
+                                           All shares rank equally.</fsa:DisclosureOfContributedCapital>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="I22" decimals="-3" unitRef="U-iso4217-USD">174000</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="I23" decimals="-3" unitRef="U-iso4217-USD">4473000</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="I22" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="I23" decimals="-3" unitRef="U-iso4217-USD">43138000</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore contextRef="I22" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore contextRef="I23" decimals="-3" unitRef="U-iso4217-USD">279000</fsa:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="I24" decimals="-3" unitRef="U-iso4217-USD">104000</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="I25" decimals="-3" unitRef="U-iso4217-USD">116000</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="I24" decimals="-3" unitRef="U-iso4217-USD">224000</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="I25" decimals="-3" unitRef="U-iso4217-USD">340000</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="I26" decimals="-3" unitRef="U-iso4217-USD">80000</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="I27" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="I26" decimals="-3" unitRef="U-iso4217-USD">0</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="I27" decimals="-3" unitRef="U-iso4217-USD">80000</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">224000</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">43837000</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I0" decimals="-3" unitRef="U-iso4217-USD">358000</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I1" decimals="-3" unitRef="U-iso4217-USD">4589000</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:DisclosureOfContingentLiabilities contextRef="D0" xml:lang="en">Contingent liabilitiesAs management company, the Company is jointly taxed with other Danish group entities and is jointly and severally liable with other jointly taxed group entities for the payment of income taxes aswell as for witholding taxes on interest, royalties and dividends falling due for payment. Any subsequent corrections of the taxable income subject to joint taxation or withholding taxes on dividends, etc., may entail an increase in the entities' liability. The Group as a whole is not liable to any other parties.The Group's Danish entities are jointly and severally liable for the joint registration concerning VAT.</fsa:DisclosureOfContingentLiabilities>
+   <fsa:InformationOnRelatedEntities contextRef="D0" xml:lang="en"> 
+                                           NORDIC AVIATION CAPITAL A/S' related parties comprise the following:Control                                          Nordic Aviation Capital Designated Activity Company, Gardens International, Henry Street, Limerick, Ireland.                                          Nordic Aviation Capital Designated Activity Company holds the majority of the contributed capital in the Company.                                          NORDIC AVIATION CAPITAL A/S is part of the consolidated financial statements of Nordic Aviation Capital Designated Activity Company, Gardens International, Henry Street, Limerick, Ireland, which is the smallest and largest group, in which the Company is included as a subsidiary.                                          The consolidated financial statements of Nordic Aviation Capital Designated Activity Company can be obtained by contacting the Company at the above address. 
+                                           In accordance with section 98 c(7) of the Danish Financial Statements Act, the Company has not disclosed any related party transactions as they were conducted on an arm's length basis.</fsa:InformationOnRelatedEntities>
+</xbrli:xbrl>

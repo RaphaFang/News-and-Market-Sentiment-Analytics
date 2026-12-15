@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2020-02-12"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:ifrs-full="https://xbrl.ifrs.org/taxonomy/2022-03-24/ifrs-full"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:APM="http://xbrl.apmoller.com/2024-12-31"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            id="DKGAAP"
+            xml:lang="en">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPExcludingBalanceSheetIncomeStatementIncludingManagementsReview20241001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="ctx-1">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-49">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2023-01-01</xbrli:startDate>
+         <xbrli:endDate>2023-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-50">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-51">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>2</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-52">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>3</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-53">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+            <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-54">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+            <cmn:memberOfBoardIdentifier>2</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-55">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+            <cmn:memberOfBoardIdentifier>3</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-56">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension">
+            <cmn:memberOfBoardIdentifier>4</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-2">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>1</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-3">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">5493000HKHWS15XW2C38</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="cmn:ConsolidatedSoloDimension">cmn:ConsolidatedMember</xbrldi:explicitMember>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>2</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:unit id="pure">
+      <xbrli:measure>xbrli:pure</xbrli:measure>
+   </xbrli:unit>
+   <gsd:AddressOfReportingEntityStreetName contextRef="ctx-1" id="pp-value-2" xml:lang="en">Esplanaden</gsd:AddressOfReportingEntityStreetName>
+   <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="ctx-1" id="pp-value-3" xml:lang="en">50</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+   <gsd:AddressOfReportingEntityCountryIdentificationCode contextRef="ctx-1" id="pp-value-4">DK</gsd:AddressOfReportingEntityCountryIdentificationCode>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="ctx-1" id="pp-value-5" xml:lang="en">1263</gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="ctx-1" id="pp-value-6" xml:lang="en">Copenhagen K</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="ctx-1" id="pp-value-1" xml:lang="en">Lars-Erik Brenøe</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <mrv:StatementOfPolicyForDataEthics contextRef="ctx-1" id="pp-value-7-1" xml:lang="en">STATUTORY REPORT CF. SECTION 99D OF THE DANISH FINANCIAL STATEMENTS ACT In line with our core values, responsible use of information and data is part of our overall aim to adhere to high ethical stan-dards. Pursuant to the requirements and with an outset in our daily operations and activities, A.P. Moller Holding has imple-mented a data ethics policy based on five principles reflecting how we use and process both personal and non-personal data as well as general data and information. The policy addresses our aim to be transparent as appropriate and acting responsibly with respect and dignity both towards our employees and when working with third parties. The policy complements our policies and procedures on handling of personal data, IT-security, etc. </mrv:StatementOfPolicyForDataEthics>
+   <fsa:AverageNumberOfEmployees contextRef="ctx-1"
+                                 decimals="0"
+                                 id="f0__s9__7__5"
+                                 unitRef="pure">131970</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="ctx-49"
+                                 decimals="0"
+                                 id="f0__s9__8__5"
+                                 unitRef="pure">128733</fsa:AverageNumberOfEmployees>
+   <sob:PlaceOfSignatureOfStatement contextRef="ctx-1" id="pp-value-10" xml:lang="en">Copenhagen</sob:PlaceOfSignatureOfStatement>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-50" id="pp-value-11" xml:lang="en">Robert Maersk Uggla </cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="ctx-50" id="pp-value-12" xml:lang="en">CEO </cmn:TitleOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-51" id="pp-value-13" xml:lang="en">Jan Thorsgaard Nielsen </cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="ctx-51" id="pp-value-14" xml:lang="en">CIO </cmn:TitleOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-52" id="pp-value-15" xml:lang="en">Martin Nørkjær Larsen </cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="ctx-52" id="pp-value-16" xml:lang="en">CFO </cmn:TitleOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ctx-53" id="pp-value-17" xml:lang="en">Ane Mærsk Mc-Kinney Uggla </cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <cmn:TitleOfMemberOfSupervisoryBoard contextRef="ctx-53" id="pp-value-18" xml:lang="en">Chair </cmn:TitleOfMemberOfSupervisoryBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ctx-54" id="pp-value-19" xml:lang="en">Claus V. Hemmingsen </cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ctx-55" id="pp-value-20" xml:lang="en">Jan Leschly </cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ctx-56" id="pp-value-21" xml:lang="en">Lars-Erik Brenøe </cmn:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <sob:StatementByExecutiveAndSupervisoryBoards contextRef="ctx-1" id="pp-value-8-1" xml:lang="en">MANAGEMENT’S STATEMENT The Board of Directors and the Executive Board have today considered and adopted the Annual  Report of A.P. Møller Holding A/S for the financial year 1 January – 31 December 2024. The consolidated financial statements have been prepared in accordance with IFRS Accounting Standards as adopted by the EU and further requirements in the Danish Financial Statements Act, and the parent company financial statements have been prepared in accordance with the Danish Financial Statements Act. Management review has been prepared in accordance with the Danish Financial Statements Act. In our opinion, the consolidated financial statements and the parent company financial state-ments give a true and fair view of the financial position at 31 December 2024 of the group and the parent company and of the results of the group and parent company operations and consoli-dated cash flows for the financial year 1 January – 31 December 2024. In our opinion, the management review includes a true and fair account of the development in the operations and financial circumstances of the group and the parent company, of the results for the year, and of the financial position of the group and the parent company, as well as a de-scription of the most significant risks and elements of uncertainty facing the group and the par-ent company. We recommend that the Annual Report be adopted at the Annual General Meeting. </sob:StatementByExecutiveAndSupervisoryBoards>
+   <arr:OpinionOnAuditedFinancialStatements contextRef="ctx-1" id="pp-value-24-1" xml:lang="en">OPINION  In our opinion, the consolidated financial statements give a true and fair view of the group’s  financial position as of 31 December 2024 and of the results of the group’s operations and cash flows for the financial year 1 January - 31 December 2024 in accordance with IFRS Accounting Standards as adopted by the EU and further requirements in the Danish Financial Statements Act. Moreover, in our opinion, the parent company financial statements give a true and fair view of the parent company’s financial position as of 31 December 2024 and of the results of the parent company’s operations for the financial year 1 January - 31 December 2024 in accordance with the Danish Financial Statements Act. We have audited the consolidated financial statements and the parent company financial state-ments of A.P. Møller Holding A/S for the financial year 1 January - 31 December 2024, which comprise income statement, balance sheet, statement of changes in equity, and notes, including material accounting policy information, for both the group and the parent company, as well as statement of comprehensive income and cash flow statement for the group (financial state-ments). </arr:OpinionOnAuditedFinancialStatements>
+   <arr:DescriptionOfQualificationsOfAuditedFinancialStatements contextRef="ctx-1" id="pp-value-25-1" xml:lang="en">BASIS FOR OPINION We conducted our audit in accordance with International Standards on Auditing (ISAs) and the additional requirements applicable in Denmark. Our responsibilities under those standards and requirements are further described in the Auditor’s Responsibilities for the Audit of the Financial Statements section of our report. We are independent of the group in accordance with the Inter-national Ethics Standards Board for Accountants’ International Code of Ethics for Professional Accountants (IESBA Code) and the additional ethical requirements applicable in Denmark, and we have fulfilled our other ethical responsibilities in accordance with these requirements and the IESBA Code. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our opinion. </arr:DescriptionOfQualificationsOfAuditedFinancialStatements>
+   <arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements contextRef="ctx-1" id="pp-value-26-1" xml:lang="en">STATEMENT ON MANAGEMENT REVIEW Management is responsible for management review. Our opinion on the financial statements does not cover management review, and we do not ex-press any form of assurance conclusion thereon. In connection with our audit of the financial statements, our responsibility is to read manage-ment review and, in doing so, consider whether management review is materially inconsistent with the financial statements or our knowledge obtained during the audit, or otherwise appears to be materially misstated. Moreover, it is our responsibility to consider whether management review provides the infor-mation required under the Danish Financial Statements Act. Based on the work we have performed, in our view, management review is in accordance with the consolidated financial statements and the parent company financial statements and has been prepared in accordance with the requirements of the Danish Financial Statements Act. We did not identify any material misstatement in management review. </arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements>
+   <arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements contextRef="ctx-1" id="pp-value-27-1" xml:lang="en">MANAGEMENT’S RESPONSIBILITIES FOR THE FINANCIAL STATEMENTS Management is responsible for the preparation of consolidated financial statements that give a true and fair view in accordance with IFRS Accounting Standards as adopted by the EU and fur-ther requirements in the Danish Financial Statements Act and for the preparation of the parent company financial statements that give a true and fair view in accordance with the Danish  Financial Statements Act, and for such internal control as management determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error. In preparing the financial statements, management is responsible for assessing the group’s and the parent company’s ability to continue as a going concern, disclosing, as applicable, matters related to going concern and using the going concern basis of accounting in preparing the finan-cial statements unless management either intends to liquidate the group or the parent company or to cease operations, or has no realistic alternative but to do so. </arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements>
+   <arr:AuditorsReportOnAuditedFinancialStatements contextRef="ctx-1" id="pp-value-22-1" xml:lang="en">INDEPENDENT AUDITOR’S REPORT </arr:AuditorsReportOnAuditedFinancialStatements>
+   <arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements contextRef="ctx-1" id="pp-value-23" xml:lang="en">To the shareholder of A.P. Møller Holding A/S </arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements>
+   <arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed contextRef="ctx-1" id="pp-value-29-1" xml:lang="en">AUDITOR’S RESPONSIBILITIES FOR THE AUDIT OF THE FINANCIAL STATEMENTS Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement, whether due to fraud or error, and to issue an audi-tor’s report that includes our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted in accordance with ISAs and the additional require-ments applicable in Denmark will always detect a material misstatement when it exists. Misstate-ments can arise from fraud or error and are considered material if, individually or in the aggre-gate, they could reasonably be expected to influence the economic decisions of users taken on the basis of these financial statements. As part of an audit conducted in accordance with ISAs and the additional requirements applica-ble in Denmark, we exercise professional judgment and maintain professional scepticism throughout the audit. We also: • Identify and assess the risks of material misstatement of the financial statements, whetherdue to fraud or error, design and perform audit procedures responsive to those risks, andobtain audit evidence that is sufficient and appropriate to provide a basis for our opinion.The risk of not detecting a material misstatement resulting from fraud is higher than for oneresulting from error as fraud may involve collusion, forgery, intentional omissions, misrepre-sentations, or the override of internal control.• Obtain an understanding of internal control relevant to the audit in order to design audit pro-cedures that are appropriate in the circumstances, but not for the purpose of expressing anopinion on the effectiveness of the group’s and the parent company’s internal control. • Evaluate the appropriateness of accounting policies used and the reasonableness of ac-counting estimates and related disclosures made by management.• Conclude on the appropriateness of management’s use of the going concern basis of ac-counting in preparing the financial statements and, based on the audit evidence obtained,whether a material uncertainty exists related to events or conditions that may cast significantdoubt on the group’s and the parent company’s ability to continue as a going concern. If weconclude that a material uncertainty exists, we are required to draw attention in our auditor’sreport to the related disclosures in the financial statements or, if such disclosures are inade-quate, to modify our opinion. Our conclusions are based on the audit evidence obtained upto the date of our auditor’s report. However, future events or conditions may cause thegroup and the parent company to cease to continue as a going concern.• Evaluate the overall presentation, structure, and contents of the financial statements, includ-ing the disclosures, and whether the financial statements represent the underlying transac-tions and events in a manner that gives a true and fair view.• Obtain sufficient appropriate audit evidence regarding the financial information of the enti-ties or business activities within the group to express an opinion on the consolidated finan-cial statements and the parent company financial statements. We are responsible for the di-rection, supervision and performance of the group audit. We remain solely responsible forour audit opinion. We communicate with those charged with governance regarding, among other matters, the planned scope and timing of the audit and significant audit findings, including any significant deficiencies in internal control that we identify during our audit. </arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed>
+   <arr:SignatureOfAuditorsPlace contextRef="ctx-1" id="pp-value-31" xml:lang="en">Copenhagen</arr:SignatureOfAuditorsPlace>
+   <gsd:NameOfSubmittingEnterprise contextRef="ctx-1" id="pp-value-38-1" xml:lang="en">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab </gsd:NameOfSubmittingEnterprise>
+   <cmn:NameAndSurnameOfAuditor contextRef="ctx-2" id="pp-value-32" xml:lang="en">Lars Baungaard </cmn:NameAndSurnameOfAuditor>
+   <cmn:DescriptionOfAuditor contextRef="ctx-2" id="pp-value-33" xml:lang="en">State Authorised Public Accountant </cmn:DescriptionOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="ctx-2" id="pp-value-34">mne23331</cmn:IdentificationNumberOfAuditor>
+   <cmn:NameAndSurnameOfAuditor contextRef="ctx-3" id="pp-value-35" xml:lang="en">Tue Stensgård Sørensen </cmn:NameAndSurnameOfAuditor>
+   <cmn:DescriptionOfAuditor contextRef="ctx-3" id="pp-value-36" xml:lang="en">State Authorised Public Accountant </cmn:DescriptionOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="ctx-3" id="pp-value-37">mne32200</cmn:IdentificationNumberOfAuditor>
+   <gsd:InformationOnTypeOfSubmittedReport contextRef="ctx-1" id="f0__s2__72__15">Annual report</gsd:InformationOnTypeOfSubmittedReport>
+   <cmn:TypeOfAuditorAssistance contextRef="ctx-1" id="f0__s2__72__16">Auditor's report on audited financial statements</cmn:TypeOfAuditorAssistance>
+   <gsd:ToolForPreparingTheXBRLInstanceDocument contextRef="ctx-1" id="f0__s2__72__17" xml:lang="en">ParsePort XBRL Converter</gsd:ToolForPreparingTheXBRLInstanceDocument>
+   <gsd:ReportingPeriodStartDate contextRef="ctx-1" id="f0__s2__72__20">2024-01-01</gsd:ReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="ctx-1" id="f0__s2__72__21">2024-12-31</gsd:ReportingPeriodEndDate>
+   <gsd:PrecedingReportingPeriodStartDate contextRef="ctx-1" id="f0__s2__72__22">2023-01-01</gsd:PrecedingReportingPeriodStartDate>
+   <gsd:PredingReportingPeriodEndDate contextRef="ctx-1" id="f0__s2__72__23">2023-12-31</gsd:PredingReportingPeriodEndDate>
+   <gsd:DateOfGeneralMeeting contextRef="ctx-1" id="f0__s2__72__36">2025-03-28</gsd:DateOfGeneralMeeting>
+   <gsd:LegalEntityIdentifierOfReportingEntity contextRef="ctx-1" id="f0__s2__72__43">5493000HKHWS15XW2C38</gsd:LegalEntityIdentifierOfReportingEntity>
+   <gsd:NameOfReportingEntity contextRef="ctx-1" id="f0__s2__72__44" xml:lang="en">A.P. MØLLER HOLDING A/S</gsd:NameOfReportingEntity>
+   <fsa:ClassOfReportingEntity contextRef="ctx-1" id="f0__s2__72__45">Reporting class C, large enterprise</fsa:ClassOfReportingEntity>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="ctx-1" id="f0__s2__72__50">25679288</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:HomepageOfReportingEntity contextRef="ctx-1" id="f0__s2__72__61">apmoller.com</gsd:HomepageOfReportingEntity>
+   <mrv:LinkToStatementOfCorporateSocialResponsibility contextRef="ctx-1" id="f0__s2__72__67">https://apmoller.com/wp-content/uploads/2025/03/APMH-CSR-Report-2024.pdf</mrv:LinkToStatementOfCorporateSocialResponsibility>
+   <sob:DateOfApprovalOfAnnualReport contextRef="ctx-1" id="f0__s2__72__77">2025-03-27</sob:DateOfApprovalOfAnnualReport>
+   <gsd:LegalEntityIdentifierOfSubmittingEnterprise contextRef="ctx-1" id="f0__s2__72__168">529900VSWLQF0O3GA946</gsd:LegalEntityIdentifierOfSubmittingEnterprise>
+   <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="ctx-1" id="f0__s2__72__169">33771231</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+   <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="ctx-1" id="f0__s2__72__171" xml:lang="en">Strandvejen 44</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="ctx-1" id="f0__s2__72__172" xml:lang="en">2900 Hellerup</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <arr:TypeOfModifiedOpinionOnAuditedFinancialStatements contextRef="ctx-1" id="f0__s2__72__175">Opinion</arr:TypeOfModifiedOpinionOnAuditedFinancialStatements>
+   <arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements contextRef="ctx-1" id="f0__s2__72__176">Basis for Opinion</arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements>
+   <arr:SignatureOfAuditorsDate contextRef="ctx-1" id="f0__s2__72__186">2025-03-27</arr:SignatureOfAuditorsDate>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="ctx-2" id="f0__s2__72__193">33771231</cmn:IdentificationNumberCvrOfAuditFirm>
+   <cmn:NameOfAuditFirm contextRef="ctx-2" id="f0__s2__72__195" xml:lang="en">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="ctx-3" id="f0__s2__72__210">33771231</cmn:IdentificationNumberCvrOfAuditFirm>
+   <cmn:NameOfAuditFirm contextRef="ctx-3" id="f0__s2__72__212" xml:lang="en">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+</xbrli:xbrl>

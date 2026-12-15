@@ -1,0 +1,418 @@
+<xbrl xmlns="http://www.xbrl.org/2003/instance" xmlns:e="http://xbrl.dcca.dk/sob" xmlns:b="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature" xmlns:h="http://xbrl.dcca.dk/mrv" xmlns:f="http://xbrl.dcca.dk/arr" xmlns:d="http://xbrl.dcca.dk/cmn" xmlns:g="http://xbrl.dcca.dk/fsa" xmlns:c="http://xbrl.dcca.dk/gsd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20241001.xsd"><link:schemaRef xlink:type="simple" xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20241001.xsd"/><c:NameOfSubmittingEnterprise contextRef="c40" xml:lang="da">BDO Statsautoriseret revisionsaktieselskab</c:NameOfSubmittingEnterprise><c:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="c40" xml:lang="da">Fælledvej 1</c:AddressOfSubmittingEnterpriseStreetAndNumber><c:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="c40" xml:lang="da">DK-5000 Odense C</c:AddressOfSubmittingEnterprisePostcodeAndTown><c:IdentificationNumberCvrOfSubmittingEnterprise contextRef="c40" xml:lang="da">20222670</c:IdentificationNumberCvrOfSubmittingEnterprise><c:InformationOnTypeOfSubmittedReport contextRef="c40">Årsrapport</c:InformationOnTypeOfSubmittedReport><c:DateOfGeneralMeeting contextRef="c40">2025-03-18</c:DateOfGeneralMeeting><c:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="c40" xml:lang="da">Mads Kirstein Jensen</c:NameAndSurnameOfChairmanOfGeneralMeeting><c:NameOfReportingEntity contextRef="c40" xml:lang="da">Ole's Olie A/S</c:NameOfReportingEntity><c:AddressOfReportingEntityStreetName contextRef="c40" xml:lang="da">Damhusvej 16</c:AddressOfReportingEntityStreetName><c:AddressOfReportingEntityPostCodeIdentifier contextRef="c40" xml:lang="da">5750 Ringe</c:AddressOfReportingEntityPostCodeIdentifier><d:TypeOfAuditorAssistance contextRef="c40" xml:lang="da">Erklæring om udvidet gennemgang</d:TypeOfAuditorAssistance><c:IdentificationNumberCvrOfReportingEntity contextRef="c40" xml:lang="da">33771657</c:IdentificationNumberCvrOfReportingEntity><c:DateOfFoundationOfReportingEntity contextRef="c40">2011-06-28</c:DateOfFoundationOfReportingEntity><c:RegisteredOfficeOfReportingEntity contextRef="c40" xml:lang="da">Faaborg-Midtfyn</c:RegisteredOfficeOfReportingEntity><c:ReportingPeriodStartDate contextRef="c40">2024-01-01</c:ReportingPeriodStartDate><c:ReportingPeriodEndDate contextRef="c40">2024-12-31</c:ReportingPeriodEndDate><c:PrecedingReportingPeriodStartDate contextRef="c40">2023-01-01</c:PrecedingReportingPeriodStartDate><c:PredingReportingPeriodEndDate contextRef="c40">2023-12-31</c:PredingReportingPeriodEndDate><d:NameOfAuditFirm contextRef="c40" xml:lang="da">BDO Statsautoriseret revisionsaktieselskab</d:NameOfAuditFirm><c:AddressOfAuditorStreetName contextRef="c40" xml:lang="da">Fælledvej</c:AddressOfAuditorStreetName><c:AddressOfAuditorStreetBuildingIdentifier contextRef="c40" xml:lang="da">1</c:AddressOfAuditorStreetBuildingIdentifier><c:AddressOfAuditorPostCodeIdentifier contextRef="c40" xml:lang="da">5000</c:AddressOfAuditorPostCodeIdentifier><c:AddressOfAuditorDistrictName contextRef="c40" xml:lang="da">Odense C</c:AddressOfAuditorDistrictName><c:NameOfFinancialInstitution contextRef="c40" xml:lang="da">Spar Nord</c:NameOfFinancialInstitution><c:AddressOfFinancialStreetName contextRef="c40" xml:lang="da">Fælledvej</c:AddressOfFinancialStreetName><c:AddressOfFinancialStreetBuildingIdentifier contextRef="c40" xml:lang="da">3</c:AddressOfFinancialStreetBuildingIdentifier><c:AddressOfFinancialPostCodeIdentifier contextRef="c40" xml:lang="da">5000</c:AddressOfFinancialPostCodeIdentifier><c:AddressOfFinancialDistrictName contextRef="c40" xml:lang="da">Odense C</c:AddressOfFinancialDistrictName><e:PlaceOfSignatureOfStatement contextRef="c40" xml:lang="da">Ringe</e:PlaceOfSignatureOfStatement><e:DateOfApprovalOfAnnualReport contextRef="c40">2025-03-17</e:DateOfApprovalOfAnnualReport><d:NameAndSurnameOfMemberOfExecutiveBoard contextRef="c820" xml:lang="da">Mads Kirstein Jensen</d:NameAndSurnameOfMemberOfExecutiveBoard><d:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c703" xml:lang="da">Lars Kirstein Jensen</d:NameAndSurnameOfMemberOfSupervisoryBoard><d:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c714" xml:lang="da">Jan Kirstein Jensen</d:NameAndSurnameOfMemberOfSupervisoryBoard><d:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c725" xml:lang="da">Mads Kirstein Jensen</d:NameAndSurnameOfMemberOfSupervisoryBoard><f:TypeOfModifiedOpinionOnAuditedFinancialStatementsExtendedReview contextRef="c40" xml:lang="da">Konklusion</f:TypeOfModifiedOpinionOnAuditedFinancialStatementsExtendedReview><f:TypeOfBasisForModifiedOpinionOnFinancialStatementsExtendedReview contextRef="c40" xml:lang="da">Grundlag for konklusion</f:TypeOfBasisForModifiedOpinionOnFinancialStatementsExtendedReview><f:SignatureOfAuditorsPlace contextRef="c40" xml:lang="da">Odense</f:SignatureOfAuditorsPlace><f:SignatureOfAuditorsDate contextRef="c40">2025-03-17</f:SignatureOfAuditorsDate><d:NameOfAuditFirm contextRef="c279" xml:lang="da">BDO Statsautoriseret revisionsaktieselskab</d:NameOfAuditFirm><d:IdentificationNumberCvrOfAuditFirm contextRef="c279" xml:lang="da">20222670</d:IdentificationNumberCvrOfAuditFirm><d:NameAndSurnameOfAuditor contextRef="c279" xml:lang="da">Mikkel Aalykke</d:NameAndSurnameOfAuditor><d:TypeOfAuditorAssistance contextRef="c40" xml:lang="da">Erklæring om udvidet gennemgang</d:TypeOfAuditorAssistance><d:DescriptionOfAuditor contextRef="c279" xml:lang="da">Statsautoriseret revisor</d:DescriptionOfAuditor><d:IdentificationNumberOfAuditor contextRef="c279" xml:lang="da">mne41307</d:IdentificationNumberOfAuditor><g:GrossProfitLoss contextRef="c40" unitRef="u1" decimals="0">10930844</g:GrossProfitLoss><g:GrossProfitLoss contextRef="c182" unitRef="u1" decimals="3">10973000</g:GrossProfitLoss><g:EmployeeBenefitsExpense contextRef="c40" unitRef="u1" decimals="0">4080943</g:EmployeeBenefitsExpense><g:EmployeeBenefitsExpense contextRef="c182" unitRef="u1" decimals="3">4704000</g:EmployeeBenefitsExpense><g:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="c40" unitRef="u1" decimals="0">488777</g:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss><g:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="c182" unitRef="u1" decimals="3">360000</g:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss><g:ProfitLossFromOrdinaryOperatingActivities contextRef="c40" unitRef="u1" decimals="0">6361124</g:ProfitLossFromOrdinaryOperatingActivities><g:ProfitLossFromOrdinaryOperatingActivities contextRef="c182" unitRef="u1" decimals="3">5909000</g:ProfitLossFromOrdinaryOperatingActivities><g:OtherFinanceIncome contextRef="c40" unitRef="u1" decimals="0">204875</g:OtherFinanceIncome><g:OtherFinanceIncome contextRef="c182" unitRef="u1" decimals="3">148000</g:OtherFinanceIncome><g:OtherFinanceExpenses contextRef="c40" unitRef="u1" decimals="0">323130</g:OtherFinanceExpenses><g:OtherFinanceExpenses contextRef="c182" unitRef="u1" decimals="3">94000</g:OtherFinanceExpenses><g:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c40" unitRef="u1" decimals="0">6242869</g:ProfitLossFromOrdinaryActivitiesBeforeTax><g:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c182" unitRef="u1" decimals="3">5963000</g:ProfitLossFromOrdinaryActivitiesBeforeTax><g:TaxExpense contextRef="c40" unitRef="u1" decimals="0">1416391</g:TaxExpense><g:TaxExpense contextRef="c182" unitRef="u1" decimals="3">1310000</g:TaxExpense><g:ProfitLoss contextRef="c40" unitRef="u1" decimals="0">4826478</g:ProfitLoss><g:ProfitLoss contextRef="c182" unitRef="u1" decimals="3">4653000</g:ProfitLoss><g:ProposedDividendRecognisedInEquity contextRef="c178" unitRef="u1" decimals="0">3100000</g:ProposedDividendRecognisedInEquity><g:ProposedDividendRecognisedInEquity contextRef="c179" unitRef="u1" decimals="3">3100000</g:ProposedDividendRecognisedInEquity><g:TransferredToFromRetainedEarnings contextRef="c40" unitRef="u1" decimals="0">1726478</g:TransferredToFromRetainedEarnings><g:TransferredToFromRetainedEarnings contextRef="c182" unitRef="u1" decimals="3">1553000</g:TransferredToFromRetainedEarnings><g:ProfitLoss contextRef="c40" unitRef="u1" decimals="0">4826478</g:ProfitLoss><g:ProfitLoss contextRef="c182" unitRef="u1" decimals="3">4653000</g:ProfitLoss><g:LandAndBuildings contextRef="c178" unitRef="u1" decimals="0">2128886</g:LandAndBuildings><g:LandAndBuildings contextRef="c179" unitRef="u1" decimals="3">2207000</g:LandAndBuildings><g:PlantAndMachinery contextRef="c178" unitRef="u1" decimals="0">715935</g:PlantAndMachinery><g:PlantAndMachinery contextRef="c179" unitRef="u1" decimals="3">979000</g:PlantAndMachinery><g:PropertyPlantAndEquipment contextRef="c178" unitRef="u1" decimals="0">2844821</g:PropertyPlantAndEquipment><g:PropertyPlantAndEquipment contextRef="c179" unitRef="u1" decimals="3">3186000</g:PropertyPlantAndEquipment><g:OtherLongtermInvestments contextRef="c178" unitRef="u1" decimals="0">4905853</g:OtherLongtermInvestments><g:OtherLongtermInvestments contextRef="c179" unitRef="u1" decimals="3">5130000</g:OtherLongtermInvestments><g:LongtermInvestmentsAndReceivables contextRef="c178" unitRef="u1" decimals="0">4905853</g:LongtermInvestmentsAndReceivables><g:LongtermInvestmentsAndReceivables contextRef="c179" unitRef="u1" decimals="3">5130000</g:LongtermInvestmentsAndReceivables><g:NoncurrentAssets contextRef="c178" unitRef="u1" decimals="0">7750674</g:NoncurrentAssets><g:NoncurrentAssets contextRef="c179" unitRef="u1" decimals="3">8316000</g:NoncurrentAssets><g:RawMaterialsAndConsumables contextRef="c178" unitRef="u1" decimals="0">3467955</g:RawMaterialsAndConsumables><g:RawMaterialsAndConsumables contextRef="c179" unitRef="u1" decimals="3">3074000</g:RawMaterialsAndConsumables><g:Inventories contextRef="c178" unitRef="u1" decimals="0">3467955</g:Inventories><g:Inventories contextRef="c179" unitRef="u1" decimals="3">3074000</g:Inventories><g:ShorttermTradeReceivables contextRef="c178" unitRef="u1" decimals="0">6128786</g:ShorttermTradeReceivables><g:ShorttermTradeReceivables contextRef="c179" unitRef="u1" decimals="3">8587000</g:ShorttermTradeReceivables><g:ShorttermReceivablesFromGroupEnterprises contextRef="c178" unitRef="u1" decimals="0">1486305</g:ShorttermReceivablesFromGroupEnterprises><g:ShorttermReceivablesFromGroupEnterprises contextRef="c179" unitRef="u1" decimals="3">1334000</g:ShorttermReceivablesFromGroupEnterprises><g:CurrentDeferredTaxAssets contextRef="c178" unitRef="u1" decimals="0">0</g:CurrentDeferredTaxAssets><g:CurrentDeferredTaxAssets contextRef="c179" unitRef="u1" decimals="3">28000</g:CurrentDeferredTaxAssets><g:CurrentContractAssets contextRef="c178" unitRef="u1" decimals="0">122992</g:CurrentContractAssets><g:CurrentContractAssets contextRef="c179" unitRef="u1" decimals="3">0</g:CurrentContractAssets><g:OtherShorttermReceivables contextRef="c178" unitRef="u1" decimals="0">9479671</g:OtherShorttermReceivables><g:OtherShorttermReceivables contextRef="c179" unitRef="u1" decimals="3">2409000</g:OtherShorttermReceivables><g:DeferredIncomeAssets contextRef="c178" unitRef="u1" decimals="0">36200</g:DeferredIncomeAssets><g:DeferredIncomeAssets contextRef="c179" unitRef="u1" decimals="3">1208000</g:DeferredIncomeAssets><g:ShorttermReceivables contextRef="c178" unitRef="u1" decimals="0">17253954</g:ShorttermReceivables><g:ShorttermReceivables contextRef="c179" unitRef="u1" decimals="3">13566000</g:ShorttermReceivables><g:CashAndCashEquivalents contextRef="c178" unitRef="u1" decimals="0">431379</g:CashAndCashEquivalents><g:CashAndCashEquivalents contextRef="c179" unitRef="u1" decimals="3">709000</g:CashAndCashEquivalents><g:CurrentAssets contextRef="c178" unitRef="u1" decimals="0">21153288</g:CurrentAssets><g:CurrentAssets contextRef="c179" unitRef="u1" decimals="3">17349000</g:CurrentAssets><g:Assets contextRef="c178" unitRef="u1" decimals="0">28903962</g:Assets><g:Assets contextRef="c179" unitRef="u1" decimals="3">25665000</g:Assets><g:ContributedCapital contextRef="c178" unitRef="u1" decimals="0">500000</g:ContributedCapital><g:ContributedCapital contextRef="c179" unitRef="u1" decimals="3">500000</g:ContributedCapital><g:RetainedEarnings contextRef="c178" unitRef="u1" decimals="0">16363982</g:RetainedEarnings><g:RetainedEarnings contextRef="c179" unitRef="u1" decimals="3">14637000</g:RetainedEarnings><g:ProposedDividendRecognisedInEquity contextRef="c178" unitRef="u1" decimals="0">3100000</g:ProposedDividendRecognisedInEquity><g:ProposedDividendRecognisedInEquity contextRef="c179" unitRef="u1" decimals="3">3100000</g:ProposedDividendRecognisedInEquity><g:Equity contextRef="c178" unitRef="u1" decimals="0">19963982</g:Equity><g:Equity contextRef="c179" unitRef="u1" decimals="3">18237000</g:Equity><g:ProvisionsForDeferredTax contextRef="c178" unitRef="u1" decimals="0">4364</g:ProvisionsForDeferredTax><g:ProvisionsForDeferredTax contextRef="c179" unitRef="u1" decimals="3">0</g:ProvisionsForDeferredTax><g:Provisions contextRef="c178" unitRef="u1" decimals="0">4364</g:Provisions><g:Provisions contextRef="c179" unitRef="u1" decimals="3">0</g:Provisions><g:LongtermDebtToBanks contextRef="c178" unitRef="u1" decimals="0">1228230</g:LongtermDebtToBanks><g:LongtermDebtToBanks contextRef="c179" unitRef="u1" decimals="3">1590000</g:LongtermDebtToBanks><g:LongtermLiabilitiesOtherThanProvisions contextRef="c178" unitRef="u1" decimals="0">1228230</g:LongtermLiabilitiesOtherThanProvisions><g:LongtermLiabilitiesOtherThanProvisions contextRef="c179" unitRef="u1" decimals="3">1590000</g:LongtermLiabilitiesOtherThanProvisions><g:ShorttermMortgageDebt contextRef="c178" unitRef="u1" decimals="0">360000</g:ShorttermMortgageDebt><g:ShorttermMortgageDebt contextRef="c179" unitRef="u1" decimals="3">360000</g:ShorttermMortgageDebt><g:ShorttermDebtToBanks contextRef="c178" unitRef="u1" decimals="0">1581139</g:ShorttermDebtToBanks><g:ShorttermDebtToBanks contextRef="c179" unitRef="u1" decimals="3">820000</g:ShorttermDebtToBanks><g:ShorttermTradePayables contextRef="c178" unitRef="u1" decimals="0">3388391</g:ShorttermTradePayables><g:ShorttermTradePayables contextRef="c179" unitRef="u1" decimals="3">2578000</g:ShorttermTradePayables><g:ShorttermTaxPayables contextRef="c178" unitRef="u1" decimals="0">1384353</g:ShorttermTaxPayables><g:ShorttermTaxPayables contextRef="c179" unitRef="u1" decimals="3">1208000</g:ShorttermTaxPayables><g:ShortermDerivativeFinancialInstrumentsLiabilities contextRef="c178" unitRef="u1" decimals="0">0</g:ShortermDerivativeFinancialInstrumentsLiabilities><g:ShortermDerivativeFinancialInstrumentsLiabilities contextRef="c179" unitRef="u1" decimals="3">217000</g:ShortermDerivativeFinancialInstrumentsLiabilities><g:ShorttermDeferredIncome contextRef="c178" unitRef="u1" decimals="0">8085</g:ShorttermDeferredIncome><g:ShorttermDeferredIncome contextRef="c179" unitRef="u1" decimals="3">9000</g:ShorttermDeferredIncome><g:ShorttermLiabilitiesOtherThanProvisions contextRef="c178" unitRef="u1" decimals="0">7707386</g:ShorttermLiabilitiesOtherThanProvisions><g:ShorttermLiabilitiesOtherThanProvisions contextRef="c179" unitRef="u1" decimals="3">5838000</g:ShorttermLiabilitiesOtherThanProvisions><g:LiabilitiesOtherThanProvisions contextRef="c178" unitRef="u1" decimals="0">8935616</g:LiabilitiesOtherThanProvisions><g:LiabilitiesOtherThanProvisions contextRef="c179" unitRef="u1" decimals="3">7428000</g:LiabilitiesOtherThanProvisions><g:LiabilitiesAndEquity contextRef="c178" unitRef="u1" decimals="0">28903962</g:LiabilitiesAndEquity><g:LiabilitiesAndEquity contextRef="c179" unitRef="u1" decimals="3">25665000</g:LiabilitiesAndEquity><g:Equity contextRef="c188" unitRef="u1" decimals="0">500000</g:Equity><g:Equity contextRef="c209" unitRef="u1" decimals="0">14637504</g:Equity><g:Equity contextRef="c215" unitRef="u1" decimals="0">3100000</g:Equity><g:ProfitLoss contextRef="c208" unitRef="u1" decimals="0">1726478</g:ProfitLoss><g:ProfitLoss contextRef="c214" unitRef="u1" decimals="0">3100000</g:ProfitLoss><g:DividendPaid contextRef="c214" unitRef="u1" decimals="0">-3100000</g:DividendPaid><g:Equity contextRef="c189" unitRef="u1" decimals="0">500000</g:Equity><g:Equity contextRef="c210" unitRef="u1" decimals="0">16363982</g:Equity><g:Equity contextRef="c216" unitRef="u1" decimals="0">3100000</g:Equity><g:AverageNumberOfEmployees contextRef="c40" unitRef="u0" decimals="0">4</g:AverageNumberOfEmployees><g:AverageNumberOfEmployees contextRef="c182" unitRef="u0" decimals="0">5</g:AverageNumberOfEmployees><g:WagesAndSalaries contextRef="c40" unitRef="u1" decimals="0">2218854</g:WagesAndSalaries><g:WagesAndSalaries contextRef="c182" unitRef="u1" decimals="3">2795000</g:WagesAndSalaries><g:PostemploymentBenefitExpense contextRef="c40" unitRef="u1" decimals="0">1819509</g:PostemploymentBenefitExpense><g:PostemploymentBenefitExpense contextRef="c182" unitRef="u1" decimals="3">1841000</g:PostemploymentBenefitExpense><g:SocialSecurityContributions contextRef="c40" unitRef="u1" decimals="0">42580</g:SocialSecurityContributions><g:SocialSecurityContributions contextRef="c182" unitRef="u1" decimals="3">68000</g:SocialSecurityContributions><g:EmployeeBenefitsExpense contextRef="c40" unitRef="u1" decimals="0">4080943</g:EmployeeBenefitsExpense><g:EmployeeBenefitsExpense contextRef="c182" unitRef="u1" decimals="3">4704000</g:EmployeeBenefitsExpense><g:CurrentTaxExpense contextRef="c40" unitRef="u1" decimals="0">1384353</g:CurrentTaxExpense><g:CurrentTaxExpense contextRef="c182" unitRef="u1" decimals="3">1208000</g:CurrentTaxExpense><g:AdjustmentsForDeferredTax contextRef="c40" unitRef="u1" decimals="0">32038</g:AdjustmentsForDeferredTax><g:AdjustmentsForDeferredTax contextRef="c182" unitRef="u1" decimals="3">102000</g:AdjustmentsForDeferredTax><g:PropertyPlantAndEquipmentGross contextRef="c494" unitRef="u1" decimals="0">2935622</g:PropertyPlantAndEquipmentGross><g:PropertyPlantAndEquipmentGross contextRef="c519" unitRef="u1" decimals="0">4211030</g:PropertyPlantAndEquipmentGross><g:PropertyPlantAndEquipmentGross contextRef="c496" unitRef="u1" decimals="0">2935622</g:PropertyPlantAndEquipmentGross><g:PropertyPlantAndEquipmentGross contextRef="c521" unitRef="u1" decimals="0">4211030</g:PropertyPlantAndEquipmentGross><g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="c494" unitRef="u1" decimals="0">729491</g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment><g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="c519" unitRef="u1" decimals="0">3233563</g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment><g:DepreciationOfPropertyPlantAndEquipment contextRef="c492" unitRef="u1" decimals="0">77245</g:DepreciationOfPropertyPlantAndEquipment><g:DepreciationOfPropertyPlantAndEquipment contextRef="c517" unitRef="u1" decimals="0">261532</g:DepreciationOfPropertyPlantAndEquipment><g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="c496" unitRef="u1" decimals="0">806736</g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment><g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment contextRef="c521" unitRef="u1" decimals="0">3495095</g:AccumulatedImpairmentLossesAndDepreciationOfPropertyPlantAndEquipment><g:PropertyPlantAndEquipment contextRef="c496" unitRef="u1" decimals="0">2128886</g:PropertyPlantAndEquipment><g:PropertyPlantAndEquipment contextRef="c521" unitRef="u1" decimals="0">715935</g:PropertyPlantAndEquipment><g:InvestmentsGross contextRef="c561" unitRef="u1" decimals="0">4905853</g:InvestmentsGross><g:InvestmentsGross contextRef="c562" unitRef="u1" decimals="0">4905853</g:InvestmentsGross><g:LongtermInvestmentsAndReceivables contextRef="c562" unitRef="u1" decimals="0">4905853</g:LongtermInvestmentsAndReceivables><g:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore contextRef="c178" unitRef="u1" decimals="0">100000</g:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore><g:ClassOfReportingEntity contextRef="c40">Regnskabsklasse B</g:ClassOfReportingEntity><g:SelectedElementsFromReportingClassC contextRef="c40">true</g:SelectedElementsFromReportingClassC><g:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="c40">true</g:AccountingPoliciesAreUnchangedFromPreviousPeriod><e:IdentificationOfApprovedAnnualReport contextRef="c40">Bestyrelsen og direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. januar - 31. december 2024 for Ole's Olie A/S.
+
+
+</e:IdentificationOfApprovedAnnualReport><e:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="c40">Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+
+
+</e:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement><e:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="c40">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2024 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2024.
+
+
+
+</e:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults><e:ManagementsStatementAboutManagementsReview contextRef="c40">Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.
+
+
+
+
+</e:ManagementsStatementAboutManagementsReview><e:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="c40">Årsrapporten indstilles til generalforsamlingens godkendelse. 
+
+</e:RecommendationForApprovalOfAnnualReportByGeneralMeeting><f:AddresseeOfAuditorsReportOnExtendedReviewOfFinancialStatements contextRef="c40">Til kapitalejeren i Ole's Olie A/S
+</f:AddresseeOfAuditorsReportOnExtendedReviewOfFinancialStatements><f:OpinionOnFinancialStatementsExtendedReview contextRef="c40">Vi har udført udvidet gennemgang af årsregnskabet for Ole's Olie A/S for regnskabsåret 1. januar - 31. december 2024, der omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder anvendt regnskabspraksis. Årsregnskabet udarbejdes efter årsregnskabsloven. 
+Baseret på det udførte arbejde er det vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2024 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2024 i overensstemmelse med årsregnskabsloven. 
+</f:OpinionOnFinancialStatementsExtendedReview><f:DescriptionOfQualificationsOfFinancialStatementsExtendedReview contextRef="c40">Grundlag for konklusion 
+Grundlag for konklusion
+Vi har udført vores udvidede gennemgang i overensstemmelse med Erhvervsstyrelsens erklæringsstandard for små virksomheder og FSR – danske revisorers standard om udvidet gennemgang af årsregnskaber, der udarbejdes efter årsregnskabsloven. Vores ansvar ifølge disse standarder og krav er nærmere beskrevet i afsnittet ”Revisors ansvar for den udvidede gennemgang af årsregnskabet”. Vi er uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i henhold til disse krav og IESBA Code. Det er vores opfattelse, at det opnåede bevis er tilstrækkeligt og egnet som grundlag for vores konklusion. 
+</f:DescriptionOfQualificationsOfFinancialStatementsExtendedReview><f:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatementsExtendedReview contextRef="c40">Ledelsens ansvar for årsregnskabet
+
+Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overensstemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som ledelsen anser for nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl. 
+
+Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt at udarbejde årsregnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre dette. 
+</f:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatementsExtendedReview><f:StatementOfAuditorsResponsibilityExtendedReview contextRef="c40">Vores ansvar er at udtrykke en konklusion om årsregnskabet. Dette kræver, at vi planlægger og udfører handlinger med henblik på at opnå begrænset sikkerhed for vores konklusion om årsregnskabet og derudover udfører specifikt krævede supplerende handlinger med henblik på at opnå yderligere sikkerhed for vores konklusion. 
+
+En udvidet gennemgang omfatter handlinger, der primært består af forespørgsler til ledelsen og, hvor det er hensigtsmæssigt, andre i virksomheden, analytiske handlinger og de specifikt krævede supplerende handlinger samt vurdering af det opnåede bevis. 
+
+Omfanget af handlinger, der udføres ved en udvidet gennemgang, er mindre end ved en revision, og vi udtrykker derfor ingen revisionskonklusion om årsregnskabet. 
+</f:StatementOfAuditorsResponsibilityExtendedReview><f:StatementOnManagementsReviewAuditorsReportOnExtendedReviewFinancialStatementsExtendedReview contextRef="c40">Udtalelse om ledelsesberetningen
+
+Ledelsen er ansvarlig for ledelsesberetningen. 
+
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for konklusion med sikkerhed om ledelsesberetningen. 
+
+I tilknytning til vores udvidede gennemgang af årsregnskabet er det vores ansvar at læse ledelsesberetningen og i den forbindelse overveje, om ledelsesberetningen er væsentligt inkonsistent med årsregnskabet eller vores viden opnået ved den udvidede gennemgang eller på anden måde synes at indeholde væsentlig fejlinformation. 
+
+Vores ansvar er derudover at overveje, om ledelsesberetningen indeholder krævede oplysninger i henhold til årsregnskabsloven. 
+
+Baseret på det udførte arbejde er det vores opfattelse, at ledelsesberetningen er i overensstemmelse med årsregnskabet og er udarbejdet i overensstemmelse med årsregnskabslovens krav. Vi har ikke fundet væsentlig fejlinformation i ledelsesberetningen. 
+</f:StatementOnManagementsReviewAuditorsReportOnExtendedReviewFinancialStatementsExtendedReview><h:DescriptionOfPrimaryActivitiesOfEntity contextRef="c40">Væsentligste aktiviteter
+Selskabets væsentligste aktivitet er at drive handel med olieprodukter. 
+</h:DescriptionOfPrimaryActivitiesOfEntity><h:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod contextRef="c40">Betydningsfulde begivenheder, indtruffet efter regnskabsårets afslutning
+Der er ikke efter regnskabsårets afslutning indtruffet begivenheder af væsentlig betydning for selskabets finansielle stilling.</h:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod><g:DisclosureOfEquity contextRef="c40">kr.
+Aktiekapital
+Overført overskud
+Foreslået udbytte for regnskabsåret
+I alt
+
+
+Egenkapital 1. januar 2024
+500.000
+14.637.504
+3.100.000
+18.237.504
+
+
+
+
+
+Forslag til resultatdisponering 
+
+1.726.478
+3.100.000
+4.826.478
+
+
+
+
+
+Transaktioner med ejere
+Ordinært udbytte
+
+
+-3.100.000
+-3.100.000
+
+
+
+
+
+Egenkapital 31. december 2024
+500.000
+16.363.982
+3.100.000
+19.963.982
+
+
+
+
+
+
+
+
+
+
+
+</g:DisclosureOfEquity><g:DisclosureOfEmployeeBenefitsExpense contextRef="c40">1 | Personaleomkostninger
+
+
+
+Antal heltidsbeskæftigede personer i gennemsnit:
+4
+5
+
+
+
+
+
+Løn og gager 
+2.218.854
+2.795
+
+Pensioner 
+1.819.509
+1.841
+
+Andre omkostninger til social sikring 
+42.580
+68
+
+
+
+
+
+
+4.080.943
+4.704
+
+
+</g:DisclosureOfEmployeeBenefitsExpense><g:DisclosureOfPropertyPlantAndEquipment contextRef="c40">3 | Materielle anlægsaktiver
+
+
+
+
+
+
+
+kr.
+Grunde og bygninger
+Andre anlæg, driftsmateriel og inventar
+
+
+
+
+
+Kostpris 1. januar 2024 
+2.935.622
+4.211.030
+
+Kostpris 31. december 2024 
+2.935.622
+4.211.030
+
+
+
+
+
+Af- og nedskrivninger 1. januar 2024 
+729.491
+3.233.563
+
+Årets afskrivninger  
+77.245
+261.532
+
+Af- og nedskrivninger 31. december 2024 
+806.736
+3.495.095
+
+
+
+
+
+Regnskabsmæssig værdi 31. december 2024
+2.128.886
+715.935
+
+
+</g:DisclosureOfPropertyPlantAndEquipment><g:DisclosureOfInvestments contextRef="c40">4 | Finansielle anlægsaktiver
+
+
+
+
+
+
+
+kr.
+Andre tilgodehavender
+
+
+
+Kostpris 1. januar 2024 
+4.905.853
+Kostpris 31. december 2024 
+4.905.853
+
+
+Regnskabsmæssig værdi 31. december 2024
+4.905.853
+
+
+
+</g:DisclosureOfInvestments><g:DisclosureOfScopeAndNatureOfDerivativeFinancialInstruments contextRef="c40">5 | Afledte finansielle instrumenter
+
+
+
+Derivater indgået til sikring af kundekontrakter vedrørende dieselolie.
+
+Valuta
+Betaling/udløb
+Tilgodehavende
+Gæld
+CBM (m3)
+Netto
+værdi
+
+
+
+
+
+
+
+
+dkr.
+Jyske Bank Futures
+122.992
+0
+0
+0
+
+dkr.
+Derivater 0 - 3 mdr
+0
+0
+155
+51.390
+
+dkr.
+Derivater 3 - 12 mdr
+0
+0
+483
+71.602
+
+
+
+122.992
+0
+638
+122.992
+
+</g:DisclosureOfScopeAndNatureOfDerivativeFinancialInstruments><g:DisclosureOfLongtermLiabilities contextRef="c40">6 | Langfristede gældsforpligtelser
+
+
+
+
+31/12 2024
+Afdrag
+Restgæld
+31/12 2023
+kr.
+gæld i alt
+næste år
+efter 5 år
+gæld i alt
+
+
+
+
+
+Banklån 
+1.588.230
+360.000
+100.000
+1.949.983
+
+
+
+
+
+
+1.588.230
+360.000
+100.000
+1.949.983
+
+</g:DisclosureOfLongtermLiabilities><g:DisclosureOfContingentLiabilities contextRef="c40">Eventualforpligtelser
+
+Selskabet har indgået operationelle leasingkontrakter med en gennemsnitlig restløbetid 63 måneder og en samletforpligtelse på tkr. 1404.  Tilbagetrædelseserklæring  Selskabet har overfor Kierstein Byg ApS afgivet tilbagtrædelsesserklæring vedrørende tilgodehavendet hos Kierstein Byg ApS indtil den 31. december 2025. Den regnskabsmæssige værdi af tilgodehavendet udgør tkr. 14.386 pr. 31. december 2024.
+
+
+
+
+
+Hæftelse i sambeskatningen
+Selskabet hæfter solidarisk sammen med moderselskabet og de øvrige selskaber i den sambeskattede koncern for skat af koncernens sambeskattede indkomst og for eventuelle kildeskatter såsom udbytteskat mv.  Skyldig skat af koncernens sambeskattede indkomst fremgår af årsrapporten for Lamaja Holding ApS, der er administrationsselskab for sambeskatningen.
+</g:DisclosureOfContingentLiabilities><g:DisclosureOfCollateralsAndAssetsPledgesAsSecurity contextRef="c40">8 | Pantsætninger og sikkerhedsstillelser
+
+
+
+
+Til sikkerhed for gæld til pengeinstitut er der afgivet virksomhedspant på 10 mio. kr. med pant i selskabets driftsmidler, varelager og tilgodehavender fra salg med en samlet regnskabsmæssig værdi på i alt 10.313 tkr. pr. 31. december 2024.  Herudover er til sikkerhed for gæld til pengeinstitut afgivet pant i et ejerpantebrev på 450 tkr. i selskabets ejendom på Damhusvej 16, Ringe. Ejendommens regnskabsmæssige værdi udgør på statusdagen 2.129 tkr.   Selskabet har overfor pengeinstitut afgivet selvskyldnerkaution for Kierstein Byg ApS' engagement i pengeinstitut. Kierstein Byg ApS' gæld til pengeinstitut udgør pr. 31. december 2024 i alt 0 tkr.  Til sikkerhed for finansielle kontrakter i Jyske Bank A/S, er der af SparNord stillet garantiforpligtelse på tkr. 600.  
+
+
+
+
+</g:DisclosureOfCollateralsAndAssetsPledgesAsSecurity><g:InformationOnReportingClassOfEntity contextRef="c40">Årsrapporten for Ole's Olie A/S for 2024 er aflagt i overensstemmelse med den danske årsregnskabslovs bestemmelser for virksomheder i regnskabsklasse B med tilvalg af regler fra regnskabsklasse C. 
+Regnskabsklasse B1
+true
+true
+Årsrapporten er udarbejdet efter samme regnskabspraksis som sidste år. 
+</g:InformationOnReportingClassOfEntity><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="c40">Nettoomsætning
+
+
+Nettoomsætning ved salg af gas- og olieprodukter handelsvarer og færdigvarer indregnes i resultatop- gørelsen, såfremt levering og risikoovergang til køber har fundet sted inden årets udgang og såfremt indtægten kan opgøres pålideligt og forventes modtaget. Nettoomsætning indregnes ekskl. moms og afgifter og med fradrag af rabatter i forbindelse med salget. 
+
+Nettoomsætningen indregnes ekskl. moms og med fradrag af de afgifter og rabatter, der kan henføres til salget. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCostOfSales contextRef="c40">Vareforbrug
+
+Vareforbrug omfatter omkostninger, der afholdes for at opnå årets nettoomsætning. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCostOfSales><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome contextRef="c40">Andre driftsindtægter
+
+Andre driftsindtægter indeholder regnskabsposter af sekundær karakter i forhold til selskabets aktiviteter, herunder fortjeneste ved salg af immaterielle- og materielle anlægsaktiver. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="c40">Andre eksterne omkostninger
+
+Andre eksterne omkostninger omfatter omkostninger til salg, reklame, administration, lokaler, tab på debitorer, leasingomkostninger mv. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense contextRef="c40">Personaleomkostninger
+
+Personaleomkostninger omfatter løn og gager, inklusive feriepenge og pensioner samt andre omkostninger til social sikring mv. til selskabets medarbejdere. I personaleomkostninger er fratrukket modtagne godtgørelser fra offentlige myndigheder. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="c40">Finansielle indtægter og omkostninger
+
+
+Finansielle indtægter og omkostninger indeholder renteindtægter og -omkostninger, amortisering af finansielle aktiver og forpligtelser samt tillæg og godtgørelse under acontoskatteordningen mv. Finansielle indtægter og omkostninger indregnes med de beløb, der vedrører regnskabsåret. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="c40">Skat af årets resultat
+
+
+Årets skat, som består af årets aktuelle skat og forskydning i udskudt skat, indregnes i resultatopgørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del, der kan henføres til posteringer direkte på egenkapitalen. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="c40">Materielle anlægsaktiver
+
+
+Grunde og bygninger, andre anlæg, driftsmateriel og inventar måles til kostpris med fradrag af akkumulerede af- og nedskrivninger. Der afskrives ikke på grunde. 
+
+Afskrivningsgrundlaget er kostpris med fradrag af den skønnede restværdi efter afsluttet brugstid. 
+
+Kostprisen omfatter anskaffelsesprisen samt omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klar til at blive taget i brug. 
+
+Der foretages lineære afskrivninger baseret på følgende vurdering af aktivernes forventede brugstider og restværdi: 
+
+Brugstid Restværdi
+
+
+Grunde og bygninger  30-40 år 25-50%
+
+Andre anlæg, driftsmateriel og inventar  5-10 år 0 %
+
+Fortjeneste eller tab ved salg af materielle anlægsaktiver opgøres som forskellen mellem salgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet. Fortjeneste eller tab indregnes i resultatopgørelsen under andre driftsindtægter eller andre driftsomkostninger. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestments contextRef="c40">Finansielle anlægsaktiver
+
+
+Andre tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestments><g:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets contextRef="c40">Værdiforringelse af anlægsaktiver
+
+
+Den regnskabsmæssige værdi af materielle anlægsaktiver samt finansielle anlægsaktiver, der ikke måles til dagsværdi, vurderes årligt for indikationer på værdiforringelse ud over det, som udtrykkes ved afskrivning. 
+
+Foreligger der indikationer på værdiforringelse, foretages nedskrivningstest af hvert enkelt aktiv henholdsvis gruppe af aktiver. Der foretages nedskrivning til genindvindingsværdien, hvis denne er lavere end den regnskabsmæssige værdi. 
+
+Genindvindingsværdi er den højeste værdi af nettosalgspris og kapitalværdi. Kapitalværdien opgøres som nutidsværdien af de forventede nettopengestrømme fra anvendelsen af aktivet eller aktivgruppen og forventede nettopengestrømme ved salg af aktivet eller aktivgruppen efter endt brugstid. 
+</g:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories contextRef="c40">Varebeholdninger
+
+
+Varebeholdninger måles til kostpris. I tilfælde, hvor nettorealisationsværdien er lavere end kostprisen, nedskrives til denne lavere værdi. 
+
+Kostpris for handelsvarer samt råvarer og hjælpematerialer opgøres som anskaffelsespris med tillæg af hjemtagelsesomkostninger. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="c40">Tilgodehavender
+
+
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets contextRef="c40">Periodeafgrænsningsposter, aktiver
+
+
+Periodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørende efterfølgende regnskabsår. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="c40">Skyldig skat og udskudt skat
+
+
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter. 
+
+Selskabet er sambeskattet med koncernforbundne danske selskaber. Den aktuelle selskabsskat fordeles mellem de sambeskattede selskaber i forhold til disses skattepligtige indkomster og med fuld fordeling med refusion vedrørende skattemæssige underskud. De sambeskattede selskaber indgår i acontoskatteordningen. Skyldig og tilgodehavende sambeskatningsbidrag indregnes i balancen under henholdsvis omsætningsaktiver og gæld. 
+
+Udskudt skat måles af midlertidige forskelle mellem regnskabsmæssig og skattemæssig værdi af aktiver og forpligtelser. 
+
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud, måles til den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat af fremtidig indtjening, eller ved modregning i udskudte skatteforpligtelser inden for samme juridiske skatteenhed. 
+
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som følge af ændringer i skattesatser indregnes i resultatopgørelsen bortset fra poster, der føres direkte på egenkapitalen. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="c40">Gældsforpligtelser
+
+
+Amortiseret kostpris for kortfristede gældsforpligtelser svarer normalt til nominel værdi. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions><g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeLiabilities contextRef="c40">Periodeafgrænsningsposter, passiver
+
+
+Periodeafgrænsningsposter indregnet under passiver omfatter modtagne betalinger vedrørende indtægter i de efterfølgende år. 
+</g:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeLiabilities><g:DescriptionOfAccountingPoliciesRelatedToDerivativeFinancialInstruments contextRef="c40">Afledte finansielle instrumenter
+
+
+Afledte finansielle instrumenter indregnes første gang i balancen til kostpris og måles efterfølgende til dagsværdi. Positive og negative dagsværdier af afledte finansielle instrumenter indregnes henholdsvis som tilgodehavender og forpligtelser. 
+
+Ændring i dagsværdien af afledte finansielle instrumenter, der er klassificeret som og opfylder kriterierne for sikring af dagsværdien af et indregnet aktiv eller en indregnet forpligtelse, indregnes i resultatopgørelsen sammen med eventuelle ændringer i dagsværdien af det sikrede aktiv eller den sikrede forpligtelse. 
+
+Ændring i dagsværdien af afledte finansielle instrumenter, der henføres til sikring af fremtidige pengestrømme, indregnes i resultatopgørelsen. 
+
+Såfremt et sikringsforhold helt eller delvist ikke længere er effektivt, overføres den akkumulerede værdi i egenkapitalen helt eller forholdsmæssigt til de finansielle poster i resultatopgørelsen. Her indregnes også ændringer i dagsværdien på afledte finansielle instrumenter, som selskabet skulle vælge ikke at henføre til regnskabsmæssig sikring. Der indregnes skat af bevægelser på sikringsreserven, som overføres til skat i resultatopgørelsen i takt med at reserven opløses. 
+</g:DescriptionOfAccountingPoliciesRelatedToDerivativeFinancialInstruments><!--Aktuelle periode--><context id="c40"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period></context><!--Slutdato for aktuelle periode--><context id="c178"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period></context><!--Slutdato for forrige periode--><context id="c179"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2023-12-31</instant></period></context><!--Forrige periode--><context id="c182"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2023-01-01</startDate><endDate>2023-12-31</endDate></period></context><!--EG kapital primo--><context id="c188"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-01-01</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:ContributedCapitalMember</xbrldi:explicitMember></scenario></context><!--EG kapital ultimo--><context id="c189"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:ContributedCapitalMember</xbrldi:explicitMember></scenario></context><!--EG resultat bev--><context id="c208"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:RetainedEarningsMember</xbrldi:explicitMember></scenario></context><!--EG resultat primo--><context id="c209"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-01-01</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:RetainedEarningsMember</xbrldi:explicitMember></scenario></context><!--EG resultat ultimo--><context id="c210"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:RetainedEarningsMember</xbrldi:explicitMember></scenario></context><!--EG udbytte bev--><context id="c214"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></scenario></context><!--EG udbytte primo--><context id="c215"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-01-01</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></scenario></context><!--EG udbytte ultimo--><context id="c216"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfEquityDimension">g:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></scenario></context><!--Revisor1 Ny--><context id="c279"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:typedMember dimension="d:IdentificationOfAuditorDimension"><d:auditorIdentifier>1</d:auditorIdentifier></xbrldi:typedMember></scenario></context><!--Mat byg bev--><context id="c492"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfPropertyPlantAndEquipmentDimension">g:LandAndBuildingsMember</xbrldi:explicitMember></scenario></context><!--Mat byg primo--><context id="c494"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-01-01</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfPropertyPlantAndEquipmentDimension">g:LandAndBuildingsMember</xbrldi:explicitMember></scenario></context><!--Mat byg ultimo--><context id="c496"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfPropertyPlantAndEquipmentDimension">g:LandAndBuildingsMember</xbrldi:explicitMember></scenario></context><!--Mat prod bev--><context id="c517"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfPropertyPlantAndEquipmentDimension">g:PlantAndMachineryMember</xbrldi:explicitMember></scenario></context><!--Mat prod primo--><context id="c519"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-01-01</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfPropertyPlantAndEquipmentDimension">g:PlantAndMachineryMember</xbrldi:explicitMember></scenario></context><!--Mat prod ultimo--><context id="c521"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfPropertyPlantAndEquipmentDimension">g:PlantAndMachineryMember</xbrldi:explicitMember></scenario></context><!--Fin andvp primo--><context id="c561"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-01-01</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfInvestmentsDimension">g:OtherInvestmentsMember</xbrldi:explicitMember></scenario></context><!--Fin andvp ultimo--><context id="c562"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><instant>2024-12-31</instant></period><scenario><xbrldi:explicitMember dimension="g:ClassesOfInvestmentsDimension">g:OtherInvestmentsMember</xbrldi:explicitMember></scenario></context><!--Bestyrelse1--><context id="c703"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:typedMember dimension="d:IdentificationOfMemberOfSupervisoryBoardDimension"><d:memberOfBoardIdentifier>1</d:memberOfBoardIdentifier></xbrldi:typedMember></scenario></context><!--Bestyrelse2--><context id="c714"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:typedMember dimension="d:IdentificationOfMemberOfSupervisoryBoardDimension"><d:memberOfBoardIdentifier>2</d:memberOfBoardIdentifier></xbrldi:typedMember></scenario></context><!--Bestyrelse3--><context id="c725"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:typedMember dimension="d:IdentificationOfMemberOfSupervisoryBoardDimension"><d:memberOfBoardIdentifier>3</d:memberOfBoardIdentifier></xbrldi:typedMember></scenario></context><!--Ledelse1--><context id="c820"><entity><identifier scheme="http://www.dcca.dk/cvr">33771657</identifier></entity><period><startDate>2024-01-01</startDate><endDate>2024-12-31</endDate></period><scenario><xbrldi:typedMember dimension="d:IdentificationOfMemberOfExecutiveBoardDimension"><d:memberOfBoardIdentifier>1</d:memberOfBoardIdentifier></xbrldi:typedMember></scenario></context><!--Nogletal 0 dec--><unit id="u0"><measure>xbrli:pure</measure></unit><!--DKK--><unit id="u1"><measure>iso4217:DKK</measure></unit></xbrl>

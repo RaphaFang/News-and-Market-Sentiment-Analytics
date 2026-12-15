@@ -1,0 +1,210 @@
+Kruse Development ApS
+Kattesundet 15 st, 9000 Aalborg
+CVR-nr. 39 26 42 26
+Årsrapport for regnskabsåret 01.07.24 - 30.06.25
+Årsrapporten er godkendt på den
+ordinære generalforsamling, d. 16.12.25
+Sarah Brigitte Kruse-Enevoldsen
+Dirigent
+GODKENDTREVISIONSPARTNERSELSKABVi er et uafhængigt medlem afdet globale rådgivnings- og revisionsnetværk | Aalborg ØstLangagervej 19220 Aalborg Øst | www.beierholm.dkCVR-nr. 32 89 54 68
+Kruse Development ApS
+Indholdsfortegnelse
+Selskabsoplysninger m.v.3
+Ledelsespåtegning4
+Revisors erklæring om opstilling af finansielle oplysninger5
+Resultatopgørelse6
+Balance7
+Egenkapitalopgørelse8
+Noter9 - 14
+2
+Kruse Development ApS
+Selskabsoplysninger m.v.
+Selskabet
+Kruse Development ApS
+c/o Sarah Kruse
+Kattesundet 15 st
+9000 Aalborg
+Danmark
+Telefon: 22 25 35 16
+Hjemsted: Aalborg
+CVR-nr.: 39 26 42 26
+Regnskabsår: 01.07 - 30.06
+Direktion
+Sarah Brigitte Kruse-Enevoldsen
+Revisor
+Beierholm
+Godkendt Revisionspartnerselskab
+3
+Kruse Development ApS
+Ledelsespåtegning
+Jeg har dags dato aflagt årsrapporten for regnskabsåret 01.07.24 - 30.06.25 for Kruse Development ApS.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Årsregnskabet er ikke revideret, og jeg erklærer, at betingelserne herfor er opfyldt.
+Det er min opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 30.06.25 og resultatet af selskabets aktiviteter for regnskabsåret 01.07.24 - 30.06.25.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Aalborg, den 17. november 2025
+Direktionen
+Sarah Brigitte Kruse-Enevoldsen
+4
+Kruse Development ApS
+Revisors erklæring om opstilling af finansielle oplysninger
+Til den daglige ledelse i Kruse Development ApS
+Vi har opstillet årsregnskabet for Kruse Development ApS for regnskabsåret 01.07.24 - 30.06.25 på grundlag af selskabets bogføring og øvrige oplysninger, som den daglige ledelse har tilvejebragt.
+Årsregnskabet omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder oplysning om anvendt regnskabspraksis.
+Vi har udført opgaven i overensstemmelse med ISRS 4410 vedrørende opgaver om opstilling af finansielle oplysninger.
+Vi har anvendt vores faglige ekspertise til at assistere den daglige ledelse med at udarbejde og præsentere årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) herunder principper om integritet, objektivitet, professionel kompetence og fornøden omhu.
+Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillingen af årsregnskabet, er den daglige ledelses ansvar.
+Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, den daglige ledelse har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller gennemgangskonklusion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+Aalborg, den 17. november 2025
+Beierholm
+Godkendt Revisionspartnerselskab
+CVR-nr. 32 89 54 68
+Martin Ødum Madsen
+Statsaut. revisor
+MNE-nr. mne45893
+5
+Kruse Development ApS
+Resultatopgørelse
+2024/25 | 2023/24
+Note | DKK | DKK
+Bruttofortjeneste | 801.138 | 659.591
+2 | Personaleomkostninger | -776.995 | -695.481
+Resultat før af- og nedskrivninger | 24.143 | -35.890
+3 | Finansielle indtægter | 6.284 | 20.242
+4 | Finansielle omkostninger | -25.011 | -1.723
+Resultat før skat | 5.416 | -17.371
+Skat af årets resultat | -7.136 | -1.325
+Årets resultat | -1.720 | -18.696
+Forslag til resultatdisponering
+Overført resultat | -1.720 | -18.696
+I alt | -1.720 | -18.696
+6
+Kruse Development ApS
+Balance
+AKTIVER
+30.06.25 | 30.06.24
+Note | DKK | DKK
+Tilgodehavender fra salg og tjenesteydelser | 250.586 | 125.000
+Andre tilgodehavender | 341.327 | 223.674
+Tilgodehavender i alt | 591.913 | 348.674
+Andre værdipapirer og kapitalandele | 13.188 | 36.168
+Værdipapirer og kapitalandele i alt | 13.188 | 36.168
+Likvide beholdninger | 116.549 | 216.153
+Omsætningsaktiver i alt | 721.650 | 600.995
+Aktiver i alt | 721.650 | 600.995
+PASSIVER
+Selskabskapital | 40.000 | 40.000
+Overført resultat | 48.804 | 50.524
+Egenkapital i alt | 88.804 | 90.524
+Leverandører af varer og tjenesteydelser | 107.125 | 308.500
+Gæld til tilknyttede virksomheder | 37.362 | 25.668
+Selskabsskat | 6.461 | 4.499
+Anden gæld | 481.898 | 171.804
+Kortfristede gældsforpligtelser i alt | 632.846 | 510.471
+Gældsforpligtelser i alt | 632.846 | 510.471
+Passiver i alt | 721.650 | 600.995
+5 | Oplysninger om dagsværdi
+7
+Kruse Development ApS
+Egenkapitalopgørelse
+Beløb i DKK | Selskabskapital | Overført resultat | Egenkapital i alt
+Egenkapitalopgørelse for 01.07.23 - 30.06.24
+Saldo pr. 01.07.23 | 40.000 | 69.220 | 109.220
+Forslag til resultatdisponering | 0 | -18.696 | -18.696
+Saldo pr. 30.06.24 | 40.000 | 50.524 | 90.524
+Egenkapitalopgørelse for 01.07.24 - 30.06.25
+Saldo pr. 01.07.24 | 40.000 | 50.524 | 90.524
+Forslag til resultatdisponering | 0 | -1.720 | -1.720
+Saldo pr. 30.06.25 | 40.000 | 48.804 | 88.804
+8
+Kruse Development ApS
+Noter
+1.Væsentligste aktiviteter
+Selskabets aktiviteter består i at drive virksomhed med handel og service, samt enhver i forbindelse hermed stående virksomhed.
+2024/25 | 2023/24
+DKK | DKK
+2.Personaleomkostninger
+Lønninger | 640.000 | 640.000
+Pensioner | 73.500 | 14.625
+Andre personaleomkostninger | 63.495 | 40.856
+I alt | 776.995 | 695.481
+Gennemsnitligt antal beskæftigede i året | 1 | 1
+3.Finansielle indtægter
+Renteindtægter fra tilknyttede virksomheder | 187 | 0
+Renteindtægter i øvrigt | 6.097 | 565
+Øvrige finansielle indtægter | 0 | 19.677
+Øvrige finansielle indtægter | 6.097 | 20.242
+I alt | 6.284 | 20.242
+9
+Kruse Development ApS
+Noter
+2024/25 | 2023/24
+DKK | DKK
+4.Finansielle omkostninger
+Renteomkostninger fra tilknyttede virksomheder | 1.692 | 288
+Renteomkostninger i øvrigt | 606 | 1.435
+Dagsværdiregulering af afledte finansielle instrumenter | 22.713 | 0
+Øvrige finansielle omkostninger | 23.319 | 1.435
+I alt | 25.011 | 1.723
+5.Oplysninger om dagsværdi
+Beløb i DKK | Børsnoterede værdipapirer og kapitalandele
+Dagsværdi pr. 30.06.25 | 13.188
+Årets urealiserede ændringer af dagsværdi indregnet i resultatopgørelsen | -22.713
+10
+Kruse Development ApS
+Noter
+6.Anvendt regnskabspraksis
+GENERELT
+Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven for virksomheder i regnskabsklasse B med tilvalg af bestemmelser fra en højere regnskabsklasse.
+Den anvendte regnskabspraksis er uændret i forhold til foregående år.
+Generelt om indregning og måling
+I resultatopgørelsen indregnes indtægter i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser. I resultatopgørelsen indregnes ligeledes alle omkostninger, herunder afskrivninger og nedskrivninger.
+I balancen indregnes aktiver, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt. Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet nedenfor for hver enkelt regnskabspost.
+Ved indregning og måling tages hensyn til forudsigelige tab og risici, der fremkommer inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+RESULTATOPGØRELSE
+Bruttofortjeneste
+Bruttofortjeneste indeholder nettoomsætning og omkostninger til råvarer og hjælpematerialer samt andre eksterne omkostninger.
+Nettoomsætning
+Indtægter fra salg af tjenesteydelser indregnes i resultatopgørelsen i takt med levering af tjenesteydelserne (leveringsmetoden). Nettoomsætningen måles til salgsværdien af det fastsatte vederlag ekskl. moms og afgifter opkrævet på vegne af tredjemand samt med fradrag af rabatter.
+11
+Kruse Development ApS
+Noter
+6.Anvendt regnskabspraksis - fortsat -
+Omkostninger til råvarer og hjælpematerialer
+Omkostninger til råvarer og hjælpematerialer omfatter årets forbrug af råvarer og hjælpematerialer med tillæg af eventuelle forskydninger i lagerbeholdningen, herunder evt. svind.
+Under omkostninger til råvarer og hjælpematerialer indregnes tillige nedskrivninger på lagerbeholdninger af råvarer og hjælpematerialer i det omfang, de ikke overstiger normale nedskrivninger.
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til salg og reklame, administration og lokaler i det omfang, de ikke overstiger normale nedskrivninger.
+Personaleomkostninger
+Personaleomkostninger omfatter løn, gager samt øvrige personalerelaterede omkostninger.
+Andre finansielle poster
+Under andre finansielle poster indregnes renteindtægter og renteomkostninger, gevinster og tab på andre værdipapirer og kapitalandele m.v.
+Skat af årets resultat
+Årets aktuelle og udskudte skatter indregnes i resultatopgørelsen som skat af årets resultat med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der kan henføres til poster indregnet direkte i egenkapitalen.
+Selskabet er sambeskattet med danske koncernforbundne virksomheder.
+Den aktuelle danske selskabsskat fordeles ved afregning af sambeskatningsbidrag mellem de sambeskattede virksomheder i forhold til disses skattepligtige indkomster. I tilknytning hertil modtager virksomheder med skattemæssigt underskud sambeskatningsbidrag fra virksomheder, der har kunnet anvende dette underskud til nedsættelse af eget skattemæssigt overskud.
+12
+Kruse Development ApS
+Noter
+6.Anvendt regnskabspraksis - fortsat -
+BALANCE
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til pålydende værdi med fradrag af nedskrivninger til imødegåelse af tab.
+Nedskrivninger til imødegåelse af tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender, når der på individuelt niveau foreligger en objektiv indikation på, at et tilgodehavende er værdiforringet.
+Andre værdipapirer og kapitalandele
+Andre værdipapirer måles til dagsværdi svarende til kursværdien på balancedagen.
+Likvide beholdninger
+Likvide beholdninger omfatter indestående på bankkonti.
+Aktuelle og udskudte skatter
+Skyldig og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst, reguleret for betalte acontoskatter.
+Skyldige og tilgodehavende sambeskatningsbidrag indregnes i balancen som selskabsskat under tilgodehavender eller gældsforpligtelser.
+Udskudte skatteforpligtelser og udskudte skatteaktiver beregnes af alle midlertidige forskelle mellem regnskabsmæssige og skattemæssige værdier af aktiver og forpligtelser. Der indregnes dog ikke udskudt skat af midlertidige forskelle vedrørende skattemæssigt ikke afskrivningsberettiget goodwill samt andre poster, hvor midlertidige forskelle, bortset fra virksomhedsovertagelser, er opstået på anskaffelsestidspunktet uden at have effekt på resultat eller skattepligtig indkomst. I de tilfælde, hvor opgørelse af skatteværdien kan foretages efter forskellige beskatningsregler, måles udskudt skat på grundlag af den af ledelsen planlagte anvendelse af aktivet henholdsvis afvikling af forpligtelsen.
+Udskudte skatteaktiver indregnes med den værdi, de efter vurdering forventes at kunne realiseres til ved modregning i udskudte skatteforpligtelser eller ved udligning i skat af fremtidig indtjening.
+13
+Kruse Development ApS
+Noter
+6.Anvendt regnskabspraksis - fortsat -
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat.
+Gældsforpligtelser
+Kortfristede finansielle gældsforpligtelser måles til amortiseret kostpris, hvilket normalt svarer til gældens pålydende værdi. Øvrige kortfristede gældsforpligtelser måles til nettorealisationsværdi.
+14

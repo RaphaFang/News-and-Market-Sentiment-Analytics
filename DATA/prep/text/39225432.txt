@@ -1,0 +1,1343 @@
+CI II US AIV Non-QFPF K/S
+Gdanskgade 18, 12.
+2150 Nordhavn
+CVR No. 37789410
+Annual report 2025
+The Annual General Meeting adopted the
+annual report on 18.03.2026
+Aurore Perleau
+Chairman of the General Meeting
+CI II US AIV Non-QFPF K/S | Contents 1
+Contents
+Fund details 2
+Statement by the General Partner on the annual report 3
+Management commentary 4
+Independent auditor's report 8
+Statement of comprehensive income 11
+Statement of financial position as at 31.12.2025 12
+Statement of changes in net assets attributable to the Limited Partners 14
+Statement of cash flows 15
+Table of notes 16
+Notes to the financial statements 17
+Appendix 1 - Information according to the Alternative Investment Fund
+Managers Directive (unaudited)
+38
+Supplementary report on disclosures in accordance with the SFDR
+(unaudited)
+40
+CI II US AIV Non-QFPF K/S | Fund details 2
+Fund details
+Fund
+CI II US AIV Non-QFPF K/S
+Gdanskgade 18, 12.
+2150 Nordhavn
+Denmark
+Business Registration No.: 37789410
+Date of foundation: 13.06.2016
+Registered office: Copenhagen
+Financial period: - 01.01.2025 31.12.2025
+Phone number: +45 70 70 51 51
+URL: www.cip.com
+General Partner
+Copenhagen Infrastructure II GP ApS
+Board of Directors in Copenhagen Infrastructure II GP ApS
+Thomas Hinrichsen
+Brian Jensen
+Mads Skovgaard-Andersen
+Fund Manager
+Copenhagen Infrastructure Partners II P/S
+Approved Manager of Alternative Investment Funds (Danish FSA number: 23014)
+Depositary
+Apex (Denmark) ApS
+Hørmarken 2
+3520 Farum
+Denmark
+Auditors
+Deloitte Statsautoriseret Revisionspartnerselskab
+Weidekampsgade 6
+2300 Copenhagen S
+Denmark
+CI II US AIV Non-QFPF K/S | Statement by the General Partner on the annual report 3
+Statement by the General Partner on
+the annual report
+The General Partner has today considered and approved the annual report of (the
+"Fund" or "Limited Partnership") for the financial period - .
+The annual report is presented in accordance with the IFRS Accounting Standards as adopted by the EU and
+additional disclosure requirements of the Danish Financial Statements Act.
+In our opinion, the financial statements give a true and fair view of the Fund’s financial position at and
+of the results of its operations and the cash flows for the financial period - .
+CI II US AIV Non-QFPF K/S
+01.01.2025 31.12.2025
+31.12.2025
+01.01.2025 31.12.2025
+We believe that the management commentary contains a fair review of the affairs and conditions referred to
+therein.
+Furthermore, the supplementary reports has been prepared in accordance with the Sustainable Finance
+Disclosure Regulation (SFDR) and contains a fair review of the affairs and conditions referred to therein.
+We recommend the annual report for adoption at the Annual General Meeting.
+Copenhagen, 27.02.2026
+On behalf of Copenhagen Infrastructure II GP ApS
+Thomas Hinrichsen Brian Jensen
+Mads Skovgaard-Andersen
+CI II US AIV Non-QFPF K/S | Management commentary 4
+Management commentary
+Financial highlights
+2025
+DKK'000
+2024
+DKK'000
+2023
+DKK'000
+2022
+DKK'000
+2021
+DKK'000
+Key figures
+Operating profit/(loss) (EBIT) (125,958) 156,804 (168,420) (183,877) 93,822
+Financial results, net 9,049 (9,542) 9,803 (3,945) 5,292
+Increase / (decrease) in net
+assets attributable to Limited
+Partners
+(116,909) 147,262 (158,617) (187,822) 99,115
+Net Assets attributable to
+Limited Partners
+858,875 838,326 407,132 264,013 616,909
+Total Assets 1,122,678 1,136,848 595,762 376,033 715,457
+Ratios
+Liquidity ratio (%) 0.17 191.90 25.22 27.94 26.94
+Solvency ratio (%) 76.50 115.30 68.34 69.02 86.23
+Return on equity (%) (13.78) 23.65 (47.27) (42.64) 11.76
+Financial highlights are defined and calculated as below.
+Ratios Calculation formula Ratios reflect
+Liquidity ratio (%) Current assets x 100
+Current liabilities
+The Fund's financial strength
+Solvency ratio (%) Net assets x 100
+Total assets
+The Fund's financial strength
+Return on equity (%) Profit for the period x 100
+Average net assets
+The Fund's profitability
+Primary activity
+CI II US AIV Non-QFPF K/S (CI II NQFPF) was established in June 2016 and is managed by Copenhagen
+Infrastructure Partners II P/S (CIP II P/S). The General Partner of CI II NQFPF is Copenhagen Infrastructure II GP
+ApS.
+At the end of 2025, the Limited Partners had committed DKK 1,854m to CI II NQFPF for infrastructure investments
+in primarily North America.
+CI II NQFPF is part of a Fund Group consisting of 3 funds with a total commitment of DKK 14,659m. The Fund
+Group invests with a shared investment strategy and includes the following funds:
+CI II US AIV Non-QFPF K/S | Management commentary 5
+CI II K/S
+CI II US AIV QFPF K/S
+CI II US AIV Non-QFPF K/S
+The Limited Partners receive an internal consolidated report in the Fund Group. The financial performance and
+the results of the operations of the Fund should not be considered on a stand-alone basis but should be viewed
+together with the performance and the results of operations of the other funds on a consolidated basis at Fund
+Group level.
+Investments
+At the end of 2025, CI II NQFPF had reached a final investment decision (FID) on five investments, Blue Cloud,
+Bearkat II, Mitchell, Vineyard Wind I and Terna Den. In addition to these investments, CI II NQFPF has a number of
+investments under development, cf. note 6.
+Blue Cloud
+Blue Cloud, a 148.4MW onshore wind project in Bailey and Lamb Counties, Texas. Blue Cloud reached COD in
+December 2018.
+Bearkat II
+Bearkat II, a 162.2MW onshore wind project in Glasscock County, Texas. Bearkat II reached COD in October 2020.
+Mitchell
+Mitchell, a US solar development portfolio in North Carolina, consisting of up to 20 individual sites with a total
+capacity of 136 MW(dc). Mitchell was fully divested in Q4 2021.
+Vineyard Wind I
+Vineyard Wind I is an offshore wind project being built off the cost of Massachusetts. Upon completion, it will
+consist of 62 wind turbines with a total capacity of 800 MW. Vineyard Wind I had FID in Q3 2021 and has COD
+expected Q1 2026.
+Terna DEN
+Terna DEN consists of three US onshore wind projects in Texas, US; Fluvanna I, Fluvanna II and Bearkat I (in
+aggregate, 510MW) under the umbrella of Terna DEN. Part of Terna Den (Fluvanna II) was divested in Q4 2021.
+Development in activities and finances
+During 2025, macroeconomic developments were modest and had limited impact on GAV. Power price
+movements were modest overall, supported by longterm 20year fixedprice PPAs for Changfang & Xidao and
+Vineyard Wind I, which significantly reduce exposure to shortterm market volatility. Inflation expectations were
+stable in the US and slightly lower in Taiwan, while interest rates movements were modest, a depreciation of the
+USD has affected the investments valued in USD.
+The income/(loss) from investments (Operating income) in 2025 amounts to DKK (122)m (2024: 188m) and the
+and the Profit/(loss) for the period amounts to a gain/(loss) of DKK (117)m (2024: 147m). The loss is mainly driven
+by exchange rate loss due to the depreciation of the USD.
+Limited Partners’ paid-in capital to the Fund at the end of 2025 amounted to DKK 1915m out of which DKK 302m
+has been distributed as recallable distributions. Net contributed capital thus equals 87% of the committed capital
+CI II US AIV Non-QFPF K/S | Management commentary 6
+of DKK 1854m. Accumulated distributions to Limited Partners amounted to DKK 1058m since the fund initiation
+and accumulated net income/(loss) at the end of 2025 amounted to DKK 2m. Net assets attributable to Limited
+Partners at the end on 2025 amounts to DKK 859m.
+Uncertainty relating to recognition and measurement
+CI II NQFPF develops and invests in infrastructure projects structured to provide stable cash flows, but where
+transferability and cash flows may be affected by changes in market conditions. Consequently, the fair value of
+the investments is based on estimates and a number of assumptions made by the Fund Manager and the
+General Partner on the balance sheet date.
+Events after the balance sheet date
+On 15 January 2026, Vineyard Wind I filed a civil suit in the US District Court for the District of Massachusetts (the
+Court) challenging the Department of the Interior’s 90-day Stop Work Order (SWO) of 22 December 2025. On 27
+January 2026, the Court issued a decision allowing construction to resume at the project, while Vineyard Wind I
+proceeds with seeking to permanently enjoin the SWO. Full construction activities resumed on 28 January 2026,
+and the project now expects to achieve its Commercial Operations Date in Q2 2026. While the legal challenge
+against the Department of Interior’s SWO proceeds, Vineyard Wind I will also continue seeking a durable
+resolution to this situation with the federal government.
+No other events have occurred after the balance sheet date to this date which would influence the evaluation of
+this annual report.
+Outlook
+The outlook for the Limited Partnership depends on the results of the investments being the primary activity.
+Expectations for the Limited Partnership are generally positive, with the profit for 2026 anticipated to be within
+the range of DKK 8 - 14 million. Operating income, comprising fair value adjustments, dividends, interest and
+divestments for 2026 is expected to be within the range of DKK 10 -19 million. These forecasts are based on the
+assumption that investment activity will decrease in 2026, as the fund is in run-off period. Furthermore, the
+forecasts for operating income and profit in 2026 are influenced by market assumptions, please refer to note 13.
+The realized profit/loss for 2025 was lower than the expected range disclosed in the annual report for 2024,
+mainly due to a depreciation of USD against EUR during 2025.
+Corporate social responsibility
+An independently assured ESG Report for 2025 represents the Fund’s compliance with the statutory statement on
+corporate social responsibility, gender composition of management, data ethics and diversity in accordance with
+sections 99a and d of the Danish Financial Statements Act.
+The report is available on: Https://www.cip.com/commitment/esg-reporting/
+Gender diversity
+Regarding the gender target requirement at the level of the Board of Directors, the highest management body in
+the Fund is another company, and as such it is not possible to set target figures. Further, as there are no
+employees in the Fund, there is no policy covering gender targets at other management levels.
+Supplementary report on disclosures in accordance with SFDR
+This financial product was closed prior to 10 March 2021 before the criteria for “sustainable investment” within
+the meaning of Article 2 (17) of EU Regulation 2019/2088 was applicable and/or available. As a result, the
+CI II US AIV Non-QFPF K/S | Management commentary 7
+investments underlying this financial product do not take into account the EU criteria for sustainable investment
+objective. As such, this financial product is classified as an Article 8 product, which promotes, among other
+characteristics, environmental or social characteristics.
+The product level periodic disclosure – Annex IV of the Regulation (EU) 2022/1288 - is provided for in this annual
+report’s supplementary report on disclosures in accordance with the SFDR.
+Information according to the Alternative Investment Fund Managers Directive
+According to Article 22 of Directive 2011/61/EU of the European Parliament and of the Council of 8 June 2011 on
+Alternative Investment Fund Managers and amending Directives 2003/41/EC and 2009/65/EC and Regulations
+(EC) No 1060/2009 and (EU) No 1095/2010, Alternative Investment Funds (AIF) must make certain disclosures to
+investors in connection with the presentation of financial statements. These disclosures can be found in
+Appendix 1.
+CI II US AIV Non-QFPF K/S | Independent auditor's report 8
+Independent auditor's report
+To the shareholders of CI II US AIV Non-QFPF K/S
+Opinion
+We have audited the financial statements of for the financial period -
+, which comprise the statement of comprehensive income, balance sheet, statement of changes in
+equity, cash flow statement and notes, including a summary of significant accounting policies. The financial
+statements are prepared in accordance with the IFRS Accounting Standards as adopted by the EU and additional
+requirements of the Danish Financial Statements Act.
+In our opinion, the financial statements give a true and fair view of the Fund’s financial position at and
+of the results of its operations and cash flows for the financial period - in accordance with
+the IFRS Accounting Standards as adopted by the EU and additional requirements of the Danish Financial
+Statements Act.
+CI II US AIV Non-QFPF K/S 01.01.2025
+31.12.2025
+31.12.2025
+01.01.2025 31.12.2025
+Basis for opinion
+We conducted our audit in accordance with International Standards on Auditing (ISAs) and additional
+requirements applicable in Denmark. Our responsibilities under those standards and requirements are further
+described in the "Auditor’s responsibilities for the audit of the financial statements" section of this auditor’s
+report. We are independent of the Company in accordance with the International Ethics Standards Board for
+Accountants’ International Code of Ethics for Professional Accountants (IESBA Code) and the additional ethical
+requirements applicable in Denmark, and we have fulfilled our other ethical responsibilities in accordance with
+these requirements and the IESBA Code. We believe that the audit evidence we have obtained is sufficient and
+appropriate to provide a basis for our opinion.
+General Partner's responsibilities for the financial statements
+The General Partner is responsible for the preparation of financial statements that give a true and fair view in
+accordance with the IFRS Accounting Standards as adopted by the EU and additional requirements of the Danish
+Financial Statements Act, and for such internal control as the General Partner determines is necessary to enable
+the preparation of financial statements that are free from material misstatement, whether due to fraud or error.
+In preparing the financial statements, the General Partner is responsible for assessing the Fund’s ability to
+continue as a going concern, for disclosing, as applicable, matters related to going concern, and for using the
+going concern basis of accounting in preparing the financial statements unless the General Partner either intends
+to liquidate the Fund or to cease operations or has no realistic alternative but to do so.
+Auditor's responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are
+free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes
+our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted
+in accordance with ISAs and the additional requirements applicable in Denmark will always detect a material
+misstatement when it exists. Misstatements can arise from fraud or error and are considered material if,
+individually or in the aggregate, they could reasonably be expected to influence the economic decisions of
+users taken on the basis of these financial statements.
+CI II US AIV Non-QFPF K/S | Independent auditor's report 9
+As part of an audit conducted in accordance with ISAs and the additional requirements applicable in Denmark,
+we exercise professional judgement and maintain professional scepticism throughout the audit. We also:
+Identify and assess the risks of material misstatement of the financial statements, whether due to
+fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence
+that is sufficient and appropriate to provide a basis for our opinion. The risk of not detecting a
+material misstatement resulting from fraud is higher than for one resulting from error, as fraud may
+involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control.
+Obtain an understanding of internal control relevant to the audit in order to design audit procedures
+that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the
+effectiveness of the Entity’s internal control.
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates
+and related disclosures made by Management.
+Conclude on the appropriateness of Management’s use of the going concern basis of accounting in
+preparing the financial statements, and, based on the audit evidence obtained, whether a material
+uncertainty exists related to events or conditions that may cast significant doubt on the Entity’s ability to
+continue as a going concern. If we conclude that a material uncertainty exists, we are required to
+draw attention in our auditor’s report to the related disclosures in the financial statements or, if such
+disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence
+obtained up to the date of our auditor’s report. However, future events or conditions may cause the
+Entity to cease to continue as a going concern.
+Evaluate the overall presentation, structure and content of the financial statements, including the disclosures
+in the notes, and whether the financial statements represent the underlying transactions and
+events in a manner that gives a true and fair view.
+We communicate with those charged with governance regarding, among other matters, the planned scope
+and timing of the audit and significant audit findings, including any significant deficiencies in internal control
+that we identify during our audit.
+Statement on the management commentary and statement on the supplementary report provided for in
+accordance with the Sustainable Finance Disclosure Regulation (SFDR)
+The General Partner is responsible for the management commentary, as well as for the supplementary report on
+disclosures in accordance with the Sustainable Finance Disclosure Regulation (SFDR), hereinafter referred to as
+“the supplementary report”.
+Our opinion on the financial statements does not cover the management commentary or the supplementary
+report, and we do not express any form of assurance conclusion thereon.
+In connection with our audit of the financial statements, our responsibility is to read the management
+commentary and the supplementary report and, in doing so, consider whether the management commentary
+and the supplementary report is materially inconsistent with the financial statements, or our knowledge obtained
+in the audit or otherwise appears to be materially misstated.
+Moreover, it is our responsibility to consider whether the management commentary and the supplementary
+CI II US AIV Non-QFPF K/S | Independent auditor's report 10
+report provides the information required under the Danish Financial Statements Act and the Sustainable Finance
+Disclosure Regulation respectively.
+Based on the work we have performed, we conclude that the management commentary and the supplementary
+report is in accordance with the financial statements and has been prepared in accordance with the requirements
+in the relevant law and regulations. We did not identify any material misstatement of the management
+commentary or the supplementary report.
+Copenhagen, 27.02.2026
+Deloitte
+Statsautoriseret Revisionspartnerselskab
+CVR No. 33963556
+Bill Haudal Pedersen
+State Authorised Public Accountant
+Identification No (MNE) mne30131
+Michael Thorø Larsen
+State Authorised Public Accountant
+Identification No (MNE) mne35823
+CI II US AIV Non-QFPF K/S | Statement of comprehensive income 11
+Statement of comprehensive income
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Interest income 95,137 65,949
+Realised gains from financial assets at fair value including
+dividends
+1,698 0
+Realised losses from financial assets at fair value (2,512) (37,490)
+Unrealised gains from financial assets at fair value 32,860 172,724
+Unrealised losses from financial assets at fair value (248,891) (13,438)
+Operating income/(loss) (121,708) 187,745
+Administrative expenses 3 (4,250) (30,941)
+Operating expenses (4,250) (30,941)
+Operating profit/(loss) (EBIT) (125,958) 156,804
+Financial income 4 1,056 369
+Financial expenses 5 7,993 (9,911)
+Increase / (decrease) in net assets attributable to Limited
+Partners
+(116,909) 147,262
+Comprehensive income (116,909) 147,262
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of financial position as at 31.12.2025 12
+Statement of financial position as at
+31.12.2025
+Assets
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Equity investments 6 113,505 217,174
+Receivables from investments 6 1,008,726 895,481
+Investments 1,122,231 1,112,655
+Non-current assets 1,122,231 1,112,655
+Other receivables 7 334 9,318
+Cash and cash equivalents 113 14,875
+Current assets 447 24,193
+Total assets 1,122,678 1,136,848
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of financial position as at 31.12.2025 13
+Net assets and liabilities
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Limited partnership capital 8 1,915,466 1,778,008
+Retained earnings (1,056,591) (939,682)
+Net assets attributable to Limited Partners 858,875 838,326
+Other payables 9 263,803 298,522
+Current liabilities 263,803 298,522
+Total liabilities 263,803 298,522
+Total liabilities and net assets attributable to Limited
+Partners
+1,122,678 1,136,848
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of changes in net assets attributable to the Limited Partners 14
+Statement of changes in net assets
+attributable to the Limited Partners
+Limited
+partnership
+capital
+DKK'000
+Retained
+earnings
+DKK'000
+Total
+DKK'000
+Net assets 01.01.2025 1,778,008 (939,682) 838,326
+Contributions from Limited Partners 137,458 0 137,458
+Profit/(loss) for the period 0 (116,909) (116,909)
+Net assets 31.12.2025 1,915,466 (1,056,591) 858,875
+Limited
+partnership
+capital
+DKK'000
+Retained
+earnings
+DKK'000
+Total
+DKK'000
+Net assets 01.01.2024 1,494,076 (1,086,944) 407,132
+Contributions from Limited Partners 283,932 0 283,932
+Profit/(loss) for the period 0 147,262 147,262
+Net assets 31.12.2024 1,778,008 (939,682) 838,326
+The investors have committed themselves to contributing up to DKK 1,854m to the fund. At 31 December 2025,
+the investors have contributed an amount of DKK 1,915m out of which 302m has been distributed as recallable
+distributions causing the balance of unfunded commitment to stand at DKK 240m.
+Distributions to Limited Partners comprises return of capital and realized gain. Return of capital is presented as
+part of Limited Partnership capital whereas realized gain / loss is presented as part of retained earnings.
+Committed capital will be contributed to the Fund when capital is called to serve costs or to perform the
+investment activity. The Commitments shall be honoured by payments by the Limited Partners on a pro rata
+basis according to their respective Commitments into a Deposit Account of the Limited Partnership as and when
+required by a written notice to the Limited Partners. Additional specific conditions for capital contributions or
+recycling of distributions are laid out in the Limited Partnership Agreement.
+Refer to note 8 for further information regarding the rights, preferences and restrictions attached to the
+commitment classes
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of cash flows 15
+Statement of cash flows
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Operating profit/(loss) (EBIT) (125,958) 156,804
+Interest income (95,137) (65,949)
+Realised gains from financial assets at fair value including
+dividends
+(1,698) 0
+Realised losses from financial assets at fair value 2,512 37,490
+Unrealised gains from financial assets at fair value (32,860) (172,724)
+Unrealised losses from financial assets at fair value 248,891 13,438
+Change in receivables 8,983 19,229
+Change in payables (34,719) 109,333
+(29,986) 97,621
+Received financial income 4 1,056 369
+Paid financial expenses 5 7,993 (9,911)
+Cash flows from operating activities (20,937) 88,079
+Acquisition of equity investments 6 (1,164) 4,525
+Increase of receivables from investments 6 (133,668) (421,646)
+Distributions from equity investments 6 764 40,397
+Distributions from receivables from investments 6 1,888 0
+Divestment of portfolio companies 6 897 0
+Cash flows from investing activities (131,283) (376,724)
+Cash flows from operating and investing activities (152,220) (288,645)
+Contributions from Limited Partners 137,458 283,932
+Cash flows from financing activities 137,458 283,932
+Increase/decrease in cash and cash equivalents (14,762) (4,713)
+Cash beginning of year 14,875 19,588
+Cash end of year 113 14,875
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Table of notes 16
+Table of notes
+1 Material accounting principles
+2 Material accounting estimates, assumptions and
+uncertainties
+3 Administrative expenses
+4 Financial income
+5 Financial expenses
+6 Investments
+7 Other receivables
+8 Limited Partnership capital
+9 Other payables
+10 Financial instruments
+11 Financial risk management
+12 Financial instruments measured at fair value
+13 Related parties
+14 Contingent liabilities
+15 Investors
+16 Events after the balance sheet date
+17 Authorisation of the annual report for issue
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 17
+Notes to the financial statements
+Material accounting principles1
+Reporting class
+The financial statements are prepared in accordance with the IFRS Accounting Standards as adopted by the EU
+and additional disclosure requirements of the Danish Financial Statements Act governing reporting class C
+(medium) enterprises.
+The expected lifetime of the Limited Partnership is 20 years from the date of commence as set out in the Limited
+Partnership Agreement with the possibility to extend for up to five one-year extensions. The Limited Partnership
+qualifies as an unregulated alternative investment fund in compliance with the AIFMD.
+The financial period runs from 1 January to 31 December each year. The accounting policies applied to these
+financial statements are consistent with those applied last year.
+The financial statements are presented in , which is the functional currency of the Fund.
+The Fund is determined to be an investment entity in accordance with IFRS 10, Consolidated Financial
+Statements, and has therefore accounted for subsidiaries as well as investments in associates and joint ventures
+as investments designated at fair value through profit or loss where the relevant criteria under IFRS 10 are met.
+DKK
+The financial statements are presented on the basis of going concern.
+The financial statements are presented on the basis of historical cost, except for the investments and receivables
+from investments, which are measured at fair value. Historical cost is based on the fair value of the consideration
+given in exchange for assets.
+All amounts in the financial statements are presented in whole DKK thousands.
+Judgements made by the General Partner in the application of the IFRS Accounting Standards that have had
+significant effects on the financial statements are disclosed, where applicable, in the relevant notes to the
+financial statements.
+Defining materiality
+If a line item is not individually material, it is aggregated with other items and notes of a similar nature in the
+financial statements or in the notes. There are substantial disclosure requirements throughout the IFRS
+Accounting Standards. Disclosures required by the IFRS Accounting Standards are provided unless the
+information is considered immaterial to the economic decisionmaking of the users of these financial statements
+or not applicable.
+The material accounting policies are set out below.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 18
+Report on the exemption of preparation of consolidated financial statements
+is exempt to prepare consolidated financial statements under the provisions of IFRS 10
+as the Limited Partnership qualifies as an investment entity. The definition of an investment entity is an entity
+that:
+CI II US AIV Non-QFPF K/S
+Obtains funds from one or more investors for the purpose of providing those investor(s) with investment
+management services;
+Commits to its investor(s) that its business purpose is to invest funds solely for returns from capital
+appreciation, investment income or both; and
+Measures and evaluates the performance of substantially all its investments on a fair value basis.
+In view of the circumstances described below, the General Partner believes that the Fund satisfies the typical
+criteria of an investment entity that:
+The Fund has more than one investment, which are measured at fair value.
+The Fund has more than one investor and its investors are not related parties. Please refer to the description
+in note to the financial statements.13
+The Fund’s investments take the form of equity instrument or similar investments, and the purpose of the
+Fund is to obtain a return on the invested capital in the form of capital appreciation, investment income or
+both.
+As a result, the General Partner has decided to apply the exemption rule in IFRS 10 not to prepare consolidated
+financial statements where the controlled subsidiaries are consolidated, and instead the controlled subsidiaries
+are accounted for at fair value through profit or loss.
+Standards and Interpretations not yet in force
+All of the new and amended Standards and Interpretations which are relevant to the Fund, and which came into
+force with effect for financial years beginning have been applied when preparing the financial
+statements.
+These standards have not had a significant impact on the Fund’s financial statements.
+01.01.2025
+IFRS 18 Presentation and Disclosure in Financial Statements
+In April 2024, the IASB issued IFRS 18, which replaces IAS 1 Presentation of Financial Statements. IFRS 18
+introduces new requirements to:
+present specified categories and defined subtotals in the statement of profit and loss
+provide disclosures on management-defined performance measures (MPMs) in the notes to the financial
+statements
+improve aggregation and disaggregation
+IFRS 18 amendments are effective for reporting periods beginning on or after 1 January 2027, with earlier
+application permitted. IFRS 18 will apply retrospectively.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 19
+It is expected that the application of these amendments will have an impact on the Fund's financial statements in
+future periods.
+There are no other Standards, Interpretations or amendments to existing Standards that are not yet effective that
+would be expected to have a significant impact on the Fund.
+Material accounting judgment and estimates
+As part of the preparation of the financial statements, the Fund Manager and the General Partner made
+judgements and estimates which affect the application of the Fund’s accounting policies and the reported
+amounts of assets, liabilities, income and expenses. The most material accounting judgements and estimates are
+evident from note to the financial statements. None of these are considered significant.2
+These judgements and estimates include considerations about the future - such as climate-related risks and
+opportunities that may impact financial reporting. Actual results may differ from these estimates. All estimates
+and underlying assumptions are reviewed on an ongoing basis and, where appropriate, reflect the Fund’s risk
+management practices and climate-related commitments. Revisions to estimates are recognized prospectively.
+Recognition and measurement
+Assets are recognised in the balance sheet when it is probable as a result of a prior event that future economic
+benefits will flow to the Fund, and the value of the asset can be measured reliably. Assets are derecognised in the
+balance sheet when it is no longer probable that future economic benefits will flow to the Fund.
+Liabilities are recognised in the balance sheet when the Fund has a legal or constructive obligation as a result of
+an event prior to or on the balance sheet date, and it is probable that future economic benefits will flow out of
+the Fund, and the value of the liability can be measured reliably. Liabilities are derecognised in the balance sheet
+when it is no longer probable that economic benefits will have to be given up to settle the liability.
+Financial assets are recognised at fair value through profit or loss when the Fund becomes party to the
+contractual provisions of the instrument. Recognition takes place on the trade date when the Fund purchases or
+sells an investment under a contract whose terms require delivery of the investment within the time frame
+established by the market.
+Financial assets are derecognised when the contractual rights to the cash flows from the investments have
+expired or the Fund has transferred substantially all risks and rewards of ownership .
+On initial recognition, assets and liabilities are measured at cost. However, investment assets are measured at
+fair value on initial recognition, typically equalling contributions. Subsequent to initial recognition, all financial
+assets, at fair value through profit or loss are measured at fair value. Gains and losses arising from changes in the
+fair value of the ‘financial assets at fair value through profit or loss’ category are presented in the statement of
+comprehensive income within net increase/(decrease) in unrealised gains/(losses) from financial assets at fair
+value at fair value in the period in which they arise.
+Income is recognised in the statement of comprehensive income when earned, whereas costs are recognised by
+the amounts attributable to this financial period.
+All financial liabilities are subsequently measured at amortised cost.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 20
+Foreign currency translation
+The functional currency reflects the currency in which the Limited Partners have committed themselves to the
+Fund as well as the currency in which the Fund pays the Fund Manager for carrying out investment related
+services. Investments and loans are carried out in different currencies and hence considered less relevant in
+terms of influencing the choice of functional currency. The financial statements of the Fund are presented in the
+currency unit , which is the Fund’s functional and presentation currency.
+On initial recognition, foreign currency transactions are translated applying the exchange rate at the transaction
+date. Receivables, payables and other monetary items denominated in foreign currencies that have not been
+settled at the balance sheet date are translated using the exchange rate at the balance sheet date. Exchange
+differences that arise between the rate at the transaction date and the rate in effect at the payment date or the
+rate at the balance sheet date are recognised in the statement of comprehensive income as financial income or
+financial expenses.
+DKK
+Statement of comprehensive income
+Revenue recognition
+Dividend income is recognised when the Fund’s rights to receive the payments have been established.
+Interest on receivables from investments at fair value through profit or loss is accrued on a time-proportionate
+basis. The interest is calculated based on outstanding amount.
+Operating income from receivables and investments
+Operating income from receivables and investments consist of unrealised fair value adjustments, dividends,
+accrued interest, net foreign exchange gains or losses related to receivables and investments and profit or loss
+from the disposal of portfolio investments or receivables.
+Income realised from the disposal of investments is calculated as the difference between net selling price and the
+fair value at the beginning of the financial period.
+Administrative expenses
+All expenses are recognised in the statement of comprehensive income on an accrual basis.
+Administrative expenses comprise expenses incurred during the reporting period not directly related to the
+Fund’s investment activities. The Fund pays the Fund Manager an annual fee for carrying out investment related
+activities and administration. The fee is calculated in accordance with the criteria set out in the Limited
+Partnership Agreement.
+Administrative expenses which can be directly allocated to specific investments are recognised in the underlying
+project companies when the investment structure is formally in place.
+Administrative expenses that do not relate to the Fund’s investment activities or is investment specific are
+recognised as expense by the Fund. Such costs comprise among others financial, legal and tax advisory, audit,
+bookkeeping, travel costs and General Partner fee.
+Financial income and expenses
+Financial income and expenses comprise interest income and various expenses, and net exchange rate adjust-
+ments on transactions in foreign currencies.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 21
+Interest income and interest expenses are recognised on an accrual basis.
+Taxation
+Under current Danish law governing the Fund, it is not independently taxable because the Fund’s profit/loss for
+the year is included in the Limited Partners’ taxable income.
+Statement of Financial Position
+Investments and receivables from investments
+Financial assets and liabilities are recognised at fair value through profit or loss when the Fund becomes party to
+the contractual provisions of the instrument. Recognition takes place on the trade date when the Fund
+purchases or sells an investment under a contract whose terms require delivery of the investment within the time
+frame established by the market.
+On initial recognition, investments and receivables from investments are measured at fair value and
+subsequently measured at fair value with recognition of fair value adjustments through profit or loss. Receivables
+from investments are measured at fair value through profit or loss under IFRS 9.
+Financial assets and liabilities are derecognised when the contractual rights to the cash flows from the
+investments have expired or the Fund has transferred substantially all risks and rewards of ownership.
+Investments consist of equity investments and receivables from investments consists of loans. Furthermore,
+investments consist of capitalised development costs.
+For further information about the measurement of fair values, please refer to note .6
+Capitalised development costs consist of expenses related to early-stage design and development of in-
+frastructure investments and primarily relate to advisory services provided to fund projects such as project
+structuring, contracting-, and de-risking etc.
+Development projects before FID comprise capitalised investment costs, contributions, management fee etc.
+related to the design and development of early-stage infrastructure investments, where e.g., equity and loan
+commitment has not been fully settled, but where the Investment Committee of the Fund has initiated and
+approved the development of the project based on a detailed business case.
+Development phase normally ranges from 1 to 4 years depending on asset type and is characterised by contracts
+for revenue (off-take), costs (O&M), and CAPEX (EPC, equipment a.o.) are not yet in place. Also, binary risks related
+to obtaining permits, grid connection, off-take solution, etc. characterises the development phase. When all main
+contracts are finalised and signed, and permits are obtained the individual asset reaches FID. From this point, the
+investment is valued applying a DCF-model. The stage of each investment is assessed quarterly as part of the
+valuation process.
+Carried interest
+Holders of carried interest (Limited Partnership capital) receive a return on their investment that is dependent on
+the yield of the underlying investments throughout the lifecycle of the Fund. The amount allocated to carried
+interest is based on the principle that the investments are realized at the balance date at a price corresponding to
+the estimated fair value of the assets.
+The specific commitment classes in CI II US AIV Non-QFPF K/S does not participate in the Limited Partnership
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 22
+itself however, they perform co-invest in any Investments (including Investments in the form of provision of debt)
+made by the Partnership as if they invested directly through the Fund.
+Some specific commitment classes have an associated special right to receive carried interest which is calculated
+based on the overall performance net of cost and expenses of the portfolio of all investments as 15% of net cash
+flows exceeding the agreed 7% minimum return (the Hurdle Rate). Carried interest is paid out with ordinary
+distributions based on adjusted economic rights which reflect an annual allocation of carried interest as if such
+carried interest had been reinvested into the Fund.
+Except for entitlement to carried interest, the investments by the Limited Partners with specific commitment
+classes are made at the same time and on the same commercial terms as the other Limited Partners, provided
+that no Management Fee or carried interest are payable by those Limited Partners with specific commitment
+classes.
+Distributions of carried interest to the specific commitment classes are subject to provision as defined in the
+Limited Partnership Agreement. Carried interest will be allocated to specific commitment classes based on the
+carrying value of the investments at year end. However, distributions of carried interest are not paid to the
+specific commitment classes until the sale of investments are realized.
+The accumulated carried interest is allocated to equity in note and is accounted for under income from
+investments in the profit and loss. If the conditions for carried interest are fulfilled the fair value of investments
+are reduced by carried interest.
+8
+Other receivables
+Other receivables relate to the Fund’s ordinary business activities and are mainly from other companies in the
+Copenhagen Infrastructure Partners structure.
+Other receivables are measured at amortised cost, usually equalling nominal value.
+Cash and cash equivalents
+Cash comprises cash in bank deposits. The balance of cash and cash equivalents in the statement of cash flows is
+equal with the cash balance reported in the statement of financial position.
+Other financial liabilities
+Other financial liabilities are measured at amortised cost, which usually corresponds to nominal value.
+Net assets attributable to Limited Partners
+Net assets attributable to Limited Partners are classified as a financial liability under IFRS Accounting Standards,
+due to the finite life and contractual payment provisions to each of the Limited Partners within the LPA.
+Cash flow statement
+The cash flow statement of the Fund is presented using the indirect method and shows cash flows from
+operating, investing and financing activities as well as the Fund’s cash at the beginning and the end of the
+financial period.
+Cash flows from operating activities are calculated as the operating profit/loss adjusted for non-cash operating
+items and working capital changes.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 23
+Cash flows from investing activities comprise payments in connection with acquisition and divestment of
+investments.
+Cash flows from financing activities comprise cash changes in the size or composition of the contributed capital
+and cash payment of distributions to the Limited Partners.
+Cash comprises cash in bank deposits.
+Material accounting estimates, assumptions, and uncertainties2
+The Fund develops and invests in infrastructure assets (unlisted equity investments and receivables), the market
+price of which depends both on entity-specific affairs and market conditions, including power prices, commodity
+prices, exchange rates and construction risks within the different investments. For further information about the
+impact of accounting estimates on the annual report, please refer to the Sensitivity analysis section at note 12.
+Furthermore, the valuation and hence fair value of the long-term receivables are affected by changes in the risk-
+free interest rate and the general cost of risk in the market. As a result, income from investments, including the
+unrealised value adjustments and the fair value of investments are subject to estimation and uncertainty. For
+further information about the financial risks related to the investments, please refer to note 11.
+This uncertainty may be higher during periods of high volatility in the financial markets, and economic trends
+affect earnings of the underlying companies as well. Furthermore, the uncertainty is affected by the construction
+risk within the different investments, and the uncertainty related to the construction of the projects taking place
+within relevant time frames or milestones.
+The methods applied in and the assumptions underlying the determination of the fair value in unlisted equity
+investments and receivables are described in note 12 to the financial statements.
+The fair value of the investments is also influenced by the carried interest provision as described under account-
+ing policies. However, this is not considered a significant accounting assumption as the provision itself is based
+on the fair value of the investments as most significant input.
+Administrative expenses3
+The Fund has no employees.
+Administrative expenses include management fee for the period to , in
+accordance with the Limited Partnership Agreement and management agreement. For further information about
+management fee, please refer to note . Also, administrative expenses include fee to administration, audit,
+advisors, organisation expenses and other professional fees.
+Copenhagen Infrastructure Partners II P/S
+13
+2025
+DKK'000
+2024
+DKK'000
+Management fee* 2,301 29,924
+Other administrative expenses 1,949 1,017
+Administrative expenses 4,250 30,941
+*During 2024, a reallocation was made of the allocation of the management fee between the AIV's of the Fund
+Group regarding prior years. This reallocation was performed to ensure that management fee is correctly
+allocated to each AIV in the Fund Group since the inception of the funds. The total amount of the reallocation in
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 24
+2024 amounts to DKK 26,864 thousand.
+According to Article 107 of the AIFMD Level 2 Regulation and paragraph 61 section 3 (5 and 6) of the Alternative
+Investment Fund Managers etc. Act, alternative investment funds must disclose information about the total
+remuneration of the entire staff of the Fund Manager and the number of beneficiaries. Furthermore,
+remuneration to material risk-takers must be disclosed.
+The Fund Manager must also disclose the information necessary to provide an understanding of the risk profile
+of the Fund and the measures that the Fund Manager takes to avoid or manage conflicts of interest between the
+Fund Manager and the Limited Partners. The Board of Directors has adopted a remuneration policy in order to
+ensure that the employees and Management are remunerated according to the Danish Executive Order on
+remuneration policy and disclosure requirements on remuneration for managers of alternative investment funds,
+etc.
+The remuneration policy ensures, among other matters, that the following is applied in relation to remuneration
+at the Fund Manager:
+Promoting of sound and effective risk management, which does not encourage excessive risk-taking.
+Consistency with the principles regarding the protection of the Limited Partners and measures in order to
+avoid conflicts of interest.
+In accordance with paragraph 61 section 3 (5 and 6) of the Alternative Investment Fund Managers etc. Act,
+information regarding salaries paid to employees of the fund manager is disclosed in the Annual Report for
+for Reg. No. 35 68 27 75.
+2025
+Copenhagen Infrastructure Partners II P/S
+The profit of the Fund is reallocated between the Limited Partners based on the ownership model. Carried
+interest is paid out by the Fund during the financial period. Please refer to note for further.8
+Financial income4
+2025
+DKK'000
+2024
+DKK'000
+Interest income from assets not measured at fair value through profit or loss 1,056 369
+Financial income 1,056 369
+Financial expenses5
+2025
+DKK'000
+2024
+DKK'000
+Net foreign exchange (gain) / loss (8,043) 9,898
+Other interest 50 13
+Interest expenses for financial liabilities (7,993) 9,911
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 25
+Investments6
+Development
+projects
+before FID
+DKK'000
+Equity
+Investments
+DKK'000
+Receivables
+from
+investments
+DKK'000
+Fair value at 01.01.2025 2,366 214,808 895,481
+Acquisitions and development costs 0 1,164 0
+Contributions 0 0 133,668
+Distributions 0 (764) (1,888)
+Divestments 0 (897) 0
+Fair value adjustments (2,366) (100,806) (18,535)
+Fair value at 31.12.2025 0 113,505 1,008,726
+Development
+projects
+before FID
+DKK'000
+Equity
+Investments
+DKK'000
+Receivables
+from
+investments
+DKK'000
+Fair value at 01.01.2024 2,366 156,422 389,399
+Acquisitions and development costs 0 1,597 0
+Contributions 0 (6,122) 421,646
+Distributions 0 (40,397) 0
+Fair value adjustments 0 103,308 84,436
+Fair value at 31.12.2024 2,366 214,808 895,481
+Project development costs comprise investments in developer HoldCo's before FID etc. These costs in underlying
+development HoldCo’s are capitalised because these development projects are expected to create future cash
+flow to the Limited Partners and hence are similar to equity investments. When a project leaves development
+before Financial Investment Decision (FID) phase it is transferred to investments and measured at fair value
+through profit or loss statement. No costs are capitalised on receivables from investments and therefore no
+transfer from development projects before FID is recognised.
+Refer to note 1 for further regarding capitalised costs.
+For an overview of the investments made by the Fund refer to the table below. The portfolio investments as at
+31.12.2025 are including the following investments.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 26
+Investments Corporate form Registered in
+Equity
+interest
+%
+Profit/(loss)*
+DKK'000
+Equity*
+DKK'000
+Portfolio
+investment Country Asset type
+Initial date of
+Investment
+CI-II Bearkat II Non-QFPF Inc. USA 100.00 (46) 126,033 Bearkat II USA Operation Q3 2016
+CI-II Alice Non-QFPF Inc. USA 100.00 (57,987) 69,515 Vinyard Wind USA Development Q3 2016
+CI-II Mitchell Non-QFPF Inc. USA 100.00 78 25,879 Mitchel USA Divested Q3 2016
+*Based on unaudited financial statements as at 31.12.2025 or latest available reporting.
+The Fund invests through a string of entities. Hence, the actual ownership of the portfolio investment may vary from the ownership percentage disclosed above depending
+on the ownership structure in the investment.
+Since the Fund’s main activity is investing in infrastructure investments, listing all investment entities related to the Fund would result in a comprehensive list consisting of
+multiple pages of entities. In order to maintain the clarity and readability of the annual report, the list of entities to which the Fund has an equity interest has been limited to
+the entities to which the Fund has a direct ownership. Furthermore, it is considered that listing all entities would fill the annual report with immaterial information.
+Consistently with the accounting policies, the Fund regularly adjusts the value of the investments to the best estimate of fair value. This means that the proportionate share
+of profit or loss of the investments is not recognised in profit or loss of the Fund, but rather as a fair value adjustment of the investment.
+The methods applied by the Fund to measure investments are evident from note to the financial statements.12
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 27
+Other receivables 7
+2025
+DKK'000
+2024
+DKK'000
+Other receivables 334 9,318
+334 9,318
+The carrying amount of receivables relates to disbursements on behalf of investments, draw down receivables
+and receivables from Parallel funds. Parallel funds comprise in total 3 AIV’s that make up the whole CI II Fund
+Group. Please refer to management commentary.
+Limited partnership capital8
+The Limited Partnership is owned by the Limited Partners in proportion to their respective capital commitments.
+Specific Limited Partnership interest classes have an associated right to receive carried interest. In total there is
+ultimately 438 participants holding interests with such rights through jointly owned companies. Refer to note 1
+regarding the accounting policy for performance share for further information.
+Since Fund inception, the consolidated Fund II Group has generated a Net IRR to date (return of investment) of
+11.5% across the 3 AIVs. The total performance is assessed across all AIV’s in the Fund structure after deduction
+of partnership costs and expenses in accordance with the Fund documentation. The value of unrealised carried
+interest will be affected by future fair value adjustments of the assets of the 3 AIVs compared to the current asset
+value. Such total unrealised value has accumulated since the inception of the Fund in 2014 and is on average
+equal to DKK 0.1m per year/per participant as of the balance sheet date (in total DKK 713m of which a total of
+DKK 222m has been paid out. The final carried interest pay-out is dependent on future performance of
+investments and may be DKK 0m or higher at final pay-out depending on the actual realised performance of the
+3 AIVs after deduction of partnership costs and expenses until end of Fund term (currently expected in 2034) in
+accordance with the Fund documentation).
+Carried interest
+Holders of performance shares receive a return on their investment that is dependent on the yield of the under-
+lying investments throughout the lifecycle of the fund. The amount allocated to performance shares is based on
+the principle that the investments are realized at the balance date at a price corresponding to the estimated fair
+value of the assets.
+The specific commitment classes in CI II US AIV Non-QFPF K/S does not participate in the Limited Partnership
+itself however, they perform co-invest in any Investments (including Investments in the form of provision of debt)
+made by the Partnership as if they invested directly through the Fund.
+Holders of performance shares in the underlying investments have an associated special right to receive carried
+interest which is calculated based on the overall performance net of costs and expenses of the portfolio of all
+investments as 15% of net cash flows exceeding the agreed 7% minimum return (the Hurdle Rate). Carried
+interest is paid out with ordinary distributions based on adjusted economic rights which reflect an annual alloca-
+tion of carried interest as if such carried interest had been re-invested into the Fund.
+Except for entitlement to carried interest, the investments by the Limited Partners with specific commitment
+classes are made at the same time and on the same commercial terms as the other Limited Partners, provided
+that no Management Fee or carried interest are payable by those Limited Partners with specific commitment
+classes.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 28
+Distributions of carried interest to the specific commitment classes are subject to provision as defined in the
+Limited Partnership Agreement. Carried interest will be allocated to specific commitment classes on the basis of
+the carrying value of the investments at year end. However, distributions of carried interest are not paid to the
+specific commitment classes until the sale of investments are realised.
+Other payables9
+2025
+DKK'000
+2024
+DKK'000
+Parallel funds 254,805 284,679
+Other vendors and other liabilities 8,998 13,843
+Other payables 263,803 298,522
+The carrying amount of payables relates to legal fees, auditor’s fees, travel costs etc., and payables to Parallel
+funds. The amount recognised is equal to the fair value of the liabilities. Please refer to management
+commentary for Parallel funds included in the Fund Group.
+Other payables fall due for payment within 12 months.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 29
+Financial instruments10
+Classes of financial instruments:
+2025
+DKK'000
+2024
+DKK'000
+Equity investments 113,505 217,174
+Receivables from investments 1,008,726 895,481
+Financial assets measured at fair value through profit or loss 1,122,231 1,112,655
+Other receivables 334 9,318
+Receivables measured at amortised cost 334 9,318
+Other payables 263,803 298,522
+Financial liabilities measured at amortised cost 263,803 298,522
+All financial liabilities are due for payment within 12 months.
+No provisions for expected credit loss have been recognised. Please refer to note 11 for further information.
+Financial risk management11
+The General Partner is ultimately responsible for the overall risk management within the Fund but has delegated
+the responsibility to the Fund Manager.
+The Fund pursues an investment strategy approved by the Limited Partners and invests in both greenfield and
+operating infrastructure assets.
+The Fund’s risk management processes include identification, measurement, monitoring, reporting and
+mitigation of the identified risks to minimise the potential negative effects at fund level.
+Key financial risk factors and exposure regarding the financial statements for can be categorised as follows:2025
+Financial risk factors
+Liquidity risks
+Less than 1
+year
+DKK'000
+Between 1
+year and 5
+years
+DKK'000
+After 5 years
+DKK'000
+Total
+DKK'000
+Other payables 263,803 0 0 263,803
+31.12.2025 263,803 0 0 263,803
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 30
+Less than 1
+year
+DKK'000
+Between 1
+year and 5
+years
+DKK'000
+After 5 years
+DKK'000
+Total
+DKK'000
+Other payables 298,522 0 0 298,522
+31.12.2024 298,522 0 0 298,522
+The Fund manages liquidity risk by maintaining adequate reserves, banking facilities and reserve borrowing
+facilities, by continuously monitoring forecast and actual cash flows, and by matching the maturity profiles of
+financial assets and liabilities. In addition, the Fund is able to draw on uncalled commitments from its investors to
+meet its obligations if needed. Furthermore, no indication of the Limited Partners' inability to contribute the
+remaining fund commitment exists as well as future income from investments is expected to settle the
+outstanding amount.
+The Funds liquidity risk is considered insignificant based on the above explanation.
+Credit risks
+Credit risk is the risk that an issuer or counterparty will be unable or unwilling to meet a commitment that it has
+entered into with the Fund. The credit risks of the Fund are considered limited besides receviable from
+investments where the main driver is related to the valuation of the equity investments.
+The Fund's credit risk primarily arises from:
+Cash at banks
+Other receivables
+Contingent liabilities or guarantees
+The majority of the Fund’s receivable is receivables from investments which are measured at fair value and,
+therefore, no provision for expected credit loss (ECL) is recognised. Historically, no losses on other receivables
+have been realised, hence no provisions for expected credit loss have been recognised in the statement of com-
+prehensive income. Any such provision would be considered insignificant as the credit risks of the Fund are
+considered limited.
+Management manages its credit risk exposure by transacting the majority of the Fund’s contractual commitment
+activities with well-established banks, regulated exchanges and business partners which Management considers
+to be reputable.
+The Fund has limited exposure against credit risk related to cash and receivables, because they only have cash in
+well-established banks, receivables and contingent liabilities or guarantees with parallel funds. Expected credit
+loss under IFRS 9 is considered immaterial due to the majority of the receivables are against parallel funds and
+companies in the Copenhagen Infrastructure Partners structure. It has been assessed that undrawn commitment
+from investors in the parallel funds and companies in the structure is sufficient to cover the outstanding
+receivable. The investor base is large institutional investors. In this view, it has been assessed that risk for
+investors are unable to meet their commitment at any time is immaterial. Therefore, write-downs on these
+counterparties are considered immaterial. Furthermore, the Fund has historically not experienced any credit
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 31
+losses. Hence, no additional disclosure related to ECL provided.
+Investments are progressing as planned and following the outlined budget. The Fund invests in infrastructure
+projects in a combination of loan and equity through loans through equity investments. Infrastructure projects
+are characterised by a stable and solid income when the project reaches FID. There is no indication towards that
+projects are in a state where they will not be able to meet the obligation against the Fund.
+The Fund is not exposed to any significant credit risk from a single counterparty at since the portfolio of the Fund
+consists of a number of counterparties and infrastructure projects. The Fund Manager regularly assesses the risk
+related to single exposures taking into account current market developments, inflation, performance of
+investments, interest rate, price movements etc.
+Interest rate risk
+Receivables relate to the Fund’s ordinary business activities and are mainly from other companies in the
+Copenhagen Infrastructure Partners structure.
+Further, the Fund has issued loans with a fixed interest rate to infrastructure companies where the Fund holds
+the majority or a substantial part of the shares. Loans have only been provided to companies in the Copenhagen
+Infrastructure Partners structure. No fair market value adjustments are made specifically on such issued loans as
+the fair market value is assessed on an investment level which can comprise a combination of both equity and
+loan. Furthermore, these loans are not given with purpose of divesting these to external parties, why best
+estimate of future cash flows is that these are going to be paid back to the Fund. Therefore, the interest rate risk
+on the individual issued loan is considered limited.
+Currency risk
+The Fund is denominated in DKK. A majority of cash flows take place in DKK, however the fund has investment
+and outstanding loans in other currencies. Consequently, the Limited Partners are somewhat exposed to
+currency risk through the Fund. No hedging is made at fund level. No derivatives have been recognized on the
+balance sheet date in the Fund.
+If the foreign exchange rates to which the Fund is exposed moved by +/- 10%, the estimated effect on profit/loss
+would be as follows +/- DKK 112m .DKK
+Commodity and power prices
+The Fund’s indirect power price exposure is mitigated via power price agreements and/or instruments in the
+project’s capital structure. The Fund’s indirect outright power price exposure are considered as low. Other hedges
+of commodities and power prices are recognised in the underlying entity structures, not in the Fund.
+When the Fund has an indirect outright power price and commodity price exposure changes in such risk factors
+impact the fair value of the individual investment.
+Financial instruments measured at fair value12
+The fair value of the investments is measured on a quarterly basis, or more frequently if significant changes
+occur.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 32
+The Fund Manager has implemented procedures and methodology to ensure that the valuation is carried out
+consistently over time and across investments.
+Methods applied in and assumptions underlying the determination of fair values of investments
+The fair value of each investment and receivables from investments has been estimated by applying methods
+that best reflect the risks and the stage of each investment, e.g. assumptions related to power prices, inflation
+rates, technical availability and discount rate.
+In general, the fair value is determined in accordance with IPEV Valuation Guidelines and generally accepted
+valuation techniques, including DCF models, benchmarking or other relevant methods. However, for projects
+which are before financial close, cost, including capitalised development costs, is considered the best estimate for
+fair value. The valuation approach incorporates all of the factors that market participants would take into account
+in pricing a transaction, such as cash flows, discount rates and yield curves assumptions.
+The valuation of equity investments and receivables from investments is based on the same methods, as equity
+investments and receivables from investments are exposed to the same risks, regardless of the funding method.
+Fair value hierarchy for financial instruments measured at fair value in the balance sheet
+Below, financial instruments measured at fair value are classified using the fair value hierarchy:
+Quoted prices in active markets for identical instruments (Level 1)
+Quoted prices in active markets for similar assets or liabilities or other valuation methods under which all
+material inputs are based on observable market data (Level 2)
+Valuation techniques under which any material inputs are not based on observable market data (Level 3)
+All investments are classified as Level 3 investments and there have not been any transfers between the levels
+during the financial year.
+Material unobservable inputs for Level 3
+Financial instruments measured at fair value in the balance sheet are based on valuation techniques that include
+material unobservable input. Material unobservable inputs mean in this context that the valuation is dependent
+on a return requirement that contains a number of components that cannot be observed on trading markets, for
+example project-specific risks and illiquidity prices.
+Level 1
+DKK'000
+Level 2
+DKK'000
+Level 3
+DKK'000
+Total
+DKK'000
+2025
+Unlisted shares, equity investments 0 0 113,505 113,505
+Receivables from investments 0 0 1,008,726 1,008,726
+Financial assets measured at fair value
+through profit or loss
+0 0 1,122,231 1,122,231
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 33
+Level 1
+DKK'000
+Level 2
+DKK'000
+Level 3
+DKK'000
+Total
+DKK'000
+2024
+Unlisted shares, equity investments 0 0 217,174 217,174
+Receivables from investments 0 0 895,481 895,481
+Financial assets measured at fair value
+through profit or loss
+0 0 1,112,655 1,112,655
+Material unobservable inputs
+Fair value of the assets is determined based on both forward-looking information, current market and
+geopolitical conditions, actuals e.g., contributions and distributions etc. as well as status on the specific assets.
+Valuations are conducted by an inhouse valuation expert team and approved quarterly in the Copenhagen
+Infrastructure Partners Valuation Committee and subsequently by the Board of Directors as part of the quarterly
+report. A number of material unobservable input is applied in the valuation and is ongoingly assessed on a on a
+Fund specific level. An elaboration of the assessed material unobservable inputs is outlined below.
+Discount rate
+The discount rate used to value investments and receivables from investments after COD is considered the most
+material unobservable input, and the applied range for the discount rate is between 7-13% (2024: 7-12%).
+The equity discount rate comprises two legs. The first element is a standard discount rate model (“Capital asset
+pricing model”) comprising risk free rate, systematic risk (beta) and market risk premium and the second element
+is additional infrastructure specific risk factors comprising alpha adjustments, illiquidity risk premium and con-
+struction risk premium. Each element is described below.
+The risk free rate is the yield of a risk free investment with a maturity equal to the duration of the investment.
+Duration is the present value weighted average time until cash flows are received. Beta measures the degree of
+systematic risk of the asset. Beta is re-leveraged according to amount of debt in the project. The market risk
+premium is the return premium above the risk free rate for the theoretical market portfolio. The approach to
+determine the market risk premium is based on an average from multiple answers from different countries.
+Alpha adjustment is added to the equity discount rate to reflect project specific risks. An alpha adjustment will be
+applied to reflect the company specific risks that are not reflected in the beta, which typically is based on more
+mature comparable companies. For a corporate investment, the total alpha adjustment is estimated based on
+the implied discount rate at the acquisition date and the alpha will be adjusted based different milestones.
+Examples of milestones could be revenue targets, EBITDA-margin or IPO date depending on the business case. As
+the corporate matures and executes on its business plan, the alpha adjustment will be reduced based on
+milestones identified at the acquisition date. However, even for a fully matured company there might still be an
+alpha adjustment to reflect differences in risks compared to peer group.
+Power prices
+Power price forecast for future cash flows not covered by PPAs is based on the forward curve (Bloomberg) for the
+liquid time horizon interpolated to long term power price forecast from 3rd party expert forecast providers (e.g.
+ABB Ventyx, Pöyry, Baringa and Aurora). The reports on future power prices are applied in the DCF-model as
+model input. An ongoing assessment of the power price provid-ers and the reliability of their forecast is
+performed. Where future cash flow is not either partly or fully covered by a PPA fluctuating power prices
+constitute an exposure for the project.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 34
+Inflation
+Inflation forecasts are based on a combination of short-term data sourced from the Bloomberg Bank Composite
+Inflation Tool combined with the long term central bank forecasts (e.g. Bank of England, Federal Reserve Bank,
+European Central Bank) for the countries from which materials are sourced, as well as data relating to specific
+commodities. Changes to inflation is considered in determining the discount rates as the changes to inflation can
+impact risk free rate and through that the discount rate applied for the individual asset.
+Yield/production
+Capacity of the assets are based on the specifications of EPC contracts. Depending on the asset type these
+contracts cover e.g., turbine/panel supply and balance of plant agreements, supply agreements for turbines,
+foundations, cables, substation, turbine & panel availability, electrolyser efficiency etc. Project availability is also
+based on availability guarantees in O&M contract and/or 3rd party experts. Example of contractors are AWS, DNV
+GL, Fichtner. Every element is considered to ensure high availability of each project to operating assets most
+efficiently.
+CAPEX
+CAPEX is based on EPC contracts to ensure stable commodity prices and transportation costs. CAPEX has an
+influence on the cash flow for the asset and hence material changes to CAPEX will impact the value of the assets.
+CAPEX is ongoingly assessed and updated in the DCF model. CAPEX is particularly considered an unobservable
+input in markets where no EPC contracts are in place to limit the effects of fluctuation prices.
+Sensitivity analysis
+The fair value of the Fund’s investments is affected by developments in the applied discount rate and future
+earnings expectations for these investments. A decline or increase in the material unobservable inputs stated
+above and changes in macroeconomic conditions might have a direct effect on the valuation of the investments.
+Due to the nature of the investments, the effects are subject to some uncertainty as other factors can in some
+scenarios have a reverse effect. It is the assessment that any reverse effect will be immaterial. The approximately
+impact on Fund NAV is calculated by altering one input at a time and rerun the model. No sensitivity analysis has
+been made for investments where Management has assessed the cost price as the best estimate of fair value.
+The table below presents the effect of changing the assumptions behind the valuation techniques adopted based
+on reasonable possible alternative assumptions for those investments whose fair values are recognized in whole
+or in part using valuation techniques based on assumptions that are not supported by prices or other inputs
+from observable current market transactions in the same instrument.
+In the below table only equity investments are included because these are the only investments calculated with a
+valuation technique. For development projects before FID and receivables from investments cost price is
+considered best estimate of the fair value.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 35
+Asset type
+Fair value at
+DKK'000*
+31.12.2025 Valuation
+Technique
+Unobservable
+Input
+Weighted
+average input
+Reasonable
+possible shift
+-/+ (%)
+Change in
+Valuation -/+
+DKK'000*
+Operational projects 121,398 DCF Power Prices (-/+ 20%) (28.5) / 26.3 (34,598) / 31,928
+Yield/production (-/+ 5%) (7.2) / 6.9 (8,741) / 8,376
+OPE (-/+ 20%) (1.9) / 1.9 (2,307) / 2,307
+Inflation (-/+ 1%) (8.2) / 9.2 (9,955) / 11,169
+Construction projects 1,005,199 DCF Power Prices (-/+ 20%) (1.6) / 1.6 (16,083) / 16,083
+Yield/production (-/+ 5%) (5.3) / 5.3 (53,276) / 53,276
+OPEX (-/+ 20%) (6.3) / 6.2 (63,328) / 62,322
+Inflation (-/+ 1%) (0.8) / 1.2 (8,042) / 12,062
+Total 1,126,597
+*The difference between fair value stated in the sensitivtivty analysis table above and note 6 is due to the co-
+investors share of carried interest return in the fund. Please refer to note 1 for further information.
+The inputs above are considered the most material unobservable input due to the nature of the investments.
+Related parties13
+Related parties with a controlling interest
+The Limited Partnership has no investors or related parties with a controlling interest.
+Related party transactions
+2025
+DKK'000
+2024
+DKK'000
+The General Partner receives a fee for its obligation towards CI II US AIV Non-
+QFPF K/S as per limited partnership agreement
+GP fee 16 12
+Fund Manager (the Fund Manager) is considered a related party of the Fund
+due to its role as being Fund Manager
+Management fee 3,462 4,657
+The management fee for each Limited Partner is calculated as a percentage of the Limited Partners’ contributions
+to the Fund less divestments, additional capital calls etc.
+Receivables from investments
+Loans have been granted on market terms, which are expected to be settled by future cash payments. The Fund
+has no guarantees or similar collateral in connection with loans. For further information on receivables from
+investments refer to note .6
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 36
+2025
+DKK'000
+Net contributions at 01.01.2025 867,174
+Contributions 133,668
+Net contributions at 31.12.2025 1,000,842
+Committed loan capital 1,711,167
+Outstanding commitment at 31.12.2025 710,325
+There are no other key relationships, which are considered material to the financial statements
+Contingent liabilities14
+The Fund has the following third-party contingent liabilities or guarantees as of :31.12.2025
+The outstanding guarantees for the Vineyard Wind I, which amounts to USD 200m
+There are no other guarantees or contingent liabilities of the Fund.
+Investors15
+The Limited Partnership has registered the following Limited Partner as holding more than 5% of the voting rights
+or nominal value of the contributed capital:
+Limited Partner Residence Ownership percentage
+Kommunal Landspensjonskasse
+Gjensidig Forsikringsselskap
+Dronning Eufemias Gate 10
+0191 Oslo
+Norway
+32.27
+European Investment Bank Boulevard Konrad Adenauer
+L-2950 Luxembourg
+Luxembourg
+12.06
+Kapitalforeningen Nykredit Alpha Otte Mønsteds Plads 9
+1780 Copenhagen
+Denmark
+11.33
+PFA Pension, Forsikringsaktieselskab Sundkrogsgade 4
+2100 Copenhagen
+Denmark
+10.79
+Danica Pension,
+Livsforsikringsaktieselskab
+Holmens Kanal 2
+1060 Copenhagen
+Denmark
+9.71
+Velliv, Pension & Livsforsikring A/S Lautrupvang 10
+2750 Ballerup
+Denmark
+9.71
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 37
+Events after the balance sheet date16
+On 15 January 2026, Vineyard Wind I filed a civil suit in the US District Court for the District of Massachusetts (the
+Court) challenging the Department of the Interior’s 90-day Stop Work Order (SWO) of 22 December 2025. On 27
+January 2026, the Court issued a decision allowing construction to resume at the project, while Vineyard Wind I
+proceeds with seeking to permanently enjoin the SWO. Full construction activities resumed on 28 January 2026,
+and the project now expects to achieve its Commercial Operations Date in Q2 2026. While the legal challenge
+against the Department of Interior’s SWO proceeds, Vineyard Wind I will also continue seeking a durable
+resolution to this situation with the federal government.
+No other events have occurred after the balance sheet date to this date which would influence the evaluation of
+this annual report.
+Authorisation of the annual report for issue17
+At the meeting held on 27 February 2026, the General Partner has approved and authorized for issuance the
+annual report.
+The annual report will be submitted to the Partnership’s Limited Partners for adoption at the Annual General
+Meeting on 20 March 2026.
+CI II US AIV Non-QFPF K/S | Appendix 1 - Information according to the Alternative Investment Fund Managers Directive (unaudited) 38
+Appendix 1 - Information according to
+the Alternative Investment Fund
+Managers Directive (unaudited)
+According to Article 22 of the Alternative Investment Fund Managers Directive, Alternative Investment Funds (AIF)
+must make certain disclosures to investors in connection with the presentation of financial statements.
+During the financial period covered by the financial statements, there have been no significant changes in the
+matters below:
+The Fund’s Investment strategy;
+Valuation principles of the Fund’s investments;
+The percentage of the AIF’s assets which are subject to special arrangements arising from their illiquid nature;
+New arrangements for managing the Fund’s liquidity;
+The Fund's risk profile and the risk management systems implemented by the Fund Manager used to manage
+the Fund's risks;
+There have been no amendments to the maximum level of leverage which the Fund Manager can use on
+behalf of the Fund. Nor has there been any changes in the right to use collateral or any guarantee accordance
+with the agreement allowing for the leverage.
+Leverage Ratio
+In accordance with the AIFM Law, the AIFM will for each fund provide to competent authorities and investors the
+level of leverage of each fund both on a gross and on a commitment method basis in accordance with the gross
+method as set out in Article 7 of the AIFM Law and the commitment method as set out in Article 8 of the AIFM
+Law.
+The leverage employed by the Fund as per , was 100.1% of the Fund’s net asset value based on the
+gross method and 98.8% of the Fund’s net asset value based on the commitment method.
+31.12.2025
+Remuneration Copenhagen Infrastructure II Partners P/S ('CIP II P/S')
+According to Article 22 of the AIFM Directive, alternative investment funds must disclose information about the
+total remuneration of the entire staff of the Fund Manager, Copenhagen Infrastructure Partners II P/S (‘CIP II P/S’)
+and the number of beneficiaries, which is set out below.
+CI II US AIV Non-QFPF K/S | Appendix 1 - Information according to the Alternative Investment Fund Managers Directive (unaudited) 39
+2025
+DKK'000
+Wages and salaries 5,836
+Pension 3
+Staff costs 5,839
+Average number of employees 3
+Staff costs are not allocated to the individual funds, for which reason this information is not available.
+Wages and remuneration to management
+The Board of Directors and the Executive Board have received the following remuneration as part of their employment with the
+CIP II P/S:
+2025
+DKK'000
+The Board of Directors 5,200
+Staff costs 5,200
+The individual remuneration to the Executive Board and the Board of Directors, has been published separately
+on the Copenhagen Infrastructure Partners website: https://cip.com/policies-investor-information/.
+No variable board fee has been paid in to members of the Board of Directors.
+No variable fee has been paid in to members of the Executive Board.
+The Board of Directors consists of 4 persons ( : 4). The Executive Board consists of 4 persons ( : 3).
+No carried interest is paid out by during the financial period. See note .
+2025
+2025
+2024 2024
+CI II US AIV Non-QFPF K/S 5
+Remuneration to other significant risk takers
+Significant risk takers comprise members of the Executive Board.
+Risk profile
+The Fund Manager must also disclose the information necessary to provide an understanding of the risk profile
+of the Fund and the measures that the Fund Manager takes to avoid or manage conflicts of interest between the
+Fund Manager and the Limited Partners. The Board of Directors has adopted a remuneration policy which the
+employees and Management are remunerated in accordance with.
+The remuneration policy ensures, among other matters, that the following is applied in relation to remuneration
+at Copenhagen Infrastructure Partners II P/S, Business Reg. No. 35 68 27 75.
+Promoting of sound and effective risk management, which does not encourage excessive risk-taking.
+Consistency with the principles regarding the protection of the Limited Partners and measures in order to
+avoid conflicts of interest.
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 40
+Supplementary report on disclosures in
+accordance with the SFDR (unaudited)
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 41
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 42
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 43
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 44
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 45
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 46
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 47
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 48
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 49
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 50
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 51
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 52
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 53
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 54
+CI II US AIV Non-QFPF K/S | Supplementary report on disclosures in accordance with the SFDR (unaudited) 55

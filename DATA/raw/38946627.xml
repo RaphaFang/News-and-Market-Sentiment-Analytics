@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2020-02-12"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            xml:lang="da">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20241001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="ctx-1">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37149586</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx-2">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37149586</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-3">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37149586</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>1</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-4">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37149586</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx-5">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37149586</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx-6">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37149586</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:unit id="dkk">
+      <xbrli:measure>iso4217:DKK</xbrli:measure>
+   </xbrli:unit>
+   <xbrli:unit id="pure">
+      <xbrli:measure>xbrli:pure</xbrli:measure>
+   </xbrli:unit>
+   <gsd:NameOfReportingEntity contextRef="ctx-1"
+                              id="Element-21-regnskabsaflaggendeInstitutionsNavn"
+                              xml:lang="da">T.H. Franzen Holding ApS</gsd:NameOfReportingEntity>
+   <gsd:AddressOfReportingEntityStreetName contextRef="ctx-1"
+                                           id="Element-22-regnskabsaflaggendeInstitutionsAdresseVejnavn"
+                                           xml:lang="da">Ravnsvej 5</gsd:AddressOfReportingEntityStreetName>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="ctx-1"
+                                                   id="Element-23-regnskabsaflaggendeInstitutionsAdressePostnummer"
+                                                   xml:lang="da">8400</gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="ctx-1"
+                                             id="Element-24-regnskabsaflaggendeInstitutionsAdresseBy"
+                                             xml:lang="da">Ebeltoft</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="ctx-1"
+                                                 id="Element-25-regnskabsaflaggendeInstitutionsCvr-nr.">37149586</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:ReportingPeriodStartDate contextRef="ctx-1" id="Element-26-regnskabsperiodensStartdato">2025-01-01</gsd:ReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="ctx-1" id="Element-27-regnskabsperiodensSlutdato">2025-12-31</gsd:ReportingPeriodEndDate>
+   <gsd:DateOfGeneralMeeting contextRef="ctx-1"
+                             id="Element-28-generalforsamlingsdatoEllerDatoForGodkendelsePaaAarsregnskabsmode">2026-03-17</gsd:DateOfGeneralMeeting>
+   <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="ctx-1"
+                                                 id="Element-29-for-OgEfternavnPaaDirigentForGeneralforsamlingenEllerPersonSomTraderIDirigentensSted"
+                                                 xml:lang="da">Thomas Heiner Franzen</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <sob:IdentificationOfApprovedAnnualReport contextRef="ctx-1"
+                                             id="Element-30-identifikationAfDenGodkendteAarsrapport"
+                                             xml:lang="da">Direktionen har dags dato aflagt årsregnskabet for perioden 1. januar - 31. december 2025 for T.H.Franzen Holding ApS.</sob:IdentificationOfApprovedAnnualReport>
+   <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="ctx-1"
+                                                                                                                                                                           id="Element-31-udtalelseOmAtAarsrapportenErAflagtIOverensstemmelseMedLovgivningensKravOgEventuelleKravIVedtagterEllerAftaler"
+                                                                                                                                                                           xml:lang="da">Årsregnskabet aflægges i overensstemmelse med årsregnskabsloven.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+   <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="ctx-1"
+                                                                                                                   id="Element-32-udtalelseOmAtAarsregnskabetOgEtEventueltKoncernregnskabGiverEtRetvisendeBilledeAfVirksomhedensOgHvisDerErUdarbejdetKoncernregnskabKoncernensAktiverOgPassiverFinansielleStillingSamtResultatet"
+                                                                                                                   xml:lang="da">Det er min opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver ogfinansielle stilling pr. 31. december 2025 samt af resultatet af selskabets aktiviteter for perioden 1.januar - 31. december 2025.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+   <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="ctx-1"
+                                                                id="Element-33-aarsrapportenIndstillesTilGeneralforsamlingensGodkendelse"
+                                                                xml:lang="da">Årsregnskabet indstilles til generalforsamlingens godkendelse.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+   <sob:PlaceOfSignatureOfStatement contextRef="ctx-1"
+                                    id="Element-34-ledelsespaategningSted"
+                                    xml:lang="da">Ebeltoft</sob:PlaceOfSignatureOfStatement>
+   <sob:DateOfApprovalOfAnnualReport contextRef="ctx-1"
+                                     id="Element-35-datoForLedelsensGodkendelseAfAarsrapporten">2026-03-17</sob:DateOfApprovalOfAnnualReport>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-2"
+                                               id="Element-36-navnPaaMedlemAfDagligLedelse"
+                                               xml:lang="da">Thomas Heiner Franzen</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <arr:AddresseeOfAuditorsReportOnExtendedReviewOfFinancialStatements contextRef="ctx-1"
+                                                                       id="Element-37-adressatudvidetGennemgang"
+                                                                       xml:lang="da">Til kapitalejerne i T.H. Franzen Holding ApS</arr:AddresseeOfAuditorsReportOnExtendedReviewOfFinancialStatements>
+   <arr:OpinionOnFinancialStatementsExtendedReview contextRef="ctx-1"
+                                                   id="Element-38-konklusionudvidetGennemgang-1"
+                                                   xml:lang="da">KonklusionVi har udført udvidet gennemgang af årsregnskabet for T.H. Franzen Holding ApS for perioden 1.januar - 31. december 2025, der omfatter anvendt regnskabspraksis, resultatopgørelse, balance ognoter. Årsregnskabet udarbejdes efter årsregnskabsloven.Baseret på det udførte arbejde er det vores opfattelse, at årsregnskabet giver et retvisende billede afselskabets aktiver, passiver og finansielle stilling pr. 31. december 2025 samt af resultatet afselskabets aktiviteter for perioden 1. januar - 31. december 2025 i overensstemmelse medårsregnskabsloven.</arr:OpinionOnFinancialStatementsExtendedReview>
+   <arr:DescriptionOfQualificationsOfFinancialStatementsExtendedReview contextRef="ctx-1"
+                                                                       id="Element-41-grundlagForKonklusionudvidetGennemgang-1"
+                                                                       xml:lang="da">Grundlag for konklusionVi har udført vores udvidede gennemgang i overensstemmelse med Erhvervsstyrelsenserklæringsstandard for små virksomheder og FSR – danske revisorers standard om udvidetgennemgang af årsregnskaber, der udarbejdes efter årsregnskabsloven. Vores ansvar ifølge dissestandarder og krav er nærmere beskrevet i afsnittet "Revisors ansvar for den udvidede gennemgangaf årsregnskabet".Vi er uafhængige af selskabet i overensstemmelse med International Ethics Standards Board forAccountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og deyderligere etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiskeforpligtelser i henhold til disse krav og IESBA Code.Det er vores opfattelse, at det opnåede bevis er tilstrækkeligt og egnet som grundlag for voreskonklusion.</arr:DescriptionOfQualificationsOfFinancialStatementsExtendedReview>
+   <arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatementsExtendedReview contextRef="ctx-1"
+                                                                                                   id="Element-43-ledelsensAnsvarForAarsregnskabetudvidetGennemgang-1"
+                                                                                                   xml:lang="da">Ledelsens ansvar for årsregnskabetLedelsen har ansvaret for udarbejdelsen af årsregnskabet, der giver et retvisende billede ioverensstemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol,som ledelsen anser for nødvendig for at udarbejde årsregnskabet uden væsentlig fejlinformation,uanset om denne skyldes besvigelser eller fejl.Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til atfortsætte driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt atudarbejde årsregnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsenenten har til hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativend at gøre dette.</arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatementsExtendedReview>
+   <arr:StatementOfAuditorsResponsibilityExtendedReview contextRef="ctx-1"
+                                                        id="Element-46-revisorsAnsvarudvidetGennemgang-1"
+                                                        xml:lang="da">Revisors ansvar for den udvidede gennemgang af selskabetVores ansvar er at udtrykke en konklusion om årsregnskabet. Dette kræver, at vi planlægger ogudfører handlinger med henblik på at opnå begrænset sikkerhed for vores konklusion omårsregnskabet og derudover udfører specifikt krævede supplerende handlinger med henblik på atopnå yderligere sikkerhed for vores konklusion.En udvidet gennemgang omfatter handlinger, der primært består af forespørgsler til ledelsen og,hvor det er hensigtsmæssigt, andre i selskabet, analytiske handlinger og de specifikt krævedesupplerende handlinger samt vurdering af det opnåede bevis.Omfanget af handlinger, der udføres ved en udvidet gennemgang, er mindre end ved en revision, ogvi udtrykker derfor ingen revisionskonklusion om årsregnskabet.</arr:StatementOfAuditorsResponsibilityExtendedReview>
+   <arr:SignatureOfAuditorsPlace contextRef="ctx-1"
+                                 id="Element-48-revisorsUnderskriftSted"
+                                 xml:lang="da">Grenaa</arr:SignatureOfAuditorsPlace>
+   <arr:SignatureOfAuditorsDate contextRef="ctx-1" id="Element-49-revisorsUnderskriftDato">2026-03-17</arr:SignatureOfAuditorsDate>
+   <cmn:NameOfAuditFirm contextRef="ctx-3"
+                        id="Element-50-navnPaaRevisionsfirmagodkendtRevisionspartnerselskab"
+                        xml:lang="da">ROBÆK Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="ctx-3" id="Element-51-revisionsvirksomhedensCvr-nr.">33946406</cmn:IdentificationNumberCvrOfAuditFirm>
+   <cmn:NameAndSurnameOfAuditor contextRef="ctx-3"
+                                id="Element-52-navnOgEfternavnPaaDenUafhangigeRevisor"
+                                xml:lang="da">Mikkel Thybo Johansen</cmn:NameAndSurnameOfAuditor>
+   <cmn:DescriptionOfAuditor contextRef="ctx-3"
+                             id="Element-53-beskrivelseAfRevisor"
+                             xml:lang="da">Statsaut. revisor</cmn:DescriptionOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="ctx-3" id="Element-54-denUafhangigeRevisorsMne-nummer">mne34331</cmn:IdentificationNumberOfAuditor>
+   <fsa:InformationOnReportingClassOfEntity contextRef="ctx-1"
+                                            id="Element-55-informationOmVirksomhedensRegnskabsklasse"
+                                            xml:lang="da">Årsregnskabet for T.H. Franzen Holding ApS for perioden 1. januar - 31. december 2025 erudarbejdet i overensstemmelse med årsregnskabslovens bestemmelser for klasse B-virksomheder.</fsa:InformationOnReportingClassOfEntity>
+   <fsa:DisclosureOfAccountingPolicies contextRef="ctx-1"
+                                       id="Element-56-oplysningOmAnvendtRegnskabspraksis"
+                                       xml:lang="da">Selskaberne LFL af 2025 ApS og T.H. Franzen Holding ApS er pr. 1. december 2025 fusioneret,hvor T.H. Franzen Holding ApS er det fortsættende selskab. Ved sammenlægningen har mananvendt sammenligningsmetoden med tilpasning af sammenligningstal.Årsregnskabet er aflagt efter samme regnskabspraksis som sidste år og aflægges i danske kroner.</fsa:DisclosureOfAccountingPolicies>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems contextRef="ctx-1"
+                                                                                   id="Element-57-resultatopgorelsenanvendtRegnskabspraksis"
+                                                                                   xml:lang="da">RESULTATOPGØRELSEN</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="ctx-1"
+                                                                              id="Element-58-anvendtRegnskabspraksisForBruttoresultat-1"
+                                                                              xml:lang="da">BruttofortjenesteMed henvisning til årsregnskabslovens § 32 er visse indtægter og omkostninger sammendraget iregnskabsposten bruttofortjeneste.Bruttofortjenesten består af sammentrækning af regnskabsposterne nettoomsætning, andredriftsindtægter og eksterne omkostninger.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="ctx-1"
+                                                                      id="Element-61-omsatninganvendtRegnskabspraksis-1"
+                                                                      xml:lang="da">NettoomsætningNettoomsætningen ved salg af handelsvarer og færdigvarer indregnes i resultatopgørelsen, nårlevering og risikoovergang til køber har fundet sted.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+   <fsa:DisclosureOfRevenue contextRef="ctx-1"
+                            id="Element-63-oplysningOmNettoomsatning"
+                            xml:lang="da">Nettoomsætningen indregnes ekskl. moms og med fradrag af alle former for afgivne rabatter.</fsa:DisclosureOfRevenue>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome contextRef="ctx-1"
+                                                                                   id="Element-64-anvendtRegnskabspraksisForAndreDriftsindtagter-1"
+                                                                                   xml:lang="da">Andre driftsindtægterAndre driftsindtægter indeholder regnskabsposter af sekundær karakter i forhold til virksomhedensvæsentligste aktivitet, herunder fortjeneste ved salg af materielle anlægsaktiver.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="ctx-1"
+                                                                               id="Element-66-anvendtRegnskabspraksisForEksterneOmkostninger-1"
+                                                                               xml:lang="da">Eksterne omkostningerEksterne omkostninger omfatter varekøb med fradrag af rabatter, årets forskydning ivarebeholdingerne samt omkostninger til salg, reklame, autodrift, administration, lokaler, leasingmv.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense contextRef="ctx-1"
+                                                                                     id="Element-68-anvendtRegnskabspraksisForPersonaleomkostninger-1"
+                                                                                     xml:lang="da">PersonaleomkostningerPersonaleomkostninger omfatter løn og gager, inkl. feriepenge og pensioner, samt andreomkostninger til social sikring m.v. til selskabets medarbejdere.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates contextRef="ctx-1"
+                                                                                                                              id="Element-70-anvendtRegnskabspraksisForIndtagterOgOmkostningerFraKapitalandeleITilknyttedeVirksomhederAssocieredeVirksomhederOgKapitalinteresser-1"
+                                                                                                                              xml:lang="da">Resultat af kapitalandele i tilknyttede virksomhederI resultatopgørelsen indregnes den forholdsmæssige andel af de enkelte tilknyttede virksomhedersresultater efter skat.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="ctx-1"
+                                                                                       id="Element-72-finansiellePosteranvendtRegnskabspraksis-1"
+                                                                                       xml:lang="da">Finansielle indtægter og omkostningerFinansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrørerregnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger, realiserede ogurealiserede kursgevinster og -tab vedrørende værdipapirer samt tillæg og godtgørelser underacontoskatteordningen mv. Udbytte fra andre kapitalandele indtægtsføres i det regnskabsår, hvorudbyttet deklareres.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="ctx-1"
+                                                                          id="Element-74-anvendtRegnskabspraksisForSkatteomkostninger-1"
+                                                                          xml:lang="da">Skat af årets resultatÅrets skat, som består af årets aktuelle skat og forskydning i udskudt skat, indregnes iresultatopgørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen medden del, der kan henføres til posteringer direkte på egenkapitalen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities contextRef="ctx-1"
+                                                                                   id="Element-76-balanceanvendtRegnskabspraksis"
+                                                                                   xml:lang="da">BALANCEN</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="ctx-1"
+                                                                                        id="Element-77-materielleAnlagsaktiveranvendtRegnskabspraksis-1"
+                                                                                        xml:lang="da">Materielle anlægsaktiverAndre anlæg, driftsmateriel og inventar måles til kostpris med fradrag af akkumulerede af- ognedskrivninger.Kostprisen omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil dettidspunkt, hvor aktivet er klar til brug.Kostprisen på et samlet aktiv opdeles i separate bestanddele, der afskrives hver for sig, hvisbrugstiden på de enkelte bestanddele er forskellige.Der foretages lineære afskrivninger baseret på følgende vurdering af aktivernes forventedebrugstider og restværdier:BrugstidRestværdiAndre anlæg, driftsmateriel og inventar3 - 8 år0 %Afskrivningsgrundlaget opgøres under hensyntagen til aktivets restværdi og reduceres medeventuelle nedskrivninger. Afskrivningsperioden og restværdien fastsættes påanskaffelsestidspunktet og revurderes årligt. Overstiger restværdien aktivets regnskabsmæssigeværdi, ophører afskrivning.Ved ændring i afskrivningsperioden eller restværdien indregnes virkningen for afskrivningerfremadrettet som en ændring i regnskabsmæssigt skøn.Fortjeneste eller tab ved afhændelse af materielle anlægsaktiver opgøres som forskellen mellemsalgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet.Fortjeneste eller tab indregnes i resultatopgørelsen under andre driftsindtægter/andredriftsomkostninger.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+   <fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets contextRef="ctx-1"
+                                                             id="Element-86-anvendtRegnskabspraksisForNedskrivningPaaAnlagsaktiver-1"
+                                                             xml:lang="da">Værdiforringelse af anlægsaktiverDen regnskabsmæssige værdi af materielle anlægsaktiver, der ikke måles til dagsværdi, vurderesårligt for indikationer på værdiforringelse ud over det, som udtrykkes ved afskrivning.Foreligger der indikationer på værdiforringelse, foretages nedskrivningstest af hver enkelt aktivhenholdsvis pengestrømsgenererende enhed. Der foretages nedskrivning til genindvindingsværdien,hvis denne er lavere end den regnskabsmæssige værdi.Som genindvindingsværdi anvendes den højeste værdi af nettosalgspris og kapitalværdi.Kapitalværdien opgøres som nutidsværdien af de forventede nettopengestrømme fra anvendelse afaktivet eller aktivgruppen og forventede pengestrømme ved salg af aktivet eller aktivgruppen efterendt brugstid.Tidligere indregnede nedskrivninger tilbageføres, når begrundelsen for nedskrivningen ikkelængere består. Nedskrivning på goodwill tilbageføres ikke.</fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories contextRef="ctx-1"
+                                                                          id="Element-91-varebeholdningeranvendtRegnskabspraksis-1"
+                                                                          xml:lang="da">VarebeholdningerVarebeholdninger måles til kostpris efter FIFO-metoden. Er nettorealisationsværdien lavere endkostprisen, nedskrives til denne lavere værdi.Kostpris for varebeholdninger omfatter anskaffelsespris med tillæg af hjemtagelsesomkostninger.Nettorealisationsværdien for varebeholdninger opgøres som salgssum med fradrag affærdiggørelsesomkostninger og omkostninger, der afholdes for at effektuere salget, og fastsættesunder hensyntagen til omsættelighed, ukurans og udvikling i forventet salgspris.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="ctx-1"
+                                                                          id="Element-95-tilgodehavenderanvendtRegnskabspraksis-1"
+                                                                          xml:lang="da">TilgodehavenderTilgodehavender måles til amortiseret kostpris.Der foretages nedskrivning til imødegåelse af tab, hvor der vurderes at være indtruffet en objektivindikation på, at et tilgodehavende eller en portefølje af tilgodehavender er værdiforringet. Hvis derforeligger en objektiv indikation på, at et individuelt tilgodehavende er værdiforringet, foretagesnedskrivning på individuelt niveau.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets contextRef="ctx-1"
+                                                                                   id="Element-98-periodeafgransningsposterAktiveranvendtRegnskabspraksis-1"
+                                                                                   xml:lang="da">PeriodeafgrænsningsposterPeriodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørendeefterfølgende regnskabsår.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets>
+   <fsa:DescriptionOfMethodsOfInvestmentsAsCurrentAssets contextRef="ctx-1"
+                                                         id="Element-100-anvendtRegnskabspraksisForVardipapirerOgKapitalandeleIndregnetSomOmsatningsaktiver-1"
+                                                         xml:lang="da">Værdipapirer og kapitalandeleBørsnoterede værdipapirer måles til dagsværdien på balancedagen. Dagsværdien opgøres pågrundlag af noterede priser på et aktivt marked (niveau 1 i dagsværdihierarkiet).Realiserede og urealiserede kursgevinster og -tab indregnes i resultatopgørelsen.</fsa:DescriptionOfMethodsOfInvestmentsAsCurrentAssets>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="ctx-1"
+                                                                                     id="Element-103-anvendtRegnskabspraksisForLikvideBeholdninger-1"
+                                                                                     xml:lang="da">Likvide beholdningerLikvide beholdninger omfatter kontante beholdninger og indlånskonti i pengeinstitutter, herundervalutakonti og sikringskonti.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="ctx-1"
+                                                                                        id="Element-105-anvendtRegnskabspraksisForSkyldigSkatOgUdskudtSkat-1"
+                                                                                        xml:lang="da">Selskabsskat og udskudt skatAktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat afårets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt forbetalte acontoskatter.Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellemregnskabsmæssig og skattemæssig værdi af aktiver og forpligtelser. I de tilfælde, f.eks. vedrørendeaktier, hvor opgørelse af skatteværdien kan foretages efter alternative beskatningsregler, målesudskudt skat på grundlag af den planlagte anvendelse af aktivet henholdsvis afvikling afforpligtelsen.Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud,måles til den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat affremtidig indtjening eller ved modregning i udskudte skatteforpligtelser inden for samme juridiskeskatteenhed. Eventuelle udskudte nettoskatteaktiver måles til nettorealisationsværdi.Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagenslovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring iudskudt skat som følge af ændringer i skattesatser indregnes i resultatopgørelsen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="ctx-1"
+                                                                                             id="Element-110-galdsforpligtelseranvendtRegnskabspraksis-1"
+                                                                                             xml:lang="da">GældsforpligtelserØvrige gældsforpligtelser, som omfatter gæld til leverandører samt anden gæld, måles tilamortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.DagsværdiDagsværdiansættelsen tager udgangspunkt i det primære marked. Hvis et primært marked ikkeeksisterer, tages udgangspunkt i det mest fordelagtige marked, som er det marked, der maksimererprisen på aktivet eller forpligtelsen.Alle aktiver og forpligtelser, som måles til dagsværdi, eller hvor dagsværdien oplyses, erkategoriseret efter dagsværdihierarkiet, som er beskrevet nedenfor:Niveau 1:Værdi opgjort ud fra dagsværdien på tilsvarende aktiver/forpligtelser på et velfungerende marked.Niveau 2:Værdien opgjort ud fra anerkendte værdiansættelsesmetoder på baggrund af observerbaremarkedsinformationer.Niveau 3:Værdi opgjort ud fra anerkendte værdiansættelsesmetoder, og rimelige skøn foretages på baggrundaf ikke-observerbare markedsinformationer.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+   <fsa:GrossProfitLoss contextRef="ctx-1" decimals="0" unitRef="dkk">1410501</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="ctx-4" decimals="0" unitRef="dkk">5731449</fsa:GrossProfitLoss>
+   <fsa:EmployeeBenefitsExpense contextRef="ctx-1" decimals="0" unitRef="dkk">254955</fsa:EmployeeBenefitsExpense>
+   <fsa:EmployeeBenefitsExpense contextRef="ctx-4" decimals="0" unitRef="dkk">3240879</fsa:EmployeeBenefitsExpense>
+   <fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="ctx-1" decimals="0" unitRef="dkk">81735</fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="ctx-4" decimals="0" unitRef="dkk">351572</fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ctx-1" decimals="0" unitRef="dkk">1073811</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ctx-4" decimals="0" unitRef="dkk">2138998</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:IncomeFromInvestmentsInGroupEnterprises contextRef="ctx-1" decimals="0" unitRef="dkk">0</fsa:IncomeFromInvestmentsInGroupEnterprises>
+   <fsa:IncomeFromInvestmentsInGroupEnterprises contextRef="ctx-4" decimals="0" unitRef="dkk">-59161</fsa:IncomeFromInvestmentsInGroupEnterprises>
+   <fsa:OtherFinanceIncome contextRef="ctx-1" decimals="0" unitRef="dkk">468556</fsa:OtherFinanceIncome>
+   <fsa:OtherFinanceIncome contextRef="ctx-4" decimals="0" unitRef="dkk">59408</fsa:OtherFinanceIncome>
+   <fsa:RestOfOtherFinanceExpenses contextRef="ctx-1" decimals="0" unitRef="dkk">335677</fsa:RestOfOtherFinanceExpenses>
+   <fsa:RestOfOtherFinanceExpenses contextRef="ctx-4" decimals="0" unitRef="dkk">6334</fsa:RestOfOtherFinanceExpenses>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ctx-1" decimals="0" unitRef="dkk">1206690</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ctx-4" decimals="0" unitRef="dkk">2132911</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:TaxExpense contextRef="ctx-1" decimals="0" unitRef="dkk">273255</fsa:TaxExpense>
+   <fsa:TaxExpense contextRef="ctx-4" decimals="0" unitRef="dkk">484940</fsa:TaxExpense>
+   <fsa:ProfitLoss contextRef="ctx-1" decimals="0" unitRef="dkk">933435</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="ctx-4" decimals="0" unitRef="dkk">1647971</fsa:ProfitLoss>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="ctx-5" decimals="0" unitRef="dkk">158800</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:ProposedExtraordinaryDividendRecognisedInEquity contextRef="ctx-5" decimals="0" unitRef="dkk">1258190</fsa:ProposedExtraordinaryDividendRecognisedInEquity>
+   <fsa:ProposedExtraordinaryDividendRecognisedInEquity contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:ProposedExtraordinaryDividendRecognisedInEquity>
+   <fsa:TransferredToFromRetainedEarnings contextRef="ctx-1" decimals="0" unitRef="dkk">-483555</fsa:TransferredToFromRetainedEarnings>
+   <fsa:TransferredToFromRetainedEarnings contextRef="ctx-4" decimals="0" unitRef="dkk">1647971</fsa:TransferredToFromRetainedEarnings>
+   <fsa:FixturesFittingsToolsAndEquipment contextRef="ctx-5" decimals="0" unitRef="dkk">487662</fsa:FixturesFittingsToolsAndEquipment>
+   <fsa:FixturesFittingsToolsAndEquipment contextRef="ctx-6" decimals="0" unitRef="dkk">1178928</fsa:FixturesFittingsToolsAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="ctx-5" decimals="0" unitRef="dkk">487662</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="ctx-6" decimals="0" unitRef="dkk">1178928</fsa:PropertyPlantAndEquipment>
+   <fsa:LongtermInvestmentsInGroupEnterprises contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:LongtermInvestmentsInGroupEnterprises>
+   <fsa:LongtermInvestmentsInGroupEnterprises contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:LongtermInvestmentsInGroupEnterprises>
+   <fsa:LongtermInvestmentsAndReceivables contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:LongtermInvestmentsAndReceivables>
+   <fsa:LongtermInvestmentsAndReceivables contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:LongtermInvestmentsAndReceivables>
+   <fsa:NoncurrentAssets contextRef="ctx-5" decimals="0" unitRef="dkk">487662</fsa:NoncurrentAssets>
+   <fsa:NoncurrentAssets contextRef="ctx-6" decimals="0" unitRef="dkk">1178928</fsa:NoncurrentAssets>
+   <fsa:RawMaterialsAndConsumables contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:RawMaterialsAndConsumables>
+   <fsa:RawMaterialsAndConsumables contextRef="ctx-6" decimals="0" unitRef="dkk">10000</fsa:RawMaterialsAndConsumables>
+   <fsa:Inventories contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:Inventories>
+   <fsa:Inventories contextRef="ctx-6" decimals="0" unitRef="dkk">10000</fsa:Inventories>
+   <fsa:ShorttermTradeReceivables contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:ShorttermTradeReceivables>
+   <fsa:ShorttermTradeReceivables contextRef="ctx-6" decimals="0" unitRef="dkk">1704653</fsa:ShorttermTradeReceivables>
+   <fsa:ShorttermReceivablesFromGroupEnterprises contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:ShorttermReceivablesFromGroupEnterprises>
+   <fsa:ShorttermReceivablesFromGroupEnterprises contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:ShorttermReceivablesFromGroupEnterprises>
+   <fsa:ShorttermTaxReceivables contextRef="ctx-5" decimals="0" unitRef="dkk">220410</fsa:ShorttermTaxReceivables>
+   <fsa:ShorttermTaxReceivables contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:ShorttermTaxReceivables>
+   <fsa:OtherShorttermReceivables contextRef="ctx-5" decimals="0" unitRef="dkk">27979</fsa:OtherShorttermReceivables>
+   <fsa:OtherShorttermReceivables contextRef="ctx-6" decimals="0" unitRef="dkk">100000</fsa:OtherShorttermReceivables>
+   <fsa:DeferredIncomeAssets contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:DeferredIncomeAssets>
+   <fsa:DeferredIncomeAssets contextRef="ctx-6" decimals="0" unitRef="dkk">717247</fsa:DeferredIncomeAssets>
+   <fsa:ShorttermReceivables contextRef="ctx-5" decimals="0" unitRef="dkk">248389</fsa:ShorttermReceivables>
+   <fsa:ShorttermReceivables contextRef="ctx-6" decimals="0" unitRef="dkk">2521900</fsa:ShorttermReceivables>
+   <fsa:OtherShorttermInvestments contextRef="ctx-5" decimals="0" unitRef="dkk">5048839</fsa:OtherShorttermInvestments>
+   <fsa:OtherShorttermInvestments contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:OtherShorttermInvestments>
+   <fsa:ShorttermInvestments contextRef="ctx-5" decimals="0" unitRef="dkk">5048839</fsa:ShorttermInvestments>
+   <fsa:ShorttermInvestments contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:ShorttermInvestments>
+   <fsa:CashAndCashEquivalents contextRef="ctx-5" decimals="0" unitRef="dkk">1837587</fsa:CashAndCashEquivalents>
+   <fsa:CashAndCashEquivalents contextRef="ctx-6" decimals="0" unitRef="dkk">5604197</fsa:CashAndCashEquivalents>
+   <fsa:CurrentAssets contextRef="ctx-5" decimals="0" unitRef="dkk">7134815</fsa:CurrentAssets>
+   <fsa:CurrentAssets contextRef="ctx-6" decimals="0" unitRef="dkk">8136097</fsa:CurrentAssets>
+   <fsa:Assets contextRef="ctx-5" decimals="0" unitRef="dkk">7622477</fsa:Assets>
+   <fsa:Assets contextRef="ctx-6" decimals="0" unitRef="dkk">9315025</fsa:Assets>
+   <fsa:ContributedCapital contextRef="ctx-5" decimals="0" unitRef="dkk">50000</fsa:ContributedCapital>
+   <fsa:ContributedCapital contextRef="ctx-6" decimals="0" unitRef="dkk">50000</fsa:ContributedCapital>
+   <fsa:RetainedEarnings contextRef="ctx-5" decimals="0" unitRef="dkk">6860031</fsa:RetainedEarnings>
+   <fsa:RetainedEarnings contextRef="ctx-6" decimals="0" unitRef="dkk">7343586</fsa:RetainedEarnings>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="ctx-5" decimals="0" unitRef="dkk">158800</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="ctx-6" decimals="0" unitRef="dkk">0</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:Equity contextRef="ctx-5" decimals="0" unitRef="dkk">7068831</fsa:Equity>
+   <fsa:Equity contextRef="ctx-6" decimals="0" unitRef="dkk">7393586</fsa:Equity>
+   <fsa:ProvisionsForDeferredTax contextRef="ctx-5" decimals="0" unitRef="dkk">498776</fsa:ProvisionsForDeferredTax>
+   <fsa:ProvisionsForDeferredTax contextRef="ctx-6" decimals="0" unitRef="dkk">225499</fsa:ProvisionsForDeferredTax>
+   <fsa:Provisions contextRef="ctx-5" decimals="0" unitRef="dkk">498776</fsa:Provisions>
+   <fsa:Provisions contextRef="ctx-6" decimals="0" unitRef="dkk">225499</fsa:Provisions>
+   <fsa:ShorttermTradePayables contextRef="ctx-5" decimals="0" unitRef="dkk">9998</fsa:ShorttermTradePayables>
+   <fsa:ShorttermTradePayables contextRef="ctx-6" decimals="0" unitRef="dkk">613202</fsa:ShorttermTradePayables>
+   <fsa:ShorttermTaxPayables contextRef="ctx-5" decimals="0" unitRef="dkk">0</fsa:ShorttermTaxPayables>
+   <fsa:ShorttermTaxPayables contextRef="ctx-6" decimals="0" unitRef="dkk">353558</fsa:ShorttermTaxPayables>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="ctx-5" decimals="0" unitRef="dkk">221</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="ctx-6" decimals="0" unitRef="dkk">728997</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:ShorttermPayablesToShareholdersAndManagement contextRef="ctx-5" decimals="0" unitRef="dkk">44651</fsa:ShorttermPayablesToShareholdersAndManagement>
+   <fsa:ShorttermPayablesToShareholdersAndManagement contextRef="ctx-6" decimals="0" unitRef="dkk">183</fsa:ShorttermPayablesToShareholdersAndManagement>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ctx-5" decimals="0" unitRef="dkk">54870</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ctx-6" decimals="0" unitRef="dkk">1695940</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesAndEquity contextRef="ctx-5" decimals="0" unitRef="dkk">7622477</fsa:LiabilitiesAndEquity>
+   <fsa:LiabilitiesAndEquity contextRef="ctx-6" decimals="0" unitRef="dkk">9315025</fsa:LiabilitiesAndEquity>
+   <fsa:DisclosureOfAnyUnusualMatters contextRef="ctx-1"
+                                      id="Element-206-usadvanligeForhold"
+                                      xml:lang="da">1Usædvanlige forholdSelskabet har pr. 1. januar 2025 solgt aktiviteten i selskabet.Selskabet har med virkning pr. 1. januar 2025 fusioneret med LFL af 2025 ApS, hvor T.H.Franzen Holding ApS er det fortsættende selskab.</fsa:DisclosureOfAnyUnusualMatters>
+   <fsa:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters contextRef="ctx-1"
+                                                                   id="Element-207-oplysningOmHovedaktivitetSamtRegnskabsmassigeOgOkonomiskeForhold"
+                                                                   xml:lang="da">2Selskabets væsentligste aktiviteterSelskabets væsentligste aktiviteter har i lighed med tidligere år bestået af udlejning,reparation og vedligeholdelse af kranudstyr inden for industri og byggeri samt investeringi værdipapirer.</fsa:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters>
+   <fsa:DisclosureOfSpecialItems contextRef="ctx-1"
+                                 id="Element-208-oplysningOmSarligePoster"
+                                 xml:lang="da">3Særlige posterSelskabet har i regnskabsåret haft fortjeneste ved salg af materielle anlægsaktiver på2.448 t.kr.20252024DKKDKK</fsa:DisclosureOfSpecialItems>
+   <fsa:DisclosureOfEmployeeBenefitsExpense contextRef="ctx-1"
+                                            id="Element-209-oplysningOmPersonaleomkostninger"
+                                            xml:lang="da">4PersonaleomkostningerAntal personer beskæftiget i gennemsnit.......................................................................................14Lønninger...........................................................................................................................................208.7372.573.141Pensioner............................................................................................................................................35.555613.054Andre omkostninger til social sikring............................................................................................10.66354.684Personaleomkostninger.................................................................................................................254.9553.240.87920252024DKKDKK</fsa:DisclosureOfEmployeeBenefitsExpense>
+   <fsa:DisclosureOfAssetsOrLiabilitiesRecognizedAtFairValue contextRef="ctx-1"
+                                                             id="Element-210-oplysningOmAktiverEllerForpligtelserDerIndregnesTilDagsvardi"
+                                                             xml:lang="da">5Aktiver og forpligtelser indregnet til dagsværdi efter§37 og §38Værdi ultimo indregnet i balancenAndre værdipapirer og kapitalandele.............................................................................................5.048.8390Værdi ultimo indregnet i balancen.............................................................................................5.048.8390Årets urealiserede gevinst indregnet i resultatopgørelsenAndre værdipapirer og kapitalandele.............................................................................................412.6510Årets urealiserede gevinst indregnet iresultatopgørelsen...........................................................................................................................412.6510Årets urealiserede tab indregnet i resultatopgørelsenAndre værdipapirer og kapitalandele.............................................................................................232.2820Årets urealiserede tab indregnet i resultatopgørelsen............................................................232.2820</fsa:DisclosureOfAssetsOrLiabilitiesRecognizedAtFairValue>
+   <fsa:DisclosureOfContingentLiabilities contextRef="ctx-1"
+                                          id="Element-211-oplysningOmEventualforpligtelser"
+                                          xml:lang="da">6Kontraktlige forpligtelser og eventualposter mv.Der påhviler ikke selskabet kautions-, eventual- eller andre forpligtelser.</fsa:DisclosureOfContingentLiabilities>
+   <fsa:DisclosureOfCollateralsAndAssetsPledgesAsSecurity contextRef="ctx-1"
+                                                          id="Element-212-oplysningOmSikkerhedsstillelserOgAktiverPantsatSomSikkerhed"
+                                                          xml:lang="da">7Pantsætninger og sikkerhedsstillelserSelskabets aktiver er ikke pantsat og der er ikke afgivet nogen sikkerhedsstillelser.</fsa:DisclosureOfCollateralsAndAssetsPledgesAsSecurity>
+   <arr:TypeOfModifiedOpinionOnAuditedFinancialStatementsExtendedReview contextRef="ctx-1">Konklusion</arr:TypeOfModifiedOpinionOnAuditedFinancialStatementsExtendedReview>
+   <arr:TypeOfBasisForModifiedOpinionOnFinancialStatementsExtendedReview contextRef="ctx-1">Grundlag for konklusion</arr:TypeOfBasisForModifiedOpinionOnFinancialStatementsExtendedReview>
+   <gsd:NameOfSubmittingEnterprise contextRef="ctx-1" xml:lang="da">ROBÆK Statsautoriseret Revisionspartnerselskab</gsd:NameOfSubmittingEnterprise>
+   <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="ctx-1" xml:lang="da">Torvet 15</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="ctx-1" xml:lang="da">8500 Grenaa</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="ctx-1">33946406</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+   <gsd:InformationOnTypeOfSubmittedReport contextRef="ctx-1">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+   <gsd:PrecedingReportingPeriodStartDate contextRef="ctx-1">2024-01-01</gsd:PrecedingReportingPeriodStartDate>
+   <gsd:PredingReportingPeriodEndDate contextRef="ctx-1">2024-12-31</gsd:PredingReportingPeriodEndDate>
+   <fsa:ClassOfReportingEntity contextRef="ctx-1">Regnskabsklasse B</fsa:ClassOfReportingEntity>
+   <fsa:AverageNumberOfEmployees contextRef="ctx-1" decimals="0" unitRef="pure">1</fsa:AverageNumberOfEmployees>
+   <gsd:ToolForPreparingTheXBRLInstanceDocument contextRef="ctx-1" xml:lang="da">IT Revisor (8.3.18.0), Wolters Kluwer</gsd:ToolForPreparingTheXBRLInstanceDocument>
+   <cmn:TypeOfAuditorAssistance contextRef="ctx-1">Erklæring om udvidet gennemgang</cmn:TypeOfAuditorAssistance>
+</xbrli:xbrl>

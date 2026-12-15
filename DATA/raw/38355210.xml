@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:b="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature"
+            xmlns:c="http://xbrl.dcca.dk/cmn"
+            xmlns:d="http://xbrl.dcca.dk/sob"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26"
+            xmlns:e="http://xbrl.dcca.dk/arr"
+            xmlns:f="http://xbrl.dcca.dk/fsa"
+            xmlns:g="http://xbrl.dcca.dk/gsd"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20241001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="c1">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-07-01</xbrli:startDate>
+							  <xbrli:endDate>2025-06-30</xbrli:endDate>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c1023">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-07-01</xbrli:startDate>
+							  <xbrli:endDate>2025-06-30</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfAuditorDimension">
+								    <c:auditorIdentifier>
+									1
+								</c:auditorIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c71">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-07-01</xbrli:startDate>
+							  <xbrli:endDate>2025-06-30</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfExecutiveBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									1
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c56">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-07-01</xbrli:startDate>
+							  <xbrli:endDate>2025-06-30</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfSupervisoryBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									1
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c57">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-07-01</xbrli:startDate>
+							  <xbrli:endDate>2025-06-30</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfSupervisoryBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									2
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c58">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-07-01</xbrli:startDate>
+							  <xbrli:endDate>2025-06-30</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfSupervisoryBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									3
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c26">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2023-07-01</xbrli:startDate>
+							  <xbrli:endDate>2024-06-30</xbrli:endDate>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c43">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2025-06-30</xbrli:instant>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c42">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">75098510</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2024-06-30</xbrli:instant>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:unit id="u3">
+						<xbrli:measure>iso4217:DKK</xbrli:measure>
+					</xbrli:unit>
+   <xbrli:unit id="u4">
+						<xbrli:measure>xbrli:pure</xbrli:measure>
+					</xbrli:unit>
+   <g:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="c1" id="ParaIndex_11930_CellNumber_XB1.B11_CellInstance_0">Finn Sixtus Thomsen</g:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <g:InformationOnTypeOfSubmittedReport contextRef="c1">Årsrapport</g:InformationOnTypeOfSubmittedReport>
+   <f:ClassOfReportingEntity contextRef="c1">Regnskabsklasse B</f:ClassOfReportingEntity>
+   <c:TypeOfAuditorAssistance contextRef="c1" id="ParaIndex_11895_CellNumber_XB1.B4_CellInstance_0">Revisionspåtegning</c:TypeOfAuditorAssistance>
+   <g:RegisteredOfficeOfReportingEntity contextRef="c1" id="ParaIndex_12015_CellNumber_XB1.B28_CellInstance_0">Aalborg</g:RegisteredOfficeOfReportingEntity>
+   <g:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="c1" id="ParaIndex_11915_CellNumber_XB1.B8_CellInstance_0">Langagervej 1</g:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <g:NameOfSubmittingEnterprise contextRef="c1" id="ParaIndex_11910_CellNumber_XB1.B7_CellInstance_0">Beierholm</g:NameOfSubmittingEnterprise>
+   <g:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="c1" id="ParaIndex_11920_CellNumber_XB1.B9_CellInstance_0">9220 Aalborg Ø</g:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <g:DateOfGeneralMeeting contextRef="c1">2025-07-04</g:DateOfGeneralMeeting>
+   <g:AddressOfReportingEntityDistrictName contextRef="c1" id="ParaIndex_12005_CellNumber_XB1.B26_CellInstance_0">Aalborg</g:AddressOfReportingEntityDistrictName>
+   <e:TypeOfModifiedOpinionOnAuditedFinancialStatements contextRef="c1"
+                                                        id="ParaIndex_11935_CellNumber_XB1.B12_CellInstance_0"
+                                                        xml:lang="da">Konklusion</e:TypeOfModifiedOpinionOnAuditedFinancialStatements>
+   <e:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements contextRef="c1"
+                                                                id="ParaIndex_11945_CellNumber_XB1.B14_CellInstance_0"
+                                                                xml:lang="da">Grundlag for konklusion</e:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements>
+   <e:SignatureOfAuditorsDate contextRef="c1">2025-07-04</e:SignatureOfAuditorsDate>
+   <g:PrecedingReportingPeriodStartDate contextRef="c1">2023-07-01</g:PrecedingReportingPeriodStartDate>
+   <g:PredingReportingPeriodEndDate contextRef="c1">2024-06-30</g:PredingReportingPeriodEndDate>
+   <g:ReportingPeriodStartDate contextRef="c1">2024-07-01</g:ReportingPeriodStartDate>
+   <g:ReportingPeriodEndDate contextRef="c1">2025-06-30</g:ReportingPeriodEndDate>
+   <g:IdentificationNumberCvrOfReportingEntity contextRef="c1" id="ParaIndex_11980_CellNumber_XB1.B21_CellInstance_0">75098510</g:IdentificationNumberCvrOfReportingEntity>
+   <g:NameOfReportingEntity contextRef="c1" id="ParaIndex_11985_CellNumber_XB1.B22_CellInstance_0">Sixtus Thomsen &amp; Søn A/S</g:NameOfReportingEntity>
+   <g:AddressOfReportingEntityStreetName contextRef="c1" id="ParaIndex_11990_CellNumber_XB1.B23_CellInstance_0">Jernbanegade</g:AddressOfReportingEntityStreetName>
+   <g:AddressOfReportingEntityStreetBuildingIdentifier contextRef="c1" id="ParaIndex_11995_CellNumber_XB1.B24_CellInstance_0">10</g:AddressOfReportingEntityStreetBuildingIdentifier>
+   <g:AddressOfReportingEntityPostCodeIdentifier contextRef="c1" id="ParaIndex_12000_CellNumber_XB1.B25_CellInstance_0">9000</g:AddressOfReportingEntityPostCodeIdentifier>
+   <c:NameOfAuditFirm contextRef="c1023"
+                      id="ParaIndex_12050_CellNumber_XB1.B35_CellInstance_0">Beierholm</c:NameOfAuditFirm>
+   <c:IdentificationNumberCvrOfAuditFirm contextRef="c1023"
+                                         id="ParaIndex_12055_CellNumber_XB1.B36_CellInstance_0">32895468</c:IdentificationNumberCvrOfAuditFirm>
+   <g:AddressOfAuditorStreetName contextRef="c1023"
+                                 id="ParaIndex_12060_CellNumber_XB1.B37_CellInstance_0">Læsøvej</g:AddressOfAuditorStreetName>
+   <g:AddressOfAuditorStreetBuildingIdentifier contextRef="c1023"
+                                               id="ParaIndex_12065_CellNumber_XB1.B38_CellInstance_0">5 A</g:AddressOfAuditorStreetBuildingIdentifier>
+   <g:AddressOfAuditorPostCodeIdentifier contextRef="c1023"
+                                         id="ParaIndex_12070_CellNumber_XB1.B39_CellInstance_0">9800</g:AddressOfAuditorPostCodeIdentifier>
+   <g:AddressOfAuditorDistrictName contextRef="c1023"
+                                   id="ParaIndex_12075_CellNumber_XB1.B40_CellInstance_0">Hjørring</g:AddressOfAuditorDistrictName>
+   <g:AddressOfAuditorCountry contextRef="c1023"
+                              id="ParaIndex_12080_CellNumber_XB1.B41_CellInstance_0">Danmark</g:AddressOfAuditorCountry>
+   <f:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="c1">true</f:AccountingPoliciesAreUnchangedFromPreviousPeriod>
+   <d:IdentificationOfApprovedAnnualReport contextRef="c1" id="ParaIndex_15196" xml:lang="da">Vi har dags dato aflagt årsrapporten for regnskabsåret 01.07.24 - 30.06.25 for Sixtus Thomsen &amp; Søn A/S.</d:IdentificationOfApprovedAnnualReport>
+   <d:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="c1" id="ParaIndex_15263" xml:lang="da">Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.</d:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+   <d:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="c1" id="ParaIndex_15397" xml:lang="da">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 30.06.25 og resultatet af selskabets aktiviteter for regnskabsåret 01.07.24 - 30.06.25.</d:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+   <d:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="c1" id="ParaIndex_15598" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.</d:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+   <d:PlaceOfSignatureOfStatement contextRef="c1" id="ParaIndex_15693_CellNumber_LPBY_CellInstance_0">Aalborg</d:PlaceOfSignatureOfStatement>
+   <d:DateOfApprovalOfAnnualReport contextRef="c1">2025-07-04</d:DateOfApprovalOfAnnualReport>
+   <c:NameAndSurnameOfMemberOfExecutiveBoard contextRef="c71" id="ParaIndex_15779_CellNumber_EAY.B5_CellInstance_0">Finn Sixtus Thomsen</c:NameAndSurnameOfMemberOfExecutiveBoard>
+   <c:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c56" id="ParaIndex_15881_CellNumber_EAZ.B5_CellInstance_0">Kim Kjær Sixtus Thomsen</c:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <c:TitleOfMemberOfSupervisoryBoard contextRef="c56" id="ParaIndex_15882_CellNumber_EAZ.C5_CellInstance_0">Formand</c:TitleOfMemberOfSupervisoryBoard>
+   <c:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c57" id="ParaIndex_15886_CellNumber_EAZ.D5_CellInstance_0">Finn Sixtus Thomsen</c:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <c:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c58" id="ParaIndex_15891_CellNumber_EAZ.F5_CellInstance_0">Mia Kjær Sixtus Thomsen</c:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <e:AddresseeOfAuditorsReportOnAuditedFinancialStatements contextRef="c1" id="ParaIndex_16321" xml:lang="da">Til kapitalejeren i Sixtus Thomsen &amp; Søn A/S</e:AddresseeOfAuditorsReportOnAuditedFinancialStatements>
+   <e:OpinionOnAuditedFinancialStatements contextRef="c1" id="ParaIndex_16857" xml:lang="da">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 30.06.25 samt af resultatet af selskabets aktiviteter for regnskabsåret 01.07.24 - 30.06.25 i overensstemmelse med årsregnskabsloven.</e:OpinionOnAuditedFinancialStatements>
+   <e:DescriptionOfQualificationsOfAuditedFinancialStatements contextRef="c1" id="ParaIndex_17167" xml:lang="da">Vi har udført vores revision i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark. Vores ansvar ifølge disse standarder og krav er nærmere beskrevet i revisionspåtegningens afsnit ”Revisors ansvar for revisionen af årsregnskabet”. Vi er uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i henhold til disse krav og IESBA Code. Det er vores opfattelse, at det opnåede revisionsbevis er tilstrækkeligt og egnet som grundlag for vores konklusion.</e:DescriptionOfQualificationsOfAuditedFinancialStatements>
+   <e:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements contextRef="c1" id="ParaIndex_17593" xml:lang="da">Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overensstemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som ledelsen anser for nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl.Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte driften, at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant, samt at udarbejde årsregnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre dette.</e:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements>
+   <e:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed contextRef="c1" id="ParaIndex_17740" xml:lang="da">Vores mål er at opnå høj grad af sikkerhed for, om årsregnskabet som helhed er uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl, og at afgive en revisionspåtegning med en konklusion. Høj grad af sikkerhed er et højt niveau af sikkerhed, men er ikke en garanti for, at en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, altid vil afdække væsentlig fejlinformation, når sådan findes. Fejlinformationer kan opstå som følge af besvigelser eller fejl og kan betragtes som væsentlige, hvis det med rimelighed kan forventes, at de enkeltvis eller samlet har indflydelse på de økonomiske beslutninger, som regnskabsbrugerne træffer på grundlag af årsregnskabet.Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, foretager vi faglige vurderinger og opretholder professionel skepsis under revisionen. Herudover: Identificerer og vurderer vi risikoen for væsentlig fejlinformation i årsregnskabet, uanset om denne skyldes besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på disse risici samt opnår revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for vores konklusion. Risikoen for ikke at opdage væsentlig fejlinformation forårsaget af besvigelser er højere end ved væsentlig fejlinformation forårsaget af fejl, idet besvigelser kan omfatte sammensværgelser, dokumentfalsk, bevidste udeladelser, vildledning eller tilsidesættelse af intern kontrol.Opnår vi forståelse af den interne kontrol med relevans for revisionen for at kunne udforme revisionshandlinger, der er passende efter omstændighederne, men ikke for at kunne udtrykke en konklusion om effektiviteten af selskabets interne kontrol.Tager vi stilling til, om den regnskabspraksis, som er anvendt af ledelsen, er passende, samt om de regnskabsmæssige skøn og tilknyttede oplysninger, som ledelsen har udarbejdet, er rimelige.Konkluderer vi, om ledelsens udarbejdelse af årsregnskabet på grundlag af regnskabsprincippet om fortsat drift er passende, samt om der på grundlag af det opnåede revisionsbevis er væsentlig usikkerhed forbundet med begivenheder eller forhold, der kan skabe betydelig tvivl om selskabets evne til at fortsætte driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal vi i vores revisionspåtegning gøre opmærksom på oplysninger herom i årsregnskabet eller, hvis sådanne oplysninger ikke er tilstrækkelige, modificere vores konklusion. Vores konklusioner er baseret på det revisionsbevis, der er opnået frem til datoen for vores revisionspåtegning. Fremtidige begivenheder eller forhold kan dog medføre, at selskabet ikke længere kan fortsætte driften.Tager vi stilling til den samlede præsentation, struktur og indhold af årsregnskabet, herunder noteoplysningerne, samt om årsregnskabet afspejler de underliggende transaktioner og begivenheder på en sådan måde, at der gives et retvisende billede heraf.Vi kommunikerer med den øverste ledelse om blandt andet det planlagte omfang og den tidsmæssige placering af revisionen samt betydelige revisionsmæssige observationer, herunder eventuelle betydelige mangler i intern kontrol, som vi identificerer under revisionen.</e:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed>
+   <e:SignatureOfAuditorsPlace contextRef="c1" id="ParaIndex_20713_CellNumber_FIRMABY_CellInstance_0">Hjørring</e:SignatureOfAuditorsPlace>
+   <c:NameAndSurnameOfAuditor contextRef="c1023" id="ParaIndex_20731_CellNumber_REV1_CellInstance_0">Peter Henriksen</c:NameAndSurnameOfAuditor>
+   <c:DescriptionOfAuditor contextRef="c1023"
+                           id="ParaIndex_20739_CellNumber_REVTITLE1_CellInstance_0">Statsaut. revisor</c:DescriptionOfAuditor>
+   <c:IdentificationNumberOfAuditor contextRef="c1023"
+                                    id="ParaIndex_20741_CellNumber_MNENUMMER1_CellInstance_0">mne16817</c:IdentificationNumberOfAuditor>
+   <f:GrossProfitLoss contextRef="c1" decimals="0" unitRef="u3">2489391</f:GrossProfitLoss>
+   <f:GrossProfitLoss contextRef="c26" decimals="0" unitRef="u3">2500072</f:GrossProfitLoss>
+   <f:EmployeeBenefitsExpense contextRef="c1" decimals="0" unitRef="u3">1289810</f:EmployeeBenefitsExpense>
+   <f:EmployeeBenefitsExpense contextRef="c26" decimals="0" unitRef="u3">1426285</f:EmployeeBenefitsExpense>
+   <f:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="c1" decimals="0" unitRef="u3">131167</f:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <f:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="c26" decimals="0" unitRef="u3">92117</f:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <f:ProfitLossFromOrdinaryOperatingActivities contextRef="c1" decimals="0" unitRef="u3">1068414</f:ProfitLossFromOrdinaryOperatingActivities>
+   <f:ProfitLossFromOrdinaryOperatingActivities contextRef="c26" decimals="0" unitRef="u3">981670</f:ProfitLossFromOrdinaryOperatingActivities>
+   <f:OtherFinanceIncome contextRef="c1" decimals="0" unitRef="u3">339145</f:OtherFinanceIncome>
+   <f:OtherFinanceIncome contextRef="c26" decimals="0" unitRef="u3">570981</f:OtherFinanceIncome>
+   <f:OtherFinanceExpenses contextRef="c1" decimals="0" unitRef="u3">1061104</f:OtherFinanceExpenses>
+   <f:OtherFinanceExpenses contextRef="c26" decimals="0" unitRef="u3">21002</f:OtherFinanceExpenses>
+   <f:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c1" decimals="0" unitRef="u3">346455</f:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <f:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c26" decimals="0" unitRef="u3">1531649</f:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <f:TaxExpense contextRef="c1" decimals="0" unitRef="u3">82690</f:TaxExpense>
+   <f:TaxExpense contextRef="c26" decimals="0" unitRef="u3">340536</f:TaxExpense>
+   <f:ProfitLoss contextRef="c1" decimals="0" unitRef="u3">263765</f:ProfitLoss>
+   <f:ProfitLoss contextRef="c26" decimals="0" unitRef="u3">1191113</f:ProfitLoss>
+   <f:ProposedDividendRecognisedInEquity contextRef="c43" decimals="0" unitRef="u3">250000</f:ProposedDividendRecognisedInEquity>
+   <f:ProposedDividendRecognisedInEquity contextRef="c42" decimals="0" unitRef="u3">250000</f:ProposedDividendRecognisedInEquity>
+   <f:TransferredToFromRetainedEarnings contextRef="c1" decimals="0" unitRef="u3">13765</f:TransferredToFromRetainedEarnings>
+   <f:TransferredToFromRetainedEarnings contextRef="c26" decimals="0" unitRef="u3">941113</f:TransferredToFromRetainedEarnings>
+   <f:FixturesFittingsToolsAndEquipment contextRef="c43" decimals="0" unitRef="u3">616647</f:FixturesFittingsToolsAndEquipment>
+   <f:FixturesFittingsToolsAndEquipment contextRef="c42" decimals="0" unitRef="u3">442692</f:FixturesFittingsToolsAndEquipment>
+   <f:PropertyPlantAndEquipment contextRef="c43" decimals="0" unitRef="u3">616647</f:PropertyPlantAndEquipment>
+   <f:PropertyPlantAndEquipment contextRef="c42" decimals="0" unitRef="u3">442692</f:PropertyPlantAndEquipment>
+   <f:NoncurrentAssets contextRef="c43" decimals="0" unitRef="u3">616647</f:NoncurrentAssets>
+   <f:NoncurrentAssets contextRef="c42" decimals="0" unitRef="u3">442692</f:NoncurrentAssets>
+   <f:ManufacturedGoodsAndGoodsForResale contextRef="c43" decimals="0" unitRef="u3">23124970</f:ManufacturedGoodsAndGoodsForResale>
+   <f:ManufacturedGoodsAndGoodsForResale contextRef="c42" decimals="0" unitRef="u3">23918445</f:ManufacturedGoodsAndGoodsForResale>
+   <f:Inventories contextRef="c43" decimals="0" unitRef="u3">23124970</f:Inventories>
+   <f:Inventories contextRef="c42" decimals="0" unitRef="u3">23918445</f:Inventories>
+   <f:ShorttermTradeReceivables contextRef="c43" decimals="0" unitRef="u3">3206047</f:ShorttermTradeReceivables>
+   <f:ShorttermTradeReceivables contextRef="c42" decimals="0" unitRef="u3">3982313</f:ShorttermTradeReceivables>
+   <f:ShorttermReceivablesFromGroupEnterprises contextRef="c43" decimals="0" unitRef="u3">656357</f:ShorttermReceivablesFromGroupEnterprises>
+   <f:ShorttermReceivablesFromGroupEnterprises contextRef="c42" decimals="0" unitRef="u3">151325</f:ShorttermReceivablesFromGroupEnterprises>
+   <f:OtherShorttermReceivables contextRef="c43" decimals="0" unitRef="u3">66422</f:OtherShorttermReceivables>
+   <f:OtherShorttermReceivables contextRef="c42" decimals="0" unitRef="u3">55800</f:OtherShorttermReceivables>
+   <f:ShorttermReceivables contextRef="c43" decimals="0" unitRef="u3">3928826</f:ShorttermReceivables>
+   <f:ShorttermReceivables contextRef="c42" decimals="0" unitRef="u3">4189438</f:ShorttermReceivables>
+   <f:CashAndCashEquivalents contextRef="c43" decimals="0" unitRef="u3">9061783</f:CashAndCashEquivalents>
+   <f:CashAndCashEquivalents contextRef="c42" decimals="0" unitRef="u3">7675832</f:CashAndCashEquivalents>
+   <f:CurrentAssets contextRef="c43" decimals="0" unitRef="u3">36115579</f:CurrentAssets>
+   <f:CurrentAssets contextRef="c42" decimals="0" unitRef="u3">35783715</f:CurrentAssets>
+   <f:Assets contextRef="c43" decimals="0" unitRef="u3">36732226</f:Assets>
+   <f:Assets contextRef="c42" decimals="0" unitRef="u3">36226407</f:Assets>
+   <f:ContributedCapital contextRef="c43" decimals="0" unitRef="u3">600000</f:ContributedCapital>
+   <f:ContributedCapital contextRef="c42" decimals="0" unitRef="u3">600000</f:ContributedCapital>
+   <f:RetainedEarnings contextRef="c43" decimals="0" unitRef="u3">32943913</f:RetainedEarnings>
+   <f:RetainedEarnings contextRef="c42" decimals="0" unitRef="u3">32930148</f:RetainedEarnings>
+   <f:ProposedDividendRecognisedInEquity contextRef="c43" decimals="0" unitRef="u3">250000</f:ProposedDividendRecognisedInEquity>
+   <f:ProposedDividendRecognisedInEquity contextRef="c42" decimals="0" unitRef="u3">250000</f:ProposedDividendRecognisedInEquity>
+   <f:Equity contextRef="c43" decimals="0" unitRef="u3">33793913</f:Equity>
+   <f:Equity contextRef="c42" decimals="0" unitRef="u3">33780148</f:Equity>
+   <f:ProvisionsForDeferredTax contextRef="c43" decimals="0" unitRef="u3">22702</f:ProvisionsForDeferredTax>
+   <f:ProvisionsForDeferredTax contextRef="c42" decimals="0" unitRef="u3">13905</f:ProvisionsForDeferredTax>
+   <f:Provisions contextRef="c43" decimals="0" unitRef="u3">22702</f:Provisions>
+   <f:Provisions contextRef="c42" decimals="0" unitRef="u3">13905</f:Provisions>
+   <f:ShorttermDebtToBanks contextRef="c43" decimals="0" unitRef="u3">5187</f:ShorttermDebtToBanks>
+   <f:ShorttermDebtToBanks contextRef="c42" decimals="0" unitRef="u3">18646</f:ShorttermDebtToBanks>
+   <f:ShorttermTradePayables contextRef="c43" decimals="0" unitRef="u3">221563</f:ShorttermTradePayables>
+   <f:ShorttermTradePayables contextRef="c42" decimals="0" unitRef="u3">435630</f:ShorttermTradePayables>
+   <f:ShorttermPayablesToGroupEnterprises contextRef="c43" decimals="0" unitRef="u3">0</f:ShorttermPayablesToGroupEnterprises>
+   <f:ShorttermPayablesToGroupEnterprises contextRef="c42" decimals="0" unitRef="u3">285354</f:ShorttermPayablesToGroupEnterprises>
+   <f:ShorttermTaxPayables contextRef="c43" decimals="0" unitRef="u3">73893</f:ShorttermTaxPayables>
+   <f:ShorttermTaxPayables contextRef="c42" decimals="0" unitRef="u3">332972</f:ShorttermTaxPayables>
+   <f:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="c43" decimals="0" unitRef="u3">2614968</f:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <f:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="c42" decimals="0" unitRef="u3">1359752</f:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <f:ShorttermLiabilitiesOtherThanProvisions contextRef="c43" decimals="0" unitRef="u3">2915611</f:ShorttermLiabilitiesOtherThanProvisions>
+   <f:ShorttermLiabilitiesOtherThanProvisions contextRef="c42" decimals="0" unitRef="u3">2432354</f:ShorttermLiabilitiesOtherThanProvisions>
+   <f:LiabilitiesOtherThanProvisions contextRef="c43" decimals="0" unitRef="u3">2915611</f:LiabilitiesOtherThanProvisions>
+   <f:LiabilitiesOtherThanProvisions contextRef="c42" decimals="0" unitRef="u3">2432354</f:LiabilitiesOtherThanProvisions>
+   <f:LiabilitiesAndEquity contextRef="c43" decimals="0" unitRef="u3">36732226</f:LiabilitiesAndEquity>
+   <f:LiabilitiesAndEquity contextRef="c42" decimals="0" unitRef="u3">36226407</f:LiabilitiesAndEquity>
+   <f:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters contextRef="c1"
+                                                                 id="SectionStart_34721_SectionEnd_35019_SectionUID_1537580683_ParaIndex_34767"
+                                                                 xml:lang="da">1.Væsentligste aktiviteterSelskabets aktiviteter består i handel med ædelstene og smykker.</f:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters>
+   <f:WagesAndSalaries contextRef="c1" decimals="0" unitRef="u3">1164728</f:WagesAndSalaries>
+   <f:WagesAndSalaries contextRef="c26" decimals="0" unitRef="u3">1304027</f:WagesAndSalaries>
+   <f:PostemploymentBenefitExpense contextRef="c1" decimals="0" unitRef="u3">48000</f:PostemploymentBenefitExpense>
+   <f:PostemploymentBenefitExpense contextRef="c26" decimals="0" unitRef="u3">28000</f:PostemploymentBenefitExpense>
+   <f:SocialSecurityContributions contextRef="c1" decimals="0" unitRef="u3">20116</f:SocialSecurityContributions>
+   <f:SocialSecurityContributions contextRef="c26" decimals="0" unitRef="u3">22941</f:SocialSecurityContributions>
+   <f:OtherEmployeeExpense contextRef="c1" decimals="0" unitRef="u3">56966</f:OtherEmployeeExpense>
+   <f:OtherEmployeeExpense contextRef="c26" decimals="0" unitRef="u3">71317</f:OtherEmployeeExpense>
+   <f:AverageNumberOfEmployees contextRef="c1" decimals="INF" unitRef="u4">3</f:AverageNumberOfEmployees>
+   <f:AverageNumberOfEmployees contextRef="c26" decimals="INF" unitRef="u4">3</f:AverageNumberOfEmployees>
+   <f:InterestIncomeFromGroupEnterprises contextRef="c1" decimals="0" unitRef="u3">12209</f:InterestIncomeFromGroupEnterprises>
+   <f:InterestIncomeFromGroupEnterprises contextRef="c26" decimals="0" unitRef="u3">12120</f:InterestIncomeFromGroupEnterprises>
+   <f:OtherInterestIncome contextRef="c1" decimals="0" unitRef="u3">326936</f:OtherInterestIncome>
+   <f:OtherInterestIncome contextRef="c26" decimals="0" unitRef="u3">339006</f:OtherInterestIncome>
+   <f:ExchangeRateAdjustmentsOtherFinanceIncome contextRef="c1" decimals="0" unitRef="u3">0</f:ExchangeRateAdjustmentsOtherFinanceIncome>
+   <f:ExchangeRateAdjustmentsOtherFinanceIncome contextRef="c26" decimals="0" unitRef="u3">219813</f:ExchangeRateAdjustmentsOtherFinanceIncome>
+   <f:OtherAdjustmentsOfFinanceIncome contextRef="c1" decimals="0" unitRef="u3">0</f:OtherAdjustmentsOfFinanceIncome>
+   <f:OtherAdjustmentsOfFinanceIncome contextRef="c26" decimals="0" unitRef="u3">42</f:OtherAdjustmentsOfFinanceIncome>
+   <f:InterestExpenseAssignedToGroupEnterprises contextRef="c1" decimals="0" unitRef="u3">475</f:InterestExpenseAssignedToGroupEnterprises>
+   <f:InterestExpenseAssignedToGroupEnterprises contextRef="c26" decimals="0" unitRef="u3">11218</f:InterestExpenseAssignedToGroupEnterprises>
+   <f:OtherInterestExpenses contextRef="c1" decimals="0" unitRef="u3">88858</f:OtherInterestExpenses>
+   <f:OtherInterestExpenses contextRef="c26" decimals="0" unitRef="u3">9784</f:OtherInterestExpenses>
+   <f:ExchangeRateLoss contextRef="c1" decimals="0" unitRef="u3">971771</f:ExchangeRateLoss>
+   <f:ExchangeRateLoss contextRef="c26" decimals="0" unitRef="u3">0</f:ExchangeRateLoss>
+   <f:DisclosureOfContingentLiabilities contextRef="c1"
+                                        id="SectionStart_42514_SectionEnd_46368_SectionUID_1604773285_ParaIndex_42561"
+                                        xml:lang="da">5.EventualforpligtelserLeasingforpligtelserSelskabet har indgået lejekontrakter med en restløbetid på 6 måneder og en samlet forpligtelse på t.DKK 181. Lejekontrakterne er indgået med med tilknyttede virksomheder.KautionsforpligtelserSelskabet har stillet selvskyldnerkaution for tilknyttede virksomheders gæld til kreditinstitutter. Kautionen er ulimiteret. Tilknyttede virksomheders gæld til omfattede kreditinstitutter udgør på balancedagen t.DKK 0.Andre eventualforpligtelserSelskabet er sambeskattet med øvrige danske selskaber i koncernen og hæfter solidarisk og ubegrænset for selskabsskatter og eventuelle forpligtelser til at indeholde kildeskat på renter, royalties og udbytter for de sambeskattede selskaber. Den samlede skatteforpligtelse for de sambeskattede selskaber på balancedagen er endnu ikke opgjort. Der henvises til administrationsselskabet STS Holding, Aalborg ApS' årsregnskab for yderligere oplysninger. </f:DisclosureOfContingentLiabilities>
+   <f:InformationOnReportingClassOfEntity contextRef="c1" id="ParaIndex_46521" xml:lang="da">Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven for virksomheder i regnskabsklasse B med tilvalg af bestemmelser fra en højere regnskabsklasse.</f:InformationOnReportingClassOfEntity>
+   <f:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="c1" id="ParaIndex_47457" xml:lang="da">Generelt om indregning og målingI resultatopgørelsen indregnes indtægter i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser. I resultatopgørelsen indregnes ligeledes alle omkostninger, herunder afskrivninger og nedskrivninger.I balancen indregnes aktiver, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt. Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet nedenfor for hver enkelt regnskabspost.Ved indregning og måling tages hensyn til forudsigelige tab og risici, der fremkommer inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.</f:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+   <f:DescriptionOfMethodsOfForeignCurrencies contextRef="c1" id="ParaIndex_47764" xml:lang="da">VALUTAÅrsrapporten er aflagt i danske kroner.Transaktioner i fremmed valuta omregnes ved første indregning til transaktionsdagens kurs. Valutakursdifferencer, der opstår mellem transaktionsdagens kurs og kursen på betalingsdagen, indregnes i resultatopgørelsen som en finansiel post. Tilgodehavender, gældsforpligtelser og andre monetære poster i fremmed valuta omregnes til balancedagens valutakurs. Forskellen mellem balancedagens kurs og kursen på tidspunktet for tilgodehavendets eller gældsforpligtelsens opståen eller indregning i seneste årsrapport  indregnes i resultatopgørelsen under finansielle indtægter og omkostninger. Anlægsaktiver, varebeholdninger og andre ikke monetære aktiver, der er erhvervet i fremmed valuta, omregnes til historiske valutakurser.</f:DescriptionOfMethodsOfForeignCurrencies>
+   <f:DescriptionOfMethodsOfLeases contextRef="c1" id="ParaIndex_48283" xml:lang="da">LEASINGKONTRAKTERLeasingydelser vedrørende operationelle leasingkontrakter indregnes lineært i resultatopgørelsen over leasingperioden.</f:DescriptionOfMethodsOfLeases>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="c1" id="ParaIndex_48687" xml:lang="da">BruttofortjenesteBruttofortjeneste indeholder nettoomsætning, andre driftsindtægter og vareforbrug samt andre eksterne omkostninger.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="c1" id="ParaIndex_48926" xml:lang="da">NettoomsætningIndtægter fra salg af varer indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet sted inden udgangen af regnskabsåret, og når salgsbeløbet kan opgøres pålideligt og forventes indbetalt. Nettoomsætning måles til dagsværdi og opgøres ekskl. moms og afgifter opkrævet på vegne af tredjemand samt med fradrag af rabatter.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome contextRef="c1" id="ParaIndex_49373" xml:lang="da">Andre driftsindtægterAndre driftsindtægter omfatter indtægter af sekundær karakter i forhold til virksomhedens aktiviteter, herunder lejeindtægter, negativ goodwill og gevinster ved salg af immaterielle og materielle anlægsaktiver.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCostOfSales contextRef="c1" id="ParaIndex_49540" xml:lang="da">VareforbrugVareforbrug omfatter årets vareforbrug målt til kostpris med tillæg af eventuelle forskydninger i lagerbeholdningen, herunder nedskrivninger i det omfang, de ikke overstiger normale nedskrivninger.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCostOfSales>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="c1" id="ParaIndex_49707" xml:lang="da">Andre eksterne omkostningerAndre eksterne omkostninger omfatter salgsomkostninger, lokaleomkostninger og administrationsomkostninger.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense contextRef="c1" id="ParaIndex_49944" xml:lang="da">PersonaleomkostningerPersonaleomkostninger omfatter løn, gager samt øvrige personalerelaterede omkostninger.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense>
+   <f:DescriptionOfMethodsOfImpairmentLossesAndDepreciation contextRef="c1" id="ParaIndex_50181" xml:lang="da">Af- og nedskrivningerAfskrivninger på materielle anlægsaktiver tilsigter, at der sker systematisk afskrivning over aktivernes forventede brugstid. Der foretages lineære afskrivninger baseret på følgende brugstider og restværdier:
+												
+											
+												
+											Indretning af lejede lokalerAndre anlæg, driftsmateriel og inventar
+												
+											
+												
+											Afskrivningsgrundlaget er aktivets kostpris fratrukket forventet restværdi ved afsluttet brugstid. Afskrivningsgrundlaget reduceres endvidere med eventuelle nedskrivninger. Brugstiden og restværdien fastsættes, når aktivet er klar til brug, og revurderes årligt.Nedskrivninger af materielle anlægsaktiver foretages efter anvendt regnskabspraksis omtalt i afsnittet ”Nedskrivning af anlægsaktiver”.</f:DescriptionOfMethodsOfImpairmentLossesAndDepreciation>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="c1" id="ParaIndex_51153" xml:lang="da">Andre finansielle posterUnder andre finansielle poster indregnes renteindtægter og renteomkostninger, valutakursgevinster og -tab ved transaktioner i fremmed valuta m.v.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="c1" id="ParaIndex_51460" xml:lang="da">Skat af årets resultatÅrets aktuelle og udskudte skatter indregnes i resultatopgørelsen som skat af årets resultat med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der kan henføres til poster indregnet direkte i egenkapitalen.Selskabet er sambeskattet med danske koncernforbundne virksomheder. Den aktuelle danske selskabsskat fordeles ved afregning af sambeskatningsbidrag mellem de sambeskattede virksomheder i forhold til disses skattepligtige indkomster. I tilknytning hertil modtager virksomheder med skattemæssigt underskud sambeskatningsbidrag fra virksomheder, der har kunnet anvende dette underskud til nedsættelse af eget skattemæssigt overskud. </f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="c1" id="ParaIndex_51944" xml:lang="da">Materielle anlægsaktiverMaterielle anlægsaktiver omfatter indretning af lejede lokaler samt andre anlæg, driftsmateriel og inventar.Materielle anlægsaktiver måles i balancen til kostpris med fradrag af akkumulerede af- og nedskrivninger. Kostprisen omfatter anskaffelsesprisen samt omkostninger direkte tilknyttet anskaffelsen indtil aktivet er klar til brug. Renter af lån til at finansiere fremstillingen indregnes ikke i kostprisen.Materielle anlægsaktiver afskrives lineært baseret på brugstider og restværdier, som fremgår af afsnittet ”Af- og nedskrivninger”.Gevinster eller tab ved afhændelse af materielle anlægsaktiver opgøres som forskellen mellem en eventuel salgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet fratrukket eventuelle omkostninger til bortskaffelse.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+   <f:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets contextRef="c1" id="ParaIndex_54273" xml:lang="da">Nedskrivning af anlægsaktiverDen regnskabsmæssige værdi af anlægsaktiver, der ikke måles til dagsværdi, vurderes årligt for indikationer på værdiforringelse ud over det, som udtrykkes ved afskrivning.Hvis selskabets realiserede afkast af et aktiv eller en gruppe af aktiver er lavere end forventet, anses dette som en indikation på værdiforringelse.Foreligger der indikationer på værdiforringelse, foretages nedskrivningstest af hvert enkelt aktiv henholdsvis hver gruppe af aktiver.Der foretages nedskrivning til genindvindingsværdien, hvis denne er lavere end den regnskabsmæssige værdi.Som genindvindingsværdi anvendes den højeste værdi af nettosalgspris og kapitalværdi. Kapitalværdien opgøres som nutidsværdien af de forventede nettopengestrømme fra anvendelsen af aktivet eller aktivgruppen samt forventede nettopengestrømme ved salg af aktivet eller aktivgruppen efter endt brugstid.Nedskrivninger tilbageføres, når begrundelsen for nedskrivningen ikke længere består. </f:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories contextRef="c1" id="ParaIndex_54850" xml:lang="da">VarebeholdningerVarebeholdninger måles til kostpris på grundlag af FIFO-metoden. Der nedskrives til nettorealisationsværdien, hvis denne er lavere.Kostpris for råvarer og hjælpematerialer samt handelsvarer opgøres som købspriser med tillæg af omkostninger direkte foranlediget af anskaffelsen.Nettorealisationsværdien for varebeholdninger opgøres som salgssum med fradrag af færdiggørelsesomkostninger og omkostninger, der afholdes for at effektuere salget, og fastsættes under hensyntagen til omsættelighed, ukurans og udvikling i forventet salgspris.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="c1" id="ParaIndex_55592" xml:lang="da">TilgodehavenderTilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til pålydende værdi med fradrag af nedskrivninger til imødegåelse af tab.Nedskrivninger til imødegåelse af tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender, når der på individuelt niveau foreligger en objektiv indikation på, at et tilgodehavende er værdiforringet.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="c1" id="ParaIndex_55969" xml:lang="da">Likvide beholdningerLikvide beholdninger omfatter indestående på bankkonti.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity contextRef="c1" id="ParaIndex_56136" xml:lang="da">Egenkapital</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity>
+   <f:DescriptionOfMethodsOfDividends contextRef="c1" id="ParaIndex_56428" xml:lang="da">Forslag til udbytte for regnskabsåret indregnes som særlig post under egenkapitalen.</f:DescriptionOfMethodsOfDividends>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="c1" id="ParaIndex_57213" xml:lang="da">Aktuelle og udskudte skatterSkyldig og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst, reguleret for betalte acontoskatter.Skyldige og tilgodehavende sambeskatningsbidrag indregnes i balancen som selskabsskat under tilgodehavender eller gældsforpligtelser.Udskudte skatteforpligtelser og udskudte skatteaktiver beregnes af alle midlertidige forskelle mellem regnskabsmæssige og skattemæssige værdier af aktiver og forpligtelser. Der indregnes dog ikke udskudt skat af midlertidige forskelle vedrørende skattemæssigt ikke afskrivningsberettiget goodwill samt andre poster, hvor midlertidige forskelle, bortset fra virksomhedsovertagelser, er opstået på anskaffelsestidspunktet uden at have effekt på resultat eller skattepligtig indkomst. I de tilfælde, hvor opgørelse af skatteværdien kan foretages efter forskellige beskatningsregler, måles udskudt skat på grundlag af den af ledelsen planlagte anvendelse af aktivet henholdsvis afvikling af forpligtelsen.Udskudte skatteaktiver indregnes med den værdi, de efter vurdering forventes at kunne realiseres til ved modregning i udskudte skatteforpligtelser eller ved udligning i skat af fremtidig indtjening.Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+   <f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="c1" id="ParaIndex_57800" xml:lang="da">GældsforpligtelserKortfristede finansielle gældsforpligtelser måles til amortiseret kostpris, hvilket normalt svarer til gældens pålydende værdi. Øvrige kortfristede gældsforpligtelser måles til nettorealisationsværdi.</f:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+</xbrli:xbrl>

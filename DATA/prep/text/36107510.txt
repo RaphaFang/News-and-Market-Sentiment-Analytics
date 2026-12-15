@@ -1,0 +1,330 @@
+Tlf.: 76 35 56 00 | BDO Statsautoriseret revisionsaktieselskab
+kolding@bdo.dk | Kolding Åpark 8A, 7. sal
+www.bdo.dk | DK-6000 Kolding
+CVR-nr. 20 22 26 7020222670
+SØREN UTH HOLDING APS
+TANDHOLTVEJ 35, 6000 KOLDING
+ÅRSRAPPORT | Års
+1. JANUAR - 31. DECEMBER 2023
+Årsrapporten er fremlagt og godkendt på
+selskabets ordinære generalforsamling,
+den 21. juni 2024
+__________________________________
+Søren Uth
+CVR-NR. 41 43 86 65
+INDHOLDSFORTEGNELSE
+Side
+Selskabsoplysninger
+Selskabsoplysninger...................................................................................... | 3
+Erklæringer
+Ledelsespåtegning........................................................................................ | 4
+Den uafhængige revisors erklæring om udvidet gennemgang.................................... | 5-6
+Ledelsesberetning
+Ledelsesberetning........................................................................................ | 7
+Årsregnskab 1. januar - 31. december
+Resultatopgørelse........................................................................................ | 8
+Balance..................................................................................................... | 9
+Egenkapitalopgørelse.................................................................................... | 10
+Noter....................................................................................................... | 11
+Anvendt regnskabspraksis............................................................................... | 12-14
+BDO Statsautoriseret revisionsaktieselskab, en danskejet revisions- og rådgivningsvirksomhed, er medlem af BDO International Limited - et UK-baseret selskab med begrænset
+hæftelse - og en del af det internationale BDO netværk bestående af uafhængige medlemsfirmaer.
+SELSKABSOPLYSNINGER
+Selskabet | Søren Uth Holding ApS | E
+Tandholtvej 35
+6000 Kolding
+CVR-nr.: | 41 43 86 65 41438665
+Stiftet: | 9. juni 2020
+Kommune: | Kolding
+Regnskabsår: | 1. januar - 31. december | 1
+Direktion | Søren Uth
+Revision | BDO Statsautoriseret revisionsaktieselskab
+Kolding Åpark 8A, 7. sal
+6000 Kolding
+Pengeinstitut | Sydbank
+LEDELSESPÅTEGNING
+Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. januar - 31.
+december 2023 for Søren Uth Holding ApS.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er min opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og
+finansielle stilling pr. 31. december 2023 samt af resultatet af selskabets aktiviteter for regnskabsåret
+1. januar - 31. december 2023.
+Ledelsesberetningen indeholder efter min opfattelse en retvisende redegørelse for de forhold,
+beretningen omhandler.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Kolding, den 21. juni 2024 | 2
+Direktion:
+________________________
+Søren Uth
+DEN UAFHÆNGIGE REVISORS ERKLÆRING OM UDVIDET GENNEMGANG
+Til kapitalejeren i Søren Uth Holding ApS
+Konklusion | Konk
+Vi har udført udvidet gennemgang af årsregnskabet for Søren Uth Holding ApS for regnskabsåret 1.
+januar - 31. december 2023, der omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter,
+herunder anvendt regnskabspraksis. Årsregnskabet udarbejdes efter årsregnskabsloven.
+Baseret på det udførte arbejde er det vores opfattelse, at årsregnskabet giver et retvisende billede af
+selskabets aktiver, passiver og finansielle stilling pr. 31. december 2023 samt af resultatet af
+selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2023 i overensstemmelse med
+årsregnskabsloven.
+Grundlag for konklusion | Grun
+Vi har udført vores udvidede gennemgang i overensstemmelse med Erhvervsstyrelsens erklærings-
+standard for små virksomheder og FSR – danske revisorers standard om udvidet gennemgang af
+årsregnskaber, der udarbejdes efter årsregnskabsloven. Vores ansvar ifølge disse standarder og krav er
+nærmere beskrevet i afsnittet ”Revisors ansvar for den udvidede gennemgang af årsregnskabet”. Vi er
+uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for
+Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere
+etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i
+henhold til disse krav og IESBA Code. Det er vores opfattelse, at det opnåede bevis er tilstrækkeligt og
+egnet som grundlag for vores konklusion.
+Fremhævelse af forhold vedrørende den udvidede gennemgang
+Selskabet er med virkning for indeværende regnskabsår blevet omfattet af revisionspligt og det er i
+den forbindelse blevet besluttet at få foretaget udvidet gennemgang af årsregnskabet. Vi skal
+fremhæve, som det også fremgår af årsregnskabet, at der ikke er foretaget udvidet gennemgang eller
+revision af sammenligningstallene i årsregnskabet.
+Ledelsens ansvar for årsregnskabet
+Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overens-
+stemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som
+ledelsen anser for nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset
+om denne skyldes besvigelser eller fejl.
+Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte
+driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt at udarbejde års-
+regnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til
+hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre
+dette.
+Revisors ansvar for den udvidede gennemgang af årsregnskabet
+Vores ansvar er at udtrykke en konklusion om årsregnskabet. Dette kræver, at vi planlægger og udfører
+handlinger med henblik på at opnå begrænset sikkerhed for vores konklusion om årsregnskabet og
+derudover udfører specifikt krævede supplerende handlinger med henblik på at opnå yderligere
+sikkerhed for vores konklusion.
+En udvidet gennemgang omfatter handlinger, der primært består af forespørgsler til ledelsen og, hvor
+det er hensigtsmæssigt, andre i virksomheden, analytiske handlinger og de specifikt krævede
+supplerende handlinger samt vurdering af det opnåede bevis.
+Omfanget af handlinger, der udføres ved en udvidet gennemgang, er mindre end ved en revision, og vi
+udtrykker derfor ingen revisionskonklusion om årsregnskabet.
+Udtalelse om ledelsesberetningen
+Ledelsen er ansvarlig for ledelsesberetningen.
+DEN UAFHÆNGIGE REVISORS ERKLÆRING OM UDVIDET GENNEMGANG
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for
+konklusion med sikkerhed om ledelsesberetningen.
+I tilknytning til vores udvidede gennemgang af årsregnskabet er det vores ansvar at læse ledelsesberet-
+ningen og i den forbindelse overveje, om ledelsesberetningen er væsentligt inkonsistent med årsregn-
+skabet eller vores viden opnået ved den udvidede gennemgang eller på anden måde synes at indeholde
+væsentlig fejlinformation.
+Vores ansvar er derudover at overveje, om ledelsesberetningen indeholder krævede oplysninger i
+henhold til årsregnskabsloven.
+Baseret på det udførte arbejde er det vores opfattelse, at ledelsesberetningen er i overensstemmelse
+med årsregnskabet og er udarbejdet i overensstemmelse med årsregnskabslovens krav. Vi har ikke
+fundet væsentlig fejlinformation i ledelsesberetningen.
+Kolding, den 21. juni 2024 | 21-06-202
+BDO Statsautoriseret revisionsaktieselskab | 2022267
+CVR-nr. 20 22 26 70
+Henrik Paulsen | Erklær
+Statsautoriseret revisor
+MNE-nr. mne36188
+LEDELSESBERETNING
+Væsentligste aktiviteter
+Selskabets væsentligste aktiviteter er at eje kapitalandele.
+Betydningsfulde begivenheder, indtruffet efter regnskabsårets afslutning
+Der er ikke efter regnskabsårets afslutning indtruffet begivenheder af væsentlig betydning for
+selskabets finansielle stilling.
+RESULTATOPGØRELSE 1. JANUAR - 31. DECEMBER
+Note | 2023 | 2022
+kr. | tkr.
+INDTÆGTER AF KAPITALANDELE I DATTERVIRKSOMHEDER..... | 1.082.336 | 1.028
+Eksterne omkostninger................................................... | -9.415 | -11
+DRIFTSRESULTAT......................................................... | 1.072.921 | 1.017
+Andre finansielle indtægter............................................. | 1 | 26.625 | 0
+Øvrige finansielle omkostninger........................................ | -8.708 | -23
+RESULTAT FØR SKAT..................................................... | 1.090.838 | 994
+Skat af årets resultat..................................................... | 2 | -3.783 | 4
+ÅRETS RESULTAT......................................................... | 1.087.055 | 998
+FORSLAG TIL RESULTATDISPONERING
+Foreslået udbytte for regnskabsåret................................... | 61.000 | 59
+Ekstraordinært udbytte.................................................. | 0 | 212
+Henlæggelser til reserve for nettoopskrivning efter indre
+værdis metode............................................................. | 1.082.336 | 1.028
+Overført resultat.......................................................... | -56.281 | -301
+I ALT......................................................................... | 1.087.055 | 998
+BALANCE 31. DECEMBER
+AKTIVER | Note | 2023 | 2022
+kr. | tkr.
+Kapitalandele i dattervirksomheder................................... | 2.338.873 | 2.656
+Finansielle anlægsaktiver.............................................. | 3 | 2.338.873 | 2.656
+ANLÆGSAKTIVER......................................................... | 2.338.873 | 2.656
+Tilgodehavende hos tilknyttede virksomheder....................... | 1.773.827 | 179
+Tilgodehavende sambeskatningsbidrag................................ | 308.397 | 299
+Tilgodehavender.......................................................... | 2.082.224 | 478
+Likvide beholdninger.................................................... | 221.587 | 489
+OMSÆTNINGSAKTIVER................................................... | 2.303.811 | 967
+AKTIVER.................................................................... | 4.642.684 | 3.623
+PASSIVER
+Anpartskapital............................................................. | 40.000 | 40
+Reserve for nettoopskrivning efter indre værdis metode.......... | 1.040.988 | 1.358
+Overført resultat.......................................................... | 3.276.492 | 1.933
+Foreslået udbytte for regnskabsåret................................... | 61.000 | 59
+EGENKAPITAL.............................................................. | 4.418.480 | 3.390
+Leverandører af varer og tjenesteydelser............................ | 6.000 | 6
+Selskabsskat................................................................ | 218.180 | 195
+Anden gæld................................................................. | 24 | 32
+Kortfristede gældsforpligtelser....................................... | 224.204 | 233
+GÆLDSFORPLIGTELSER.................................................. | 224.204 | 233
+PASSIVER................................................................... | 4.642.684 | 3.623
+Eventualposter mv. | 4
+Medarbejderforhold | 5
+EGENKAPITALOPGØRELSE
+Reserve for
+nettoopskrivni
+ng efter indre | Foreslået
+værdis | Overført | udbytte for
+Anpartskapital | metode | resultat regnskabsåret | I alt
+Egenkapital 1. januar 2023.................. | 40.000 | 1.358.652 | 1.932.773 | 58.900 | 3.390.325
+Forslag til resultatdisponering.............. | 1.082.336 | -56.281 | 61.000 | 1.087.055
+Transaktioner med ejere
+Ordinært udbytte.............................. | -58.900 | -58.900
+Overførsler
+Modt./dekl. udbytte.......................... | -1.400.000 | 1.400.000 | 0
+Egenkapital 31. december 2023.......... | 40.000 1.040.988 3.276.492 | 61.000 4.418.480
+NOTER
+2023 | 2022 | Note
+kr. | tkr.
+Andre finansielle indtægter | 1
+Renteindtægter fra tilknyttede virksomheder....................... | 24.006 | 0
+Finansielle indtægter i øvrigt........................................... | 2.619 | 0
+26.625 | 0
+Skat af årets resultat | 2
+Beregnet skat af årets skattepligtige indkomst...................... | 3.783 | -4
+3.783 | -4
+Finansielle anlægsaktiver | 3
+Kapitalandele i
+dattervirk-
+somheder
+Kostpris 1. januar 2023...................................................................... | 1.297.885
+Kostpris 31. december 2023.............................................................. | 1.297.885
+Værdireguleringer 1. januar 2023......................................................... | 1.358.652
+Udloddet resultat ............................................................................ | -1.400.000
+Årets resultat ................................................................................. | 1.082.336
+Værdireguleringer 31. december 2023................................................ | 1.040.988
+Regnskabsmæssig værdi 31. december 2023......................................... | 2.338.873
+Eventualposter mv. | 4
+Eventualforpligtelser
+Selskabet har til fordel for SG Seest Gulvteknik ApS afgivet selvskyldnerkaution overfor
+Sydbank. Indestående har pr. statusdagen en pålydende værdi på 203 tkr.
+Hæftelse i sambeskatningen
+Koncernens danske selskaber hæfter solidarisk for skat af koncernens sambeskattede indkomst
+og for eventuelle kildeskatter såsom udbytteskat mv.
+Skyldig skat af koncernens sambeskattede indkomst udgør 262 tkr. pr. balancedagen.
+2023 | 2022
+Medarbejderforhold | 5
+Antal heltidsbeskæftigede personer i gennemsnit: | 1 | 1
+ANVENDT REGNSKABSPRAKSIS
+Årsrapporten for Søren Uth Holding ApS for 2023 er aflagt i overensstemmelse med den danske årsregn- Reg true
+skabslovs bestemmelser for virksomheder i regnskabsklasse B med tilvalg af regler fra regnskabsklasse | true
+C.
+Resultatopgørelsens opstillingsform er tilpasset selskabets aktivitet som et holdingselskab.
+Årsrapporten er udarbejdet efter samme regnskabspraksis som sidste år.
+RESULTATOPGØRELSEN
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til administration mv.
+Indtægter af kapitalandele i dattervirksomheder
+I selskabets resultatopgørelse indregnes den forholdsmæssige andel af dattervirksomheders resultat
+opgjort efter moderselskabets regnskabspraksis og med fuld eliminering af urealiserede interne avancer
+og tab og fradrag af afskrivning på merværdier og goodwill opstået ved købsprisallokering på
+overtagelsestidspunktet.
+Ved afhændelser indregnes eventuel fortjeneste, når de økonomiske rettigheder knyttet til de solgte
+kapitalandele af dattervirksomheder overføres, dog tidligst når fortjenesten er realiseret eller anses
+som realisabel. Desuden indgår realiserede tab udover nedskrivninger, når sådanne må konstateres.
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indeholder renteindtægter og -omkostninger, realiserede og
+urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta
+samt tillæg og godtgørelse under acontoskatteordningen mv. Finansielle indtægter og omkostninger
+indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Renteindtægter og -
+omkostninger beregnes på amortiserede kostpriser.
+Skat af årets resultat
+Årets skat, som består af årets aktuelle skat og forskydning i udskudt skat, indregnes i resultatop-
+gørelsen med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der
+kan henføres til posteringer direkte i egenkapitalen.
+BALANCEN
+Finansielle anlægsaktiver
+Kapitalandele i dattervirksomheder måles i selskabets balance efter den indre værdis metode, der
+anses som en målemetode.
+Kapitalandele i dattervirksomheder måles i balancen til den forholdsmæssige andel af virksomhedernes
+regnskabsmæssige indre værdi opgjort efter selskabets regnskabspraksis med fradrag eller tillæg af
+urealiserede koncerninterne avancer og tab og med tillæg eller fradrag af resterende værdi af positiv
+eller | negativ | goodwill | opgjort | efter | overtagelsesmetoden. | Negativ | goodwill | indregnes | i
+resultatopgørelsen ved købet af kapitalandelen. Vedrører den negative goodwill overtagne
+eventualforpligtelser, indtægtsføres negativ goodwill først, når eventualforpligtelserne er afviklet eller
+bortfaldet.
+Ved køb af virksomheder anvendes overtagelsesmetoden med omvurdering af alle identificerede aktiver
+og forpligtelser til dagsværdi på overtagelsesdagen, som er tidspunkt for opnåelse af kontrol.
+Købsvederlaget består af dagsværdien af det aftalte vederlag i form af overdragne aktiver og
+forpligtelser. Hvis en del af købsvederlaget er betinget af fremtidige begivenheder eller opfyldelse af
+aftalte betingelser, indregnes denne del af købsvederlaget til dagsværdi på overtagelsesdagen.
+Efterfølgende reguleringer af betinget købsvederlag indregnes i resultatopgørelsen.
+ANVENDT REGNSKABSPRAKSIS
+Modtaget udbytte fradrages den regnskabsmæssige værdi af kapitalandelen.
+Nettoopskrivning af kapitalandele i dattervirksomheder overføres under egenkapitalen til reserve for
+nettoopskrivning efter den indre værdis metode i det omfang, den regnskabsmæssige værdi overstiger
+anskaffelsesværdien.
+Fortjeneste og tab ved afhændelse af kapitalandele i dattervirksomheder | opgøres som forskellen
+mellem nettosalgsprisen og den regnskabsmæssige værdi af den afhændede kapitalandel på
+salgstidspunktet inkl. ikke-afskrevne merværdier og goodwill. Fortjeneste og tab indregnes i
+resultatopgørelsen under indtægter af kapitalandele.
+Kapitalandele i dattervirksomheder med negativ regnskabsmæssig indre værdi måles til 0 kr. Et
+eventuelt tilgodehavende hos disse virksomheder nedskrives, i det omfang tilgodehavendet er
+uerholdeligt ud fra et konkret vurderet nedskrivningsbehov. I det omfang modervirksomheden har en
+retlig eller faktisk forpligtelse til at dække en underbalance, der overstiger tilgodehavendet, indregnes
+det resterende beløb under hensatte forpligtelser.
+Værdiforringelse af anlægsaktiver
+Den regnskabsmæssige værdi af finansielle anlægsaktiver vurderes årligt for indikationer på
+værdiforringelse.
+Foreligger der indikationer på værdiforringelse, foretages nedskrivningstest af hvert enkelt aktiv
+henholdsvis gruppe af aktiver. Der foretages nedskrivning til genindvindingsværdien, hvis denne er
+lavere end den regnskabsmæssige værdi.
+Genindvindingsværdi er den højeste værdi af kapitalværdi og salgsværdi fratrukket forventede
+omkostninger ved et salg. For kapitalandele opgøres kapitalværdien til selskabets andel i nutidsværdien
+af de nettopengestrømme, som dattervirksomheden forventes at skabe gennem sine aktiviteter og fra
+salg af aktiver efter endt brugstid. Der anvendes en diskonteringsrente, som afspejler den risikofri
+markedsrente og ejernes afkastkrav for tilsvarende aktiver. Vækstraten i terminalperioden fastsættes i
+overensstemmelse med branchenormen.
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien
+reduceres med nedskrivning til imødegåelse af forventede tab.
+Der foretages nedskrivning til imødegåelse af tab, hvor der vurderes at være indtruffet en objektiv
+indikation på, at et tilgodehavende eller en portefølje af tilgodehavender er værdiforringet. Hvis der
+foreligger en objektiv indikation på, at et individuelt tilgodehavende er værdiforringet, foretages
+nedskrivning på individuelt niveau.
+Tilgodehavender, hvorpå der ikke foreligger en objektiv indikation på værdiforringelse på individuelt
+niveau, vurderes på porteføljeniveau for objektiv indikation for værdiforringelse. Porteføljerne baseres
+primært | på | debitorernes | hjemsted | og | kreditvurdering | i | overensstemmelse | med | selskabets
+kreditrisikostyringspolitik. De objektive indikatorer, som anvendes for porteføljer, er fastsat baseret på
+historiske tabserfaringer.
+Nedskrivninger opgøres som forskellen mellem den regnskabsmæssige værdi af tilgodehavender og
+nutidsværdien af de forventede pengestrømme, herunder realisationsværdi af eventuelle modtagne
+sikkerhedsstillelser. Som diskonteringssats anvendes den effektive rente for det enkelte tilgodehavende
+eller portefølje.
+Skyldig skat og udskudt skat
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af
+årets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for
+betalte acontoskatter.
+ANVENDT REGNSKABSPRAKSIS
+Selskabet er sambeskattet med koncernforbundne danske selskaber. Den aktuelle selskabsskat fordeles
+mellem de sambeskattede selskaber i forhold til disses skattepligtige indkomster og med fuld fordeling
+med refusion vedrørende skattemæssige underskud. De sambeskattede selskaber indgår i acontoskatte-
+ordningen. Tilgodehavende og skyldigt sambeskatningsbidrag indregnes i balancen under henholdsvis
+omsætningsaktiver og gæld.
+Udskudt skat måles af midlertidige forskelle mellem regnskabsmæssig og skattemæssig værdi af aktiver
+og forpligtelser.
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud,
+måles til den værdi, hvortil aktivet forventes at blive anvendt inden for en overskuelig årrække, enten
+ved udligning i skat af fremtidig indtjening eller ved modregning i udskudte skatteforpligtelser inden
+for samme juridiske skatteenhed.
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning
+vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som
+følge af ændringer i skattesatser indregnes i resultatopgørelsen bortset fra poster, der føres direkte på
+egenkapitalen.
+Gældsforpligtelser
+Finansielle forpligtelser indregnes ved lånoptagelse til det modtagne provenu med fradrag af afholdte
+transaktionsomkostninger. I efterfølgende perioder måles de finansielle forpligtelser til amortiseret
+kostpris svarende til den kapitaliserede værdi ved anvendelse af den effektive rente, således forskellen
+mellem nettoprovenuet og den nominelle værdi indregnes i resultatopgørelsen over låneperioden.
+Amortiseret kostpris for kortfristede forpligtelser svarer normalt til nominel værdi.

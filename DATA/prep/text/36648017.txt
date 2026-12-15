@@ -1,0 +1,304 @@
+Mette Munkgaard Haurum Holding ApS
+Mågevej 23
+8240 Risskov
+CVR-nr. 33 88 54 66
+Årsrapport for 2023/24
+Årsrapporten er fremlagt og godkendt
+på selskabets ordinære generalfor-
+samling den 20/11 2024
+Mette Munkgaard Haurum
+Dirigent
+Mette Munkgaard Haurum Holding ApS
+Indholdsfortegnelse
+Side
+Selskabsoplysninger | 1
+Ledelsespåtegning | 2
+Den uafhængige revisors revisionspåtegning | 3
+Ledelsesberetning | 6
+Anvendt regnskabspraksis | 7
+Resultatopgørelse 1. oktober 2023 - 30. september 2024 | 10
+Balance pr. 30. september 2024 | 11
+Egenkapitalopgørelse | 13
+Noter | 14
+5203951/ATS
+Selskabsoplysninger
+Selskabet | Mette Munkgaard Haurum Holding ApS
+Mågevej 23
+8240 Risskov
+CVR-nr.: | 33 88 54 66
+Regnskabsperiode: | 1. oktober 2023 - 30. september 2024
+Hjemsted: | Aarhus
+Direktion | Elin Munkgaard Møller, adm. direktør
+Mette Munkgaard Haurum
+Revision | Roesgaard
+Godkendt Revisionspartnerselskab
+Sønderbrogade 16
+8700 Horsens
+Ledelsespåtegning
+Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. oktober 2023 - 30.
+september 2024 for Mette Munkgaard Haurum Holding ApS.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansi-
+elle stilling pr. 30. september 2024 og resultatet af selskabets aktiviteter for regnskabsåret 1. oktober 2023 -
+30. september 2024.
+Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen
+omhandler.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Risskov, den 20. november 2024
+Direktion
+Elin Munkgaard Møller | Mette Munkgaard Haurum
+adm. direktør
+Den uafhængige revisors revisionspåtegning
+Til kapitalejeren i Mette Munkgaard Haurum Holding ApS
+Konklusion
+Vi har revideret årsregnskabet for Mette Munkgaard Haurum Holding ApS for regnskabsåret 1. oktober 2023
+- 30. september 2024, der omfatter anvendt regnskabspraksis, resultatopgørelse, balance, egenkapitalopgø-
+relse og noter. Årsregnskabet udarbejdes efter årsregnskabsloven.
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og
+finansielle stilling pr. 30. september 2024 samt af resultatet af selskabets aktiviteter for regnskabsåret 1.
+oktober 2023 - 30. september 2024 i overensstemmelse med årsregnskabsloven.
+Grundlag for konklusion
+Vi har udført vores revision i overensstemmelse med internationale standarder om revision og de yderligere
+krav, der er gældende i Danmark. Vores ansvar ifølge disse standarder og krav er nærmere beskrevet i revisi-
+onspåtegningens afsnit “Revisors ansvar for revisionen af årsregnskabet“. Vi er uafhængige af selskabet i ov-
+erensstemmelse med International Ethics Standards Board for Accountants' internationale retningslinjer for
+revisorers etiske adfærd (IESBA’s Code) og de yderligere etiske krav, der er gældende i Danmark, ligesom vi
+har opfyldt vores øvrige etiske forpligtelser i henhold til disse krav og IESBA Code. Det er vores opfattelse, at
+det opnåede revisionsbevis er tilstrækkeligt og egnet som grundlag for vores konklusion.
+Ledelsens ansvar for årsregnskabet
+Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overensstemmel-
+se med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som ledelsen anser for
+nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset om denne skyldes besvig-
+elser eller fejl.
+Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte drif-
+ten, at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant, samt at udarbejde årsregnskabet
+på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til hensigt at likvidere
+selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre dette.
+Revisors ansvar for revisionen af årsregnskabet
+Vores mål er at opnå høj grad af sikkerhed for, om årsregnskabet som helhed er uden væsentlig fejlinforma-
+tion, uanset om denne skyldes besvigelser eller fejl, og at afgive en revisionspåtegning med en konklusion.
+Høj grad af sikkerhed er et højt niveau af sikkerhed, men er ikke en garanti for, at en revision, der udføres i
+overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Dan-
+mark, altid vil afdække væsentlig fejlinformation, når sådan findes. Fejlinformationer kan opstå som følge af
+besvigelser eller fejl og kan betragtes som væsentlige, hvis det med rimelighed kan forventes, at de enkeltvis
+eller samlet har indflydelse på de økonomiske beslutninger, som regnskabsbrugerne træffer på grundlag af
+årsregnskabet.
+Den uafhængige revisors revisionspåtegning
+Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og de yd-
+erligere krav, der er gældende i Danmark, foretager vi faglige vurderinger og opretholder professionel skep-
+sis under revisionen. Herudover:
+ Identificerer og vurderer vi risikoen for væsentlig fejlinformation i årsregnskabet, uanset om denne skyld-
+es besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på disse risici samt opnår
+revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for vores konklusion. Risikoen for ikke
+at opdage væsentlig fejlinformation forårsaget af besvigelser er højere end ved væsentlig fejlinformation
+forårsaget af fejl, idet besvigelser kan omfatte sammensværgelser, dokumentfalsk, bevidste udeladelser,
+vildledning eller tilsidesættelse af intern kontrol.
+ Opnår vi forståelse af den interne kontrol med relevans for revisionen for at kunne udforme revisions-
+handlinger, der er passende efter omstændighederne, men ikke for at kunne udtrykke en konklusion om
+effektiviteten af selskabets interne kontrol.
+ Tager vi stilling til, om den regnskabspraksis, som er anvendt af ledelsen, er passende, samt om de regn-
+skabsmæssige skøn og tilknyttede oplysninger, som ledelsen har udarbejdet, er rimelige.
+ Konkluderer vi, om ledelsens udarbejdelse af årsregnskabet på grundlag af regnskabsprincippet om fort-
+sat drift er passende, samt om der på grundlag af det opnåede revisionsbevis er væsentlig usikkerhed for-
+bundet med begivenheder eller forhold, der kan skabe betydelig tvivl om selskabets evne til at fortsætte
+driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal vi i vores revisionspåtegning gøre op-
+mærksom på oplysninger herom i årsregnskabet eller, hvis sådanne oplysninger ikke er tilstrækkelige, mo-
+dificere vores konklusion. Vores konklusioner er baseret på det revisionsbevis, der er opnået frem til da-
+toen for vores revisionspåtegning. Fremtidige begivenheder eller forhold kan dog medføre, at selskabet
+ikke længere kan fortsætte driften.
+ Tager vi stilling til den samlede præsentation, struktur og indhold af årsregnskabet, herunder
+noteoplysningerne, samt om årsregnskabet afspejler de underliggende transaktioner og begivenheder på
+en sådan måde, at der gives et retvisende billede heraf.
+Vi kommunikerer med den øverste ledelse om blandt andet det planlagte omfang og den tidsmæssige place-
+ring af revisionen samt betydelige revisionsmæssige observationer, herunder eventuelle betydelige mangler i
+intern kontrol, som vi identificerer under revisionen.
+Udtalelse om ledelsesberetningen
+Ledelsen er ansvarlig for ledelsesberetningen.
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for kon-
+klusion med sikkerhed om ledelsesberetningen.
+I tilknytning til vores revision af årsregnskabet er det vores ansvar at læse ledelsesberetningen og i den for-
+bindelse overveje, om ledelsesberetningen er væsentligt inkonsistent med årsregnskabet eller vores viden
+opnået ved revisionen eller på anden måde synes at indeholde væsentlig fejlinformation.
+Den uafhængige revisors revisionspåtegning
+Vores ansvar er derudover at overveje, om ledelsesberetningen indeholder krævede oplysninger i henhold til
+årsregnskabsloven.
+Baseret på det udførte arbejde er det vores opfattelse, at ledelsesberetningen er i overensstemmelse med
+årsregnskabet og er udarbejdet i overensstemmelse med årsregnskabslovens krav. Vi har ikke fundet væ-
+sentlig fejlinformation i ledelsesberetningen.
+Horsens, den 20. november 2024
+Roesgaard
+Godkendt Revisionspartnerselskab
+CVR-nr. 37 54 31 28
+Dorrit Kirckhoff Hansen
+statsautoriseret revisor
+MNE-nr. mne35838
+Ledelsesberetning
+Selskabets væsentligste aktiviteter
+Selskabets formål er at eje kapitalandele i andre virksomheder samt anden efter direktionens skøn beslægtet
+virksomhed.
+Udviklingen i aktiviteter og økonomiske forhold
+Selskabets resultatopgørelse for 2023/24 udviser et overskud på t.kr. 9.556, og selskabets balance pr. 30.
+september 2024 udviser en egenkapital på t.kr. 103.907.
+Årets resultat anses for tilfredsstillende.
+Anvendt regnskabspraksis
+Årsrapporten for Mette Munkgaard Haurum Holding ApS for 2023/24 er aflagt i overensstemmelse med
+årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B med tilvalg af regler fra
+regnskabsklasse C.
+Den anvendte regnskabspraksis er uændret i forhold til sidste år.
+Årsrapporten for 2023/24 er aflagt i t.kr.
+Generelt om indregning og måling
+I resultatopgørelsen indregnes indtægter i takt med, at de indtjenes. Herudover indregnes værdireguleringer
+af finansielle aktiver og forpligtelser. I resultatopgørelsen indregnes ligeledes alle omkostninger, herunder af-
+skrivninger og nedskrivninger.
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet,
+og aktivets værdi kan måles pålideligt.
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selska-
+bet, og forpligtelsens værdi kan måles pålideligt.
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser
+som beskrevet for hver enkelt regnskabspost nedenfor.
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant ef-
+fektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af eventuelle
+afdrag samt tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostpris og nominelt be-
+løb.
+Ved indregning og måling tages hensyn til forudsigelige tab og risici, der fremkommer, inden årsrapporten af-
+lægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+Resultatopgørelsen
+Bruttotab
+Selskabet anvender bestemmelsen i årsregnskabslovens § 32, hvorefter selskabets omsætning ikke er oplyst.
+Bruttotab omfatter andre eksterne omkostninger.
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til administration af selskabet.
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabs-
+året. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelse under
+acontoskatteordningen mv.
+Anvendt regnskabspraksis
+Indtægter af kapitalandele i kapitalinteresser
+I virksomhedens resultatopgørelse indregnes den forholdsmæssige andel af de kapitalinteressers resultat ef-
+ter skat efter eliminering af forholdsmæssig andel af intern avance/tab.
+Skat af årets resultat
+Årets skat, som består af årets aktuelle selskabsskat og ændring i udskudt skat, indregnes i resultatopgørel-
+sen med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der kan hen-
+føres til posteringer direkte i egenkapitalen.
+Balancen
+Kapitalandele i kapitalinteresser
+Kapitalandele i kapitalinteresser måles til den forholdsmæssige andel af virksomhedernes indre værdi op-
+gjort efter koncernens regnskabspraksis med fradrag eller tillæg af urealiserede koncerninterne avancer og
+tab og med tillæg af resterende merværdier og positiv goodwill opgjort efter overtagelsesmetoden. Negativ
+goodwill indregnes i resultatopgørelsen ved købet af kapitalandelen. Vedrører den negative goodwill over-
+tagne eventualforpligtelser, indtægtsføres negativ goodwill først, når eventualforpligtelserne er afviklet eller
+bortfaldet.
+Nettoopskrivning af kapitalandele i kapitalinteresser bindes som reserve for nettoopskrivning efter den indre
+værdis metode under egenkapitalen, i det omfang den regnskabsmæssige værdi overstiger kostprisen. Ud-
+bytter fra dattervirksomheder, der forventes vedtaget inden godkendelsen af årsrapporten for Mette
+Munkgaard Haurum Holding ApS, bindes ikke på opskrivningsreserven.
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris.
+Likvide beholdninger
+Likvider består af likvide beholdninger.
+Reserve for nettoopskrivning efter den indre værdis metode
+Reserve for nettoopskrivning efter indre værdis metode i selskabets årsregnskab omfatter nettoopskrivning
+af kapitalandele i kapitalinteresser i forhold til kostpris.
+Udbytte
+Foreslået udbytte vises som en særskilt post under egenkapitalen. Udbytte indregnes som en forpligtelse på
+tidspunktet for vedtagelse på generalforsamlingen.
+Anvendt regnskabspraksis
+Selskabsskat og udskudt skat
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets
+skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte aconto-
+skatter.
+Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellem regnskabs-
+mæssig og skattemæssig værdi af aktiver og forpligtelser opgjort på grundlag af den planlagte anvendelse af
+aktivet henholdsvis afvikling af forpligtelsen. Udskudt skat måles til nettorealisationsværdi.
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil
+være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som følge af
+ændringer i skattesatser indregnes i resultatopgørelsen bortset fra poster, der føres direkte på egenkapita-
+len.
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud, måles til
+den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat af fremtidig indtjening el-
+ler ved modregning i udskudte skatteforpligtelser inden for samme juridiske skatteenhed. Eventuelle ud-
+skudte nettoskatteaktiver måles til nettorealisationsværdi.
+Gældsforpligtelser
+Gældsforpligtelser, som omfatter gæld til leverandører samt anden gæld, måles til amortiseret kostpris, hvil-
+ket sædvanligvis svarer til nominel værdi.
+Resultatopgørelse 1. oktober 2023 - 30. september 2024
+Note | 2023/24 | 2022/23
+t.kr. | t.kr.
+Bruttotab | (21) | (16)
+Indtægter af kapitalandele i kapitalinteresser | 9.357 | 4.018
+Finansielle indtægter | 1 | 283 | 248
+Finansielle omkostninger | (6) | 0
+Resultat før skat | 9.613 | 4.250
+Skat af årets resultat | 2 | (57) | (51)
+Årets resultat | 9.556 | 4.199
+Foreslået udbytte | 3.800 | 3.000
+Reserve for nettoopskrivning efter den indre værdis metode | 6.357 | (11.659)
+Overført resultat | (601) | 12.858
+9.556 | 4.199
+Balance pr. 30. september 2024
+Note | 2024 | 2023
+t.kr. | t.kr.
+Aktiver
+Kapitalandele i kapitalinteresser | 3 | 98.348 | 91.991
+Finansielle anlægsaktiver | 98.348 | 91.991
+Anlægsaktiver i alt | 98.348 | 91.991
+Tilgodehavender hos kapitalinteresser | 5.742 | 5.460
+Tilgodehavender | 5.742 | 5.460
+Likvide beholdninger | 0 | 7
+Omsætningsaktiver i alt | 5.742 | 5.467
+Aktiver i alt | 104.090 | 97.458
+Balance pr. 30. september 2024
+Note | 2024 | 2023
+t.kr. | t.kr.
+Passiver
+Virksomhedskapital | 125 | 125
+Reserve for nettoopskrivning efter den indre værdis metode | 85.979 | 79.622
+Overført resultat | 14.003 | 14.604
+Foreslået udbytte for regnskabsåret | 3.800 | 3.000
+Egenkapital | 103.907 | 97.351
+Banker | 46 | 0
+Leverandører af varer og tjenesteydelser | 7 | 5
+Gæld til selskabsdeltagere og ledelse | 73 | 31
+Selskabsskat | 55 | 71
+Anden gæld | 2 | 0
+Kortfristede gældsforpligtelser | 183 | 107
+Gældsforpligtelser i alt | 183 | 107
+Passiver i alt | 104.090 | 97.458
+Eventualforpligtelser | 4
+Egenkapitalopgørelse
+Reserve for
+nettoopskriv-
+ning efter | Foreslået ud-
+Virk- | den indre | bytte for
+somheds- | værdis meto- | Overført | regnskabs-
+kapital | de | resultat | året | I alt
+Egenkapital 1. oktober 2023 | 125 | 79.622 | 14.604 | 3.000 | 97.351
+Betalt ordinært udbytte | 0 | 0 | 0 | (3.000) | (3.000)
+Årets resultat | 0 | 6.357 | (601) | 3.800 | 9.556
+Egenkapital 30. september 2024 | 125 | 85.979 | 14.003 | 3.800 | 103.907
+Noter til årsrapporten
+2023/24 | 2022/23
+t.kr. | t.kr.
+1 | Finansielle indtægter
+Renteindtægter fra kapitalinteresser | 283 | 248
+283 | 248
+2 | Skat af årets resultat
+Årets aktuelle skat | 57 | 51
+57 | 51
+2024 | 2023
+t.kr. | t.kr.
+3 | Kapitalandele i kapitalinteresser
+Kostpris 1. oktober 2023 | 12.369 | 12.369
+Kostpris 30. september 2024 | 12.369 | 12.369
+Værdireguleringer 1. oktober 2023 | 79.622 | 78.604
+Årets resultat | 9.357 | 4.018
+Udbytte modtaget | (3.000) | (3.000)
+Værdireguleringer 30. september 2024 | 85.979 | 79.622
+Regnskabsmæssig værdi 30. september 2024 | 98.348 | 91.991
+Kapitalandele i kapitalinteresser specificerer sig således:
+Navn | Hjemsted | Ejerandel | Egenkapital | Årets resultat
+Flemming Møller
+Holding ApS | Aarhus | 33 % | 295.073 | 28.073
+Noter til årsrapporten
+4 | Eventualforpligtelser
+Selskabet har ingen eventualforpligtelser.

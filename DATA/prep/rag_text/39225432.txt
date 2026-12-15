@@ -1,0 +1,500 @@
+CI II US AIV Non-QFPF K/S
+Gdanskgade 18, 12.
+2150 Nordhavn
+CVR No. 37789410
+Annual report 2025
+The Annual General Meeting adopted the
+annual report on 18.03.2026
+Aurore Perleau
+Chairman of the General Meeting
+CI II US AIV Non-QFPF K/S | Contents 1
+Contents
+Fund details 2
+Statement by the General Partner on the annual report 3
+Management commentary 4
+Independent auditor's report 8
+Statement of comprehensive income 11
+Statement of financial position as at 31.12.2025 12
+Statement of changes in net assets attributable to the Limited Partners 14
+Statement of cash flows 15
+Table of notes 16
+Notes to the financial statements 17
+Appendix 1 - Information according to the Alternative Investment Fund
+Managers Directive (unaudited)
+38
+Supplementary report on disclosures in accordance with the SFDR
+(unaudited)
+40
+CI II US AIV Non-QFPF K/S | Fund details 2
+Fund details
+Fund
+CI II US AIV Non-QFPF K/S
+Gdanskgade 18, 12.
+2150 Nordhavn
+Denmark
+Business Registration No.: 37789410
+Date of foundation: 13.06.2016
+Registered office: Copenhagen
+Financial period: - 01.01.2025 31.12.2025
+Phone number: +45 70 70 51 51
+URL: www.cip.com
+General Partner
+Copenhagen Infrastructure II GP ApS
+Board of Directors in Copenhagen Infrastructure II GP ApS
+Thomas Hinrichsen
+Brian Jensen
+Mads Skovgaard-Andersen
+Fund Manager
+Copenhagen Infrastructure Partners II P/S
+Approved Manager of Alternative Investment Funds (Danish FSA number: 23014)
+Depositary
+Apex (Denmark) ApS
+Hørmarken 2
+3520 Farum
+Denmark
+Auditors
+Deloitte Statsautoriseret Revisionspartnerselskab
+Weidekampsgade 6
+2300 Copenhagen S
+Denmark
+CI II US AIV Non-QFPF K/S | Statement by the General Partner on the annual report 3
+Statement by the General Partner on
+the annual report
+The General Partner has today considered and approved the annual report of (the
+"Fund" or "Limited Partnership") for the financial period - .
+The annual report is presented in accordance with the IFRS Accounting Standards as adopted by the EU and
+additional disclosure requirements of the Danish Financial Statements Act.
+In our opinion, the financial statements give a true and fair view of the Fund’s financial position at and
+of the results of its operations and the cash flows for the financial period - .
+CI II US AIV Non-QFPF K/S
+01.01.2025 31.12.2025
+31.12.2025
+01.01.2025 31.12.2025
+We believe that the management commentary contains a fair review of the affairs and conditions referred to
+therein.
+Furthermore, the supplementary reports has been prepared in accordance with the Sustainable Finance
+Disclosure Regulation (SFDR) and contains a fair review of the affairs and conditions referred to therein.
+We recommend the annual report for adoption at the Annual General Meeting.
+Copenhagen, 27.02.2026
+On behalf of Copenhagen Infrastructure II GP ApS
+Thomas Hinrichsen Brian Jensen
+Mads Skovgaard-Andersen
+CI II US AIV Non-QFPF K/S | Management commentary 4
+Management commentary
+Financial highlights
+2025
+DKK'000
+2024
+DKK'000
+2023
+DKK'000
+2022
+DKK'000
+2021
+DKK'000
+Key figures
+Operating profit/(loss) (EBIT) (125,958) 156,804 (168,420) (183,877) 93,822
+Financial results, net 9,049 (9,542) 9,803 (3,945) 5,292
+Increase / (decrease) in net
+assets attributable to Limited
+Partners
+(116,909) 147,262 (158,617) (187,822) 99,115
+Net Assets attributable to
+Limited Partners
+858,875 838,326 407,132 264,013 616,909
+Total Assets 1,122,678 1,136,848 595,762 376,033 715,457
+Ratios
+Liquidity ratio (%) 0.17 191.90 25.22 27.94 26.94
+Solvency ratio (%) 76.50 115.30 68.34 69.02 86.23
+Return on equity (%) (13.78) 23.65 (47.27) (42.64) 11.76
+Financial highlights are defined and calculated as below.
+Ratios Calculation formula Ratios reflect
+Liquidity ratio (%) Current assets x 100
+Current liabilities
+The Fund's financial strength
+Solvency ratio (%) Net assets x 100
+Total assets
+The Fund's financial strength
+Return on equity (%) Profit for the period x 100
+Average net assets
+The Fund's profitability
+Primary activity
+CI II US AIV Non-QFPF K/S (CI II NQFPF) was established in June 2016 and is managed by Copenhagen
+Infrastructure Partners II P/S (CIP II P/S). The General Partner of CI II NQFPF is Copenhagen Infrastructure II GP
+ApS.
+[...]
+Court) challenging the Department of the Interior’s 90-day Stop Work Order (SWO) of 22 December 2025. On 27
+January 2026, the Court issued a decision allowing construction to resume at the project, while Vineyard Wind I
+proceeds with seeking to permanently enjoin the SWO. Full construction activities resumed on 28 January 2026,
+and the project now expects to achieve its Commercial Operations Date in Q2 2026. While the legal challenge
+against the Department of Interior’s SWO proceeds, Vineyard Wind I will also continue seeking a durable
+resolution to this situation with the federal government.
+No other events have occurred after the balance sheet date to this date which would influence the evaluation of
+this annual report.
+Outlook
+The outlook for the Limited Partnership depends on the results of the investments being the primary activity.
+Expectations for the Limited Partnership are generally positive, with the profit for 2026 anticipated to be within
+the range of DKK 8 - 14 million. Operating income, comprising fair value adjustments, dividends, interest and
+divestments for 2026 is expected to be within the range of DKK 10 -19 million. These forecasts are based on the
+assumption that investment activity will decrease in 2026, as the fund is in run-off period. Furthermore, the
+forecasts for operating income and profit in 2026 are influenced by market assumptions, please refer to note 13.
+The realized profit/loss for 2025 was lower than the expected range disclosed in the annual report for 2024,
+mainly due to a depreciation of USD against EUR during 2025.
+Corporate social responsibility
+An independently assured ESG Report for 2025 represents the Fund’s compliance with the statutory statement on
+corporate social responsibility, gender composition of management, data ethics and diversity in accordance with
+[...]
+described in the "Auditor’s responsibilities for the audit of the financial statements" section of this auditor’s
+report. We are independent of the Company in accordance with the International Ethics Standards Board for
+Accountants’ International Code of Ethics for Professional Accountants (IESBA Code) and the additional ethical
+requirements applicable in Denmark, and we have fulfilled our other ethical responsibilities in accordance with
+these requirements and the IESBA Code. We believe that the audit evidence we have obtained is sufficient and
+appropriate to provide a basis for our opinion.
+General Partner's responsibilities for the financial statements
+The General Partner is responsible for the preparation of financial statements that give a true and fair view in
+accordance with the IFRS Accounting Standards as adopted by the EU and additional requirements of the Danish
+Financial Statements Act, and for such internal control as the General Partner determines is necessary to enable
+the preparation of financial statements that are free from material misstatement, whether due to fraud or error.
+In preparing the financial statements, the General Partner is responsible for assessing the Fund’s ability to
+continue as a going concern, for disclosing, as applicable, matters related to going concern, and for using the
+going concern basis of accounting in preparing the financial statements unless the General Partner either intends
+to liquidate the Fund or to cease operations or has no realistic alternative but to do so.
+Auditor's responsibilities for the audit of the financial statements
+Our objectives are to obtain reasonable assurance about whether the financial statements as a whole are
+free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes
+[...]
+effectiveness of the Entity’s internal control.
+Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates
+and related disclosures made by Management.
+Conclude on the appropriateness of Management’s use of the going concern basis of accounting in
+preparing the financial statements, and, based on the audit evidence obtained, whether a material
+uncertainty exists related to events or conditions that may cast significant doubt on the Entity’s ability to
+continue as a going concern. If we conclude that a material uncertainty exists, we are required to
+draw attention in our auditor’s report to the related disclosures in the financial statements or, if such
+disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence
+obtained up to the date of our auditor’s report. However, future events or conditions may cause the
+Entity to cease to continue as a going concern.
+Evaluate the overall presentation, structure and content of the financial statements, including the disclosures
+in the notes, and whether the financial statements represent the underlying transactions and
+events in a manner that gives a true and fair view.
+We communicate with those charged with governance regarding, among other matters, the planned scope
+and timing of the audit and significant audit findings, including any significant deficiencies in internal control
+that we identify during our audit.
+Statement on the management commentary and statement on the supplementary report provided for in
+accordance with the Sustainable Finance Disclosure Regulation (SFDR)
+The General Partner is responsible for the management commentary, as well as for the supplementary report on
+[...]
+in the audit or otherwise appears to be materially misstated.
+Moreover, it is our responsibility to consider whether the management commentary and the supplementary
+CI II US AIV Non-QFPF K/S | Independent auditor's report 10
+report provides the information required under the Danish Financial Statements Act and the Sustainable Finance
+Disclosure Regulation respectively.
+Based on the work we have performed, we conclude that the management commentary and the supplementary
+report is in accordance with the financial statements and has been prepared in accordance with the requirements
+in the relevant law and regulations. We did not identify any material misstatement of the management
+commentary or the supplementary report.
+Copenhagen, 27.02.2026
+Deloitte
+Statsautoriseret Revisionspartnerselskab
+CVR No. 33963556
+Bill Haudal Pedersen
+State Authorised Public Accountant
+Identification No (MNE) mne30131
+Michael Thorø Larsen
+State Authorised Public Accountant
+Identification No (MNE) mne35823
+CI II US AIV Non-QFPF K/S | Statement of comprehensive income 11
+Statement of comprehensive income
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Interest income 95,137 65,949
+Realised gains from financial assets at fair value including
+dividends
+1,698 0
+Realised losses from financial assets at fair value (2,512) (37,490)
+Unrealised gains from financial assets at fair value 32,860 172,724
+Unrealised losses from financial assets at fair value (248,891) (13,438)
+Operating income/(loss) (121,708) 187,745
+Administrative expenses 3 (4,250) (30,941)
+Operating expenses (4,250) (30,941)
+Operating profit/(loss) (EBIT) (125,958) 156,804
+Financial income 4 1,056 369
+Financial expenses 5 7,993 (9,911)
+Increase / (decrease) in net assets attributable to Limited
+Partners
+(116,909) 147,262
+Comprehensive income (116,909) 147,262
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of financial position as at 31.12.2025 12
+Statement of financial position as at
+31.12.2025
+Assets
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Equity investments 6 113,505 217,174
+Receivables from investments 6 1,008,726 895,481
+Investments 1,122,231 1,112,655
+Non-current assets 1,122,231 1,112,655
+Other receivables 7 334 9,318
+Cash and cash equivalents 113 14,875
+Current assets 447 24,193
+Total assets 1,122,678 1,136,848
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of financial position as at 31.12.2025 13
+Net assets and liabilities
+Notes
+2025
+DKK'000
+2024
+DKK'000
+Limited partnership capital 8 1,915,466 1,778,008
+Retained earnings (1,056,591) (939,682)
+Net assets attributable to Limited Partners 858,875 838,326
+Other payables 9 263,803 298,522
+Current liabilities 263,803 298,522
+Total liabilities 263,803 298,522
+Total liabilities and net assets attributable to Limited
+Partners
+1,122,678 1,136,848
+The notes form an integral part of these financial statements.
+CI II US AIV Non-QFPF K/S | Statement of changes in net assets attributable to the Limited Partners 14
+Statement of changes in net assets
+attributable to the Limited Partners
+Limited
+partnership
+capital
+DKK'000
+Retained
+earnings
+DKK'000
+Total
+DKK'000
+Net assets 01.01.2025 1,778,008 (939,682) 838,326
+Contributions from Limited Partners 137,458 0 137,458
+Profit/(loss) for the period 0 (116,909) (116,909)
+Net assets 31.12.2025 1,915,466 (1,056,591) 858,875
+[...]
+Financial income 1,056 369
+Financial expenses5
+2025
+DKK'000
+2024
+DKK'000
+Net foreign exchange (gain) / loss (8,043) 9,898
+Other interest 50 13
+Interest expenses for financial liabilities (7,993) 9,911
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 25
+Investments6
+Development
+projects
+before FID
+DKK'000
+Equity
+Investments
+DKK'000
+Receivables
+from
+investments
+DKK'000
+Fair value at 01.01.2025 2,366 214,808 895,481
+Acquisitions and development costs 0 1,164 0
+Contributions 0 0 133,668
+Distributions 0 (764) (1,888)
+Divestments 0 (897) 0
+Fair value adjustments (2,366) (100,806) (18,535)
+Fair value at 31.12.2025 0 113,505 1,008,726
+Development
+projects
+before FID
+DKK'000
+Equity
+Investments
+DKK'000
+Receivables
+from
+investments
+DKK'000
+Fair value at 01.01.2024 2,366 156,422 389,399
+Acquisitions and development costs 0 1,597 0
+Contributions 0 (6,122) 421,646
+Distributions 0 (40,397) 0
+Fair value adjustments 0 103,308 84,436
+Fair value at 31.12.2024 2,366 214,808 895,481
+[...]
+the carrying value of the investments at year end. However, distributions of carried interest are not paid to the
+specific commitment classes until the sale of investments are realised.
+Other payables9
+2025
+DKK'000
+2024
+DKK'000
+Parallel funds 254,805 284,679
+Other vendors and other liabilities 8,998 13,843
+Other payables 263,803 298,522
+The carrying amount of payables relates to legal fees, auditor’s fees, travel costs etc., and payables to Parallel
+funds. The amount recognised is equal to the fair value of the liabilities. Please refer to management
+commentary for Parallel funds included in the Fund Group.
+Other payables fall due for payment within 12 months.
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 29
+Financial instruments10
+Classes of financial instruments:
+2025
+DKK'000
+2024
+DKK'000
+Equity investments 113,505 217,174
+Receivables from investments 1,008,726 895,481
+Financial assets measured at fair value through profit or loss 1,122,231 1,112,655
+[...]
+operating infrastructure assets.
+The Fund’s risk management processes include identification, measurement, monitoring, reporting and
+mitigation of the identified risks to minimise the potential negative effects at fund level.
+Key financial risk factors and exposure regarding the financial statements for can be categorised as follows:2025
+Financial risk factors
+Liquidity risks
+Less than 1
+year
+DKK'000
+Between 1
+year and 5
+years
+DKK'000
+After 5 years
+DKK'000
+Total
+DKK'000
+Other payables 263,803 0 0 263,803
+31.12.2025 263,803 0 0 263,803
+CI II US AIV Non-QFPF K/S | Notes to the financial statements 30
+Less than 1
+year
+DKK'000
+Between 1
+year and 5
+years
+DKK'000
+After 5 years
+DKK'000
+Total
+DKK'000
+Other payables 298,522 0 0 298,522
+31.12.2024 298,522 0 0 298,522
+The Fund manages liquidity risk by maintaining adequate reserves, banking facilities and reserve borrowing
+facilities, by continuously monitoring forecast and actual cash flows, and by matching the maturity profiles of
+financial assets and liabilities. In addition, the Fund is able to draw on uncalled commitments from its investors to
+meet its obligations if needed. Furthermore, no indication of the Limited Partners' inability to contribute the
+remaining fund commitment exists as well as future income from investments is expected to settle the
+outstanding amount.
+The Funds liquidity risk is considered insignificant based on the above explanation.
+Credit risks
+Credit risk is the risk that an issuer or counterparty will be unable or unwilling to meet a commitment that it has
+entered into with the Fund. The credit risks of the Fund are considered limited besides receviable from
+investments where the main driver is related to the valuation of the equity investments.
+The Fund's credit risk primarily arises from:
+Cash at banks
+Other receivables
+Contingent liabilities or guarantees
+[...]
+Contingent liabilities14
+The Fund has the following third-party contingent liabilities or guarantees as of :31.12.2025
+The outstanding guarantees for the Vineyard Wind I, which amounts to USD 200m
+There are no other guarantees or contingent liabilities of the Fund.
+Investors15
+The Limited Partnership has registered the following Limited Partner as holding more than 5% of the voting rights
+or nominal value of the contributed capital:
+Limited Partner Residence Ownership percentage
+Kommunal Landspensjonskasse
+Gjensidig Forsikringsselskap
+Dronning Eufemias Gate 10
+0191 Oslo
+Norway
+32.27
+European Investment Bank Boulevard Konrad Adenauer
+L-2950 Luxembourg
+Luxembourg
+12.06
+Kapitalforeningen Nykredit Alpha Otte Mønsteds Plads 9
+1780 Copenhagen
+Denmark
+11.33
+PFA Pension, Forsikringsaktieselskab Sundkrogsgade 4
+2100 Copenhagen
+Denmark
+10.79
+Danica Pension,
+Livsforsikringsaktieselskab
+Holmens Kanal 2
+1060 Copenhagen
+Denmark
+9.71
+Velliv, Pension & Livsforsikring A/S Lautrupvang 10
+2750 Ballerup
+[...]
+against the Department of Interior’s SWO proceeds, Vineyard Wind I will also continue seeking a durable
+resolution to this situation with the federal government.
+No other events have occurred after the balance sheet date to this date which would influence the evaluation of
+this annual report.
+Authorisation of the annual report for issue17
+At the meeting held on 27 February 2026, the General Partner has approved and authorized for issuance the
+annual report.
+The annual report will be submitted to the Partnership’s Limited Partners for adoption at the Annual General
+Meeting on 20 March 2026.
+CI II US AIV Non-QFPF K/S | Appendix 1 - Information according to the Alternative Investment Fund Managers Directive (unaudited) 38
+Appendix 1 - Information according to
+the Alternative Investment Fund
+Managers Directive (unaudited)
+According to Article 22 of the Alternative Investment Fund Managers Directive, Alternative Investment Funds (AIF)
+[...]
+behalf of the Fund. Nor has there been any changes in the right to use collateral or any guarantee accordance
+with the agreement allowing for the leverage.
+Leverage Ratio
+In accordance with the AIFM Law, the AIFM will for each fund provide to competent authorities and investors the
+level of leverage of each fund both on a gross and on a commitment method basis in accordance with the gross
+method as set out in Article 7 of the AIFM Law and the commitment method as set out in Article 8 of the AIFM
+Law.
+The leverage employed by the Fund as per , was 100.1% of the Fund’s net asset value based on the
+gross method and 98.8% of the Fund’s net asset value based on the commitment method.
+31.12.2025
+Remuneration Copenhagen Infrastructure II Partners P/S ('CIP II P/S')
+According to Article 22 of the AIFM Directive, alternative investment funds must disclose information about the
+total remuneration of the entire staff of the Fund Manager, Copenhagen Infrastructure Partners II P/S (‘CIP II P/S’)
+and the number of beneficiaries, which is set out below.
+CI II US AIV Non-QFPF K/S | Appendix 1 - Information according to the Alternative Investment Fund Managers Directive (unaudited) 39
+2025
+DKK'000
+Wages and salaries 5,836
+Pension 3
+Staff costs 5,839
+Average number of employees 3
+Staff costs are not allocated to the individual funds, for which reason this information is not available.
+Wages and remuneration to management
+The Board of Directors and the Executive Board have received the following remuneration as part of their employment with the
+CIP II P/S:
+2025
+DKK'000
+The Board of Directors 5,200
+Staff costs 5,200
+The individual remuneration to the Executive Board and the Board of Directors, has been published separately
+on the Copenhagen Infrastructure Partners website: https://cip.com/policies-investor-information/.
+No variable board fee has been paid in to members of the Board of Directors.
+No variable fee has been paid in to members of the Executive Board.
+The Board of Directors consists of 4 persons ( : 4). The Executive Board consists of 4 persons ( : 3).
+No carried interest is paid out by during the financial period. See note .
+2025
+2025
+2024 2024
+CI II US AIV Non-QFPF K/S 5
+Remuneration to other significant risk takers
+Significant risk takers comprise members of the Executive Board.
+Risk profile
+The Fund Manager must also disclose the information necessary to provide an understanding of the risk profile
+of the Fund and the measures that the Fund Manager takes to avoid or manage conflicts of interest between the
+Fund Manager and the Limited Partners. The Board of Directors has adopted a remuneration policy which the
+employees and Management are remunerated in accordance with.
+[...]

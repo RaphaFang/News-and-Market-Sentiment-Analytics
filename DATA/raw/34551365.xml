@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xbrl xmlns="http://www.xbrl.org/2003/instance" xmlns:arr="http://xbrl.dcca.dk/arr" xmlns:cmn="http://xbrl.dcca.dk/cmn" xmlns:fsa="http://xbrl.dcca.dk/fsa" xmlns:gsd="http://xbrl.dcca.dk/gsd" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:sob="http://xbrl.dcca.dk/sob" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20201001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20201001.xsd" xlink:type="simple" />
+  <context id="I0">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <instant>2022-12-31</instant>
+    </period>
+  </context>
+  <context id="I1">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <instant>2022-06-03</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I2">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <instant>2022-06-03</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I3">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <instant>2022-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I4">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <instant>2022-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I5">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <instant>2022-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:InvestmentPropertyMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D0">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+  </context>
+  <context id="D1">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="gsd:TypeOfReportingPeriodDimension">gsd:RegisteredReportingPeriodDeviatingFromReportedReportingPeriodDueArbitraryDatesMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D2">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+        <cmn:auditorIdentifier>1</cmn:auditorIdentifier>
+      </xbrldi:typedMember>
+    </scenario>
+  </context>
+  <context id="D3">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+        <cmn:memberOfBoardIdentifier>memberOfBoardIdentifier_executive_board_1</cmn:memberOfBoardIdentifier>
+      </xbrldi:typedMember>
+    </scenario>
+  </context>
+  <context id="D4">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ResultDistributionDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D5">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D6">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D7">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">43320734</identifier>
+    </entity>
+    <period>
+      <startDate>2022-06-03</startDate>
+      <endDate>2022-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:InvestmentPropertyMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <unit id="U-DKK">
+    <measure>iso4217:DKK</measure>
+  </unit>
+  <gsd:InformationOnTypeOfSubmittedReport contextRef="D0">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+  <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="D0">33771231</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+  <gsd:NameOfSubmittingEnterprise contextRef="D0">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</gsd:NameOfSubmittingEnterprise>
+  <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="D0">Strandvejen 44</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+  <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="D0">2900 Hellerup</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+  <gsd:ReportingPeriodStartDate contextRef="D0">2022-06-03</gsd:ReportingPeriodStartDate>
+  <gsd:ReportingPeriodEndDate contextRef="D0">2022-12-31</gsd:ReportingPeriodEndDate>
+  <gsd:ReportingPeriodStartDate contextRef="D1">2022-06-03</gsd:ReportingPeriodStartDate>
+  <gsd:ReportingPeriodEndDate contextRef="D1">2022-12-31</gsd:ReportingPeriodEndDate>
+  <gsd:IdentificationNumberCvrOfReportingEntity contextRef="D0">43320734</gsd:IdentificationNumberCvrOfReportingEntity>
+  <gsd:NameOfReportingEntity contextRef="D0">PO2 ApS</gsd:NameOfReportingEntity>
+  <gsd:AddressOfReportingEntityStreetName contextRef="D0">Bernhardt Jensens Boulevard</gsd:AddressOfReportingEntityStreetName>
+  <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="D0">67,1</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+  <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="D0">8000</gsd:AddressOfReportingEntityPostCodeIdentifier>
+  <gsd:AddressOfReportingEntityDistrictName contextRef="D0"> Aarhus C</gsd:AddressOfReportingEntityDistrictName>
+  <gsd:RegisteredOfficeOfReportingEntity contextRef="D0">Aarhus</gsd:RegisteredOfficeOfReportingEntity>
+  <gsd:DateOfFoundationOfReportingEntity contextRef="D0">2022-06-03</gsd:DateOfFoundationOfReportingEntity>
+  <cmn:NameOfAuditFirm contextRef="D2">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+  <cmn:IdentificationNumberCvrOfAuditFirm contextRef="D2">33771231</cmn:IdentificationNumberCvrOfAuditFirm>
+  <gsd:AddressOfAuditorStreetName contextRef="D2">Herredsvej</gsd:AddressOfAuditorStreetName>
+  <gsd:AddressOfAuditorStreetBuildingIdentifier contextRef="D2">32</gsd:AddressOfAuditorStreetBuildingIdentifier>
+  <gsd:AddressOfAuditorPostCodeIdentifier contextRef="D2">7100</gsd:AddressOfAuditorPostCodeIdentifier>
+  <gsd:AddressOfAuditorDistrictName contextRef="D2">Vejle</gsd:AddressOfAuditorDistrictName>
+  <gsd:AddressOfAuditorCountry contextRef="D0">Danmark</gsd:AddressOfAuditorCountry>
+  <gsd:TelephoneNumberOfAuditor contextRef="D2">79 21 27 00</gsd:TelephoneNumberOfAuditor>
+  <gsd:EmailOfAuditor contextRef="D2">Underskriv. revisors e-mail anvendes</gsd:EmailOfAuditor>
+  <gsd:DateOfGeneralMeeting contextRef="D0">2023-06-30</gsd:DateOfGeneralMeeting>
+  <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="D0">Kim Branick</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+  <fsa:ClassOfReportingEntity contextRef="D0">Regnskabsklasse B</fsa:ClassOfReportingEntity>
+  <cmn:TypeOfAuditorAssistance contextRef="D0">Andre erklæringer uden sikkerhed</cmn:TypeOfAuditorAssistance>
+  <sob:IdentificationOfApprovedAnnualReport contextRef="D0" xml:lang="da">Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 3. juni - 31. december 2022 for PO2 ApS.</sob:IdentificationOfApprovedAnnualReport>
+  <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="D0" xml:lang="da">Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven. Selskabet opfylder betingelserne for at undlade at lade årsregnskabet revidere.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+  <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="D0" xml:lang="da">Årsregnskabet giver efter min opfattelse et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2022 samt af resultatet af selskabets aktiviteter for 2022.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+  <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="D0" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+  <sob:DateOfApprovalOfAnnualReport contextRef="D0">2023-06-30</sob:DateOfApprovalOfAnnualReport>
+  <sob:PlaceOfSignatureOfStatement contextRef="D0">Aarhus C</sob:PlaceOfSignatureOfStatement>
+  <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="D3">Kim Branick</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+  <cmn:TitleOfMemberOfExecutiveBoard contextRef="D3" xml:lang="da">Direktør</cmn:TitleOfMemberOfExecutiveBoard>
+  <arr:DescriptionOfOtherEngagement contextRef="D0" xml:lang="da">Til ledelsen i PO2 ApS     Vi har opstillet årsregnskabet for PO2 ApS for regnskabsåret 3. juni - 31. december 2022 på grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt. Årsregnskabet omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder anvendt regnskabspraksis. Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysninger. Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code), herunder principper vedrørende integritet, objektivitet, professionel kompetence og fornøden omhu. Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillingen af årsregnskabet, er Deres ansvar. Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.</arr:DescriptionOfOtherEngagement>
+  <arr:SignatureOfAuditorsPlace contextRef="D0">Trekantområdet</arr:SignatureOfAuditorsPlace>
+  <arr:SignatureOfAuditorsDate contextRef="D0"> 2023-06-30</arr:SignatureOfAuditorsDate>
+  <cmn:NameOfAuditFirm contextRef="D2">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+  <cmn:NameAndSurnameOfAuditor contextRef="D2">Morten Jacobsen</cmn:NameAndSurnameOfAuditor>
+  <cmn:DescriptionOfAuditor contextRef="D2">statsautoriseret revisor </cmn:DescriptionOfAuditor>
+  <cmn:IdentificationNumberOfAuditor contextRef="D2">mne44140</cmn:IdentificationNumberOfAuditor>
+  <fsa:GainsLossesFromCurrentValueAdjustmentsOfInvestmentProperty contextRef="D0" decimals="0" unitRef="U-DKK">1592741</fsa:GainsLossesFromCurrentValueAdjustmentsOfInvestmentProperty>
+  <fsa:GrossProfitLoss contextRef="D0" decimals="0" unitRef="U-DKK">1563831</fsa:GrossProfitLoss>
+  <fsa:OtherFinanceExpenses contextRef="D0" decimals="0" unitRef="U-DKK">203280</fsa:OtherFinanceExpenses>
+  <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="D0" decimals="0" unitRef="U-DKK">1360551</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+  <fsa:TaxExpense contextRef="D0" decimals="0" unitRef="U-DKK">300544</fsa:TaxExpense>
+  <fsa:ProfitLoss contextRef="D0" decimals="0" unitRef="U-DKK">1060007</fsa:ProfitLoss>
+  <fsa:ProfitLoss contextRef="D4" decimals="0" unitRef="U-DKK">1060007</fsa:ProfitLoss>
+  <fsa:InvestmentProperty contextRef="I0" decimals="0" unitRef="U-DKK">5300303</fsa:InvestmentProperty>
+  <fsa:PropertyPlantAndEquipment contextRef="I0" decimals="0" unitRef="U-DKK">5300303</fsa:PropertyPlantAndEquipment>
+  <fsa:OtherShorttermReceivables contextRef="I0" decimals="0" unitRef="U-DKK">35580</fsa:OtherShorttermReceivables>
+  <fsa:CurrentAssets contextRef="I0" decimals="0" unitRef="U-DKK">35580</fsa:CurrentAssets>
+  <fsa:Assets contextRef="I0" decimals="0" unitRef="U-DKK">5335883</fsa:Assets>
+  <fsa:NoncurrentAssets contextRef="I0" decimals="0" unitRef="U-DKK">5300303</fsa:NoncurrentAssets>
+  <fsa:ShorttermReceivables contextRef="I0" decimals="0" unitRef="U-DKK">35580</fsa:ShorttermReceivables>
+  <fsa:ContributedCapital contextRef="I0" decimals="0" unitRef="U-DKK">40000</fsa:ContributedCapital>
+  <fsa:ProvisionsForDeferredTax contextRef="I0" decimals="0" unitRef="U-DKK">300544</fsa:ProvisionsForDeferredTax>
+  <fsa:Provisions contextRef="I0" decimals="0" unitRef="U-DKK">300544</fsa:Provisions>
+  <fsa:OtherLongtermPayables contextRef="I0" decimals="0" unitRef="U-DKK">2962400</fsa:OtherLongtermPayables>
+  <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="I0" decimals="0" unitRef="U-DKK">2962400</fsa:LongtermLiabilitiesOtherThanProvisions>
+  <fsa:ShorttermPayablesToGroupEnterprises contextRef="I0" decimals="0" unitRef="U-DKK">962932</fsa:ShorttermPayablesToGroupEnterprises>
+  <fsa:PaidContributedCapital contextRef="I0" decimals="0" unitRef="U-DKK">40000</fsa:PaidContributedCapital>
+  <fsa:RetainedEarnings contextRef="I0" decimals="0" unitRef="U-DKK">1060007</fsa:RetainedEarnings>
+  <fsa:Equity contextRef="I0" decimals="0" unitRef="U-DKK">1100007</fsa:Equity>
+  <fsa:ShorttermTradePayables contextRef="I0" decimals="0" unitRef="U-DKK">10000</fsa:ShorttermTradePayables>
+  <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I0" decimals="0" unitRef="U-DKK">972932</fsa:ShorttermLiabilitiesOtherThanProvisions>
+  <fsa:LiabilitiesOtherThanProvisions contextRef="I0" decimals="0" unitRef="U-DKK">3935332</fsa:LiabilitiesOtherThanProvisions>
+  <fsa:LiabilitiesAndEquity contextRef="I0" decimals="0" unitRef="U-DKK">5335883</fsa:LiabilitiesAndEquity>
+  <fsa:Equity contextRef="I1" decimals="0" unitRef="U-DKK">0</fsa:Equity>
+  <fsa:Equity contextRef="I2" decimals="0" unitRef="U-DKK">0</fsa:Equity>
+  <fsa:CashPaymentsConcerningFormationOfEntity contextRef="D5" decimals="0" unitRef="U-DKK">40000</fsa:CashPaymentsConcerningFormationOfEntity>
+  <fsa:CashPaymentsConcerningFormationOfEntity contextRef="D6" decimals="0" unitRef="U-DKK">0</fsa:CashPaymentsConcerningFormationOfEntity>
+  <fsa:ProfitLoss contextRef="D5" decimals="0" unitRef="U-DKK">0</fsa:ProfitLoss>
+  <fsa:ProfitLoss contextRef="D6" decimals="0" unitRef="U-DKK">1060007</fsa:ProfitLoss>
+  <fsa:Equity contextRef="I3" decimals="0" unitRef="U-DKK">40000</fsa:Equity>
+  <fsa:Equity contextRef="I4" decimals="0" unitRef="U-DKK">1060007</fsa:Equity>
+  <fsa:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters contextRef="D0" xml:lang="da">Selskabets formål er opførelse, køb, udlejning og salg af fast ejendom og anden hermed beslægtet virksomhed.  </fsa:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters>
+  <fsa:DisclosureOfGainsLossesFromCurrentValueAdjustmentsOfInvestmentProperty contextRef="D0" xml:lang="da">Værdiregulering til dagsværdi 1592741 0  1592741 0 </fsa:DisclosureOfGainsLossesFromCurrentValueAdjustmentsOfInvestmentProperty>
+  <fsa:AdjustmentsForDeferredTax contextRef="D0" decimals="0" unitRef="U-DKK">300544</fsa:AdjustmentsForDeferredTax>
+  <fsa:TaxExpenseOnOrdinaryActivities contextRef="D0" decimals="0" unitRef="U-DKK">300544</fsa:TaxExpenseOnOrdinaryActivities>
+  <fsa:AdditionsToPropertyPlantAndEquipment contextRef="D7" decimals="0" unitRef="U-DKK">3707562</fsa:AdditionsToPropertyPlantAndEquipment>
+  <fsa:PropertyPlantAndEquipmentGross contextRef="I5" decimals="0" unitRef="U-DKK">3707562</fsa:PropertyPlantAndEquipmentGross>
+  <fsa:RevaluationsOfPropertyPlantAndEquipment contextRef="D7" decimals="0" unitRef="U-DKK">1592741</fsa:RevaluationsOfPropertyPlantAndEquipment>
+  <fsa:AccumulatedRevaluationOfPropertyPlantAndEquipment contextRef="I5" decimals="0" unitRef="U-DKK">1592741</fsa:AccumulatedRevaluationOfPropertyPlantAndEquipment>
+  <fsa:PropertyPlantAndEquipment contextRef="I5" decimals="0" unitRef="U-DKK">5300303</fsa:PropertyPlantAndEquipment>
+  <fsa:DisclosureOfAssumptionsOnCalculationMethodOfFairValueForAssetsAndLiabilities contextRef="D0" xml:lang="da">Forudsætninger ved opgørelse af dagsværdi af investeringsejendommene Investeringsejendomme består af grundarealer beliggende i Skælskør, hvor der er planlagt byggeri af boliger.Værdiansættelsen tager udgangspunkt i byggeretskvadratmeter, som er værdiansat ud fra forventet omkostning til byggeri, forventet lejeindtægt og afkastkrav. Omkostninger til byggeri er fastsat ud fra faktisk tilbud. Det planlagte byggeri er værdiansat med afkastkrav på 4,75 % og under forudsætning af lav tomgang, stabilt lejeniveau og lave vedligeholdelsesomkostninger.                  </fsa:DisclosureOfAssumptionsOnCalculationMethodOfFairValueForAssetsAndLiabilities>
+  <fsa:DisclosureOfContingentLiabilities contextRef="D0" xml:lang="da">Pant og sikkerhedsstillelse      Følgende aktiver er stillet til sikkerhed for bankforbindelser: Til sikkerhed for pantebrevsgæld, 11.500 t.kr, er der givet pant i grunde og bygninger, hvis regnskabsmæssige værdi pr. 31. december 2022 udgør: 5.300.303 Der stilles sikkerhed for den samlede pantebrevsgæld på tværs af selskaberne PO1 ApS, PO2 ApS, PO3 ApS og PO4 ApS.          Andre eventualforpligtelser     Koncernens selskaber hæfter solidarisk for skat af koncernens sambeskattede indkomst mv. Det samlede beløb for skyldig selskabsskat fremgår af årsrapporten for Anpartsselskabet af 30.7.1993, der er administrationsselskab i forhold til sambeskatningen. Koncernens selskaber hæfter endvidere solidarisk for danske kildeskatter i form af udbytteskat, royaltyskat og renteskat. Eventuelle senere korrektioner til selskabsskatter og kildeskatter kan medføre, at selskabets hæftelse udgør et større beløb.             </fsa:DisclosureOfContingentLiabilities>
+  <fsa:InformationOnReportingClassOfEntity contextRef="D0" xml:lang="da">Årsrapporten for PO2 ApS for 2022 er udarbejdet i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B med tilvalg af enkelte regler i klasse C.   Årsregnskabet for 2022 er aflagt i DKK.</fsa:InformationOnReportingClassOfEntity>
+  <fsa:SelectedElementsFromReportingClassC contextRef="D0">1</fsa:SelectedElementsFromReportingClassC>
+  <fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="D0" xml:lang="da"> Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes. Herudover indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt. Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor.  </fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="D0" xml:lang="da">Andre eksterne omkostninger indeholder omkostninger til administration mv. </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="D0" xml:lang="da">Bruttotab opgøres med henvisning til årsregnskabslovens § 32 som et sammendrag af  og andre eksterne omkostninger.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="D0" xml:lang="da">Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="D0" xml:lang="da">Skat af årets resultat, som består af årets aktuelle skat og årets udskudte skat, indregnes i resultatopgørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del, der kan henføres til egenkapitaltransaktioner.      Selskabet er sambeskattet med Anpartsselskabet af 30.7.1993. Den danske selskabsskat fordeles mellem de sambeskattede danske selskaber i forhold til disses skattepligtige indkomster.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestmentProperty contextRef="D0" xml:lang="da">Investeringsejendomme udgør investeringer i grunde og bygninger med det formål at opnå afkast af den investerede kapital i form af løbende driftsafkast og/eller kapitalgevinst ved videresalg. Investeringsejendomme måles ved anskaffelse til kostpris omfattende anskaffelsespris inkl. købsomkost­ninger. Kostprisen for egne opførte investeringsejendomme omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen, herunder købsomkostninger og indirekte omkostninger til lønforbrug, materialer, komponenter og underleverandører indtil det tidspunkt, hvor aktivet er klar til at blive taget i brug. Renteomkostninger på lån indregnes ikke i kostprisen i opførelses- og ombygningsperioder.  Det er ledelsens vurdering, at der ikke har været vanskeligheder med klassifikationen af ejendommene som investeringsejendomme. Dagsværdien er udtryk for den pris ejendommen kan handles til mellem velinformerede og villige parter på uafhængige vilkår på balancedagen. Fastlæggelse af dagsværdi medfører væsentlige regnskabsmæssige skøn.  De anvendte skøn er baseret på historiske oplysninger samt forudsætninger, som ledelsen vurderer forsvar­lige, men som i sagens natur er usikre og uforudsigelige. De faktiske begivenheder eller omstæn­digheder vil sandsynligvis afvige fra de i beregningerne forudsatte, idet forudsatte begivenheder ofte ikke indtræder som forventet. Disse afvigelser kan være væsentlige. Der er i noterne givet oplysninger om de anvendte forudsætninger.   Dagsværdien for investeringsejendomme pr. 31. december 2022 er for hver enkelt ejendom opgjort ved hjælp af en afkastbaseret model, hvor den forventede fremtidige pengestrømme for det kommende år sammen med en afkastgrad danner grundlag for ejendommens dagsværdi. Beregningerne tager udgangspunkt i ejendom­menes budget for det kommende år. Der er i budgettet taget højde for lejeudvikling, tomgang, drifts­omkost­ninger, vedligeholdelse og administration mv. Den budgetterede pengestrøm divideres med den skønnede afkastgrad, hvorved ejendommens dagsværdi fremkommer. Den herved beregnede værdi korrigeres for eventuelle driftsfremmede aktiver, såsom likvider, deposita mv., såfremt disse ikke indgår særskilt andet sted i balancen.   </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestmentProperty>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="D0" xml:lang="da">Tilgodehavender måles i balancen til amortiseret kostpris eller en lavere nettorealisationsværdi, hvilket normalt udgør nominel værdi med fradrag af nedskrivning til imødegåelse af tab.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="D0" xml:lang="da">Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellem regnskabs­mæssig og skatte­mæssig værdi af aktiver og forpligtelser, opgjort på grundlag af den planlagte anvendelse af aktivet, henholdsvis afvikling af forpligtelsen.     Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud, måles til den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat af fremtidig indtjening eller ved modregning i udskudte skatteforpligtelser inden for samme juridiske skatteenhed.     Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat, som følge af ændringer i skattesatser, indregnes i resultatopgørelsen eller i egenkapitalen, når den udskudte skat vedrører poster, der er indregnet i egenkapitalen.     </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+  <fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities contextRef="D0" xml:lang="da">Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter. Tillæg og godtgørelse under acontoskatteordningen indregnes i resultatopgørelsen under finansielle poster.</fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="D0" xml:lang="da">Lån indregnes ved låneoptagelsen til det modtagne provenu med fradrag af afholdte transaktionsomkostninger. I efterfølgende perioder måles lånene til amortiseret kostpris, således at forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen som en renteomkostning over låneperioden.  Øvrige gældsforpligtelser måles til amortiseret kostpris, der i al væsentlighed svarer til nominel værdi.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+</xbrl>

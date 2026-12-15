@@ -1,0 +1,758 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2022-02-16"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:ifrs-full="https://xbrl.ifrs.org/taxonomy/2024-03-27/ifrs-full"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:VIA="http://xbrl.customerdomain.com/2025-12-31"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            xml:lang="en">
+   <link:schemaRef xlink:href="http://xbrl.customerdomain.com/2025-12-31/37889407-2025-12-31.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="ctx-2">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-3">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-4">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-5">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-6">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:AdditionalPaidinCapitalMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-9">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-12">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquityMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-7">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:AdditionalPaidinCapitalMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-10">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-13">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquityMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-8">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:AdditionalPaidinCapitalMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-11">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-14">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquityMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-15">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2023-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:AdditionalPaidinCapitalMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-17">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2023-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-19">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2023-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquityMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-21">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2023-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-16">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:AdditionalPaidinCapitalMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-18">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-20">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-01-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquityMember</xbrldi:explicitMember>
+         <xbrldi:explicitMember dimension="ifrs-full:ConsolidatedAndSeparateFinancialStatementsAxis">ifrs-full:SeparateMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:unit id="dkk">
+      <xbrli:measure>iso4217:DKK</xbrli:measure>
+   </xbrli:unit>
+   <ifrs-full:NameOfReportingEntityOrOtherMeansOfIdentification contextRef="ctx-2" id="f1__s9__7__8" xml:lang="en">Via Equity Fond III K/S</ifrs-full:NameOfReportingEntityOrOtherMeansOfIdentification>
+   <ifrs-full:LegalFormOfEntity contextRef="ctx-2" id="f1__s9__7__9" xml:lang="en">K/S</ifrs-full:LegalFormOfEntity>
+   <ifrs-full:AddressOfRegisteredOfficeOfEntity contextRef="ctx-2" id="f1__s9__7__11" xml:lang="en">Strandvejen  58  2900 Hellerup</ifrs-full:AddressOfRegisteredOfficeOfEntity>
+   <VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossRealised contextRef="ctx-2"
+                                                                           decimals="-3"
+                                                                           id="f1__s4__3__5"
+                                                                           unitRef="dkk">1494276000</VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossRealised>
+   <VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossRealised contextRef="ctx-3"
+                                                                           decimals="INF"
+                                                                           id="f1__s4__4__5"
+                                                                           unitRef="dkk">0</VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossRealised>
+   <VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossUnrealised contextRef="ctx-2"
+                                                                             decimals="-3"
+                                                                             id="f1__s4__3__6"
+                                                                             unitRef="dkk">-1453438000</VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossUnrealised>
+   <VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossUnrealised contextRef="ctx-3"
+                                                                             decimals="-3"
+                                                                             id="f1__s4__4__6"
+                                                                             unitRef="dkk">554034000</VIA:GainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLossUnrealised>
+   <ifrs-full:RevenueAndOperatingIncome contextRef="ctx-2"
+                                        decimals="-3"
+                                        id="f1__s4__3__7"
+                                        unitRef="dkk">40838000</ifrs-full:RevenueAndOperatingIncome>
+   <ifrs-full:RevenueAndOperatingIncome contextRef="ctx-3"
+                                        decimals="-3"
+                                        id="f1__s4__4__7"
+                                        unitRef="dkk">554034000</ifrs-full:RevenueAndOperatingIncome>
+   <ifrs-full:AdministrativeExpense contextRef="ctx-2"
+                                    decimals="-3"
+                                    id="f1__s4__3__8"
+                                    unitRef="dkk">3736000</ifrs-full:AdministrativeExpense>
+   <ifrs-full:AdministrativeExpense contextRef="ctx-3"
+                                    decimals="-3"
+                                    id="f1__s4__4__8"
+                                    unitRef="dkk">9351000</ifrs-full:AdministrativeExpense>
+   <ifrs-full:OperatingExpense contextRef="ctx-2"
+                               decimals="-3"
+                               id="f1__s4__3__9"
+                               unitRef="dkk">3736000</ifrs-full:OperatingExpense>
+   <ifrs-full:OperatingExpense contextRef="ctx-3"
+                               decimals="-3"
+                               id="f1__s4__4__9"
+                               unitRef="dkk">9351000</ifrs-full:OperatingExpense>
+   <ifrs-full:ProfitLossFromOperatingActivities contextRef="ctx-2"
+                                                decimals="-3"
+                                                id="f1__s4__3__10"
+                                                unitRef="dkk">37102000</ifrs-full:ProfitLossFromOperatingActivities>
+   <ifrs-full:ProfitLossFromOperatingActivities contextRef="ctx-3"
+                                                decimals="-3"
+                                                id="f1__s4__4__10"
+                                                unitRef="dkk">544683000</ifrs-full:ProfitLossFromOperatingActivities>
+   <ifrs-full:FinanceIncome contextRef="ctx-2"
+                            decimals="-3"
+                            id="f1__s4__3__11"
+                            unitRef="dkk">297000</ifrs-full:FinanceIncome>
+   <ifrs-full:FinanceIncome contextRef="ctx-3"
+                            decimals="-3"
+                            id="f1__s4__4__11"
+                            unitRef="dkk">5000</ifrs-full:FinanceIncome>
+   <ifrs-full:FinanceCosts contextRef="ctx-2"
+                           decimals="-3"
+                           id="f1__s4__3__12"
+                           unitRef="dkk">28000</ifrs-full:FinanceCosts>
+   <ifrs-full:FinanceCosts contextRef="ctx-3"
+                           decimals="-3"
+                           id="f1__s4__4__12"
+                           unitRef="dkk">2000</ifrs-full:FinanceCosts>
+   <ifrs-full:ProfitLoss contextRef="ctx-2"
+                         decimals="-3"
+                         id="f1__s4__3__13"
+                         unitRef="dkk">37371000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-3"
+                         decimals="-3"
+                         id="f1__s4__4__13"
+                         unitRef="dkk">544686000</ifrs-full:ProfitLoss>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx-2"
+                                  decimals="-3"
+                                  id="f1__s4__3__16"
+                                  unitRef="dkk">37371000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx-3"
+                                  decimals="-3"
+                                  id="f1__s4__4__16"
+                                  unitRef="dkk">544686000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:NoncurrentFinancialAssetsAtFairValueThroughProfitOrLoss contextRef="ctx-4"
+                                                                      decimals="-3"
+                                                                      id="f1__s5__3__5"
+                                                                      unitRef="dkk">386864000</ifrs-full:NoncurrentFinancialAssetsAtFairValueThroughProfitOrLoss>
+   <ifrs-full:NoncurrentFinancialAssetsAtFairValueThroughProfitOrLoss contextRef="ctx-5"
+                                                                      decimals="-3"
+                                                                      id="f1__s5__4__5"
+                                                                      unitRef="dkk">1887302000</ifrs-full:NoncurrentFinancialAssetsAtFairValueThroughProfitOrLoss>
+   <ifrs-full:NoncurrentFinancialAssets contextRef="ctx-4"
+                                        decimals="-3"
+                                        id="f1__s5__3__6"
+                                        unitRef="dkk">386864000</ifrs-full:NoncurrentFinancialAssets>
+   <ifrs-full:NoncurrentFinancialAssets contextRef="ctx-5"
+                                        decimals="-3"
+                                        id="f1__s5__4__6"
+                                        unitRef="dkk">1887302000</ifrs-full:NoncurrentFinancialAssets>
+   <ifrs-full:NoncurrentAssets contextRef="ctx-4"
+                               decimals="-3"
+                               id="f1__s5__3__7"
+                               unitRef="dkk">386864000</ifrs-full:NoncurrentAssets>
+   <ifrs-full:NoncurrentAssets contextRef="ctx-5"
+                               decimals="-3"
+                               id="f1__s5__4__7"
+                               unitRef="dkk">1887302000</ifrs-full:NoncurrentAssets>
+   <ifrs-full:CashAndCashEquivalents contextRef="ctx-4"
+                                     decimals="-3"
+                                     id="f1__s5__3__10"
+                                     unitRef="dkk">75324000</ifrs-full:CashAndCashEquivalents>
+   <ifrs-full:CashAndCashEquivalents contextRef="ctx-5"
+                                     decimals="-3"
+                                     id="f1__s5__4__10"
+                                     unitRef="dkk">164000</ifrs-full:CashAndCashEquivalents>
+   <ifrs-full:CurrentAssets contextRef="ctx-4"
+                            decimals="-3"
+                            id="f1__s5__3__11"
+                            unitRef="dkk">75324000</ifrs-full:CurrentAssets>
+   <ifrs-full:CurrentAssets contextRef="ctx-5"
+                            decimals="-3"
+                            id="f1__s5__4__11"
+                            unitRef="dkk">164000</ifrs-full:CurrentAssets>
+   <ifrs-full:Assets contextRef="ctx-4"
+                     decimals="-3"
+                     id="f1__s5__3__14"
+                     unitRef="dkk">462188000</ifrs-full:Assets>
+   <ifrs-full:Assets contextRef="ctx-5"
+                     decimals="-3"
+                     id="f1__s5__4__14"
+                     unitRef="dkk">1887466000</ifrs-full:Assets>
+   <ifrs-full:AdditionalPaidinCapital contextRef="ctx-4"
+                                      decimals="-3"
+                                      id="f1__s5__3__17"
+                                      unitRef="dkk">918827000</ifrs-full:AdditionalPaidinCapital>
+   <ifrs-full:AdditionalPaidinCapital contextRef="ctx-5"
+                                      decimals="-3"
+                                      id="f1__s5__4__17"
+                                      unitRef="dkk">911498000</ifrs-full:AdditionalPaidinCapital>
+   <ifrs-full:RetainedEarnings contextRef="ctx-4"
+                               decimals="-3"
+                               id="f1__s5__3__18"
+                               unitRef="dkk">2415980000</ifrs-full:RetainedEarnings>
+   <ifrs-full:RetainedEarnings contextRef="ctx-5"
+                               decimals="-3"
+                               id="f1__s5__4__18"
+                               unitRef="dkk">2378609000</ifrs-full:RetainedEarnings>
+   <VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquity contextRef="ctx-4"
+                                                                                                                                       decimals="-3"
+                                                                                                                                       id="f1__s5__3__19"
+                                                                                                                                       unitRef="dkk">-2877257000</VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquity>
+   <VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquity contextRef="ctx-5"
+                                                                                                                                       decimals="-3"
+                                                                                                                                       id="f1__s5__4__19"
+                                                                                                                                       unitRef="dkk">-1410982000</VIA:DividendsProposedOrDeclaredBeforeFinancialStatementsAuthorisedForIssueButNotRecognisedAsDistributionToOwnersRecognisedInEquity>
+   <ifrs-full:Equity contextRef="ctx-4"
+                     decimals="-3"
+                     id="f1__s5__3__20"
+                     unitRef="dkk">457550000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-5"
+                     decimals="-3"
+                     id="f1__s5__4__20"
+                     unitRef="dkk">1879125000</ifrs-full:Equity>
+   <ifrs-full:OtherCurrentPayables contextRef="ctx-4"
+                                   decimals="-3"
+                                   id="f1__s5__3__23"
+                                   unitRef="dkk">4638000</ifrs-full:OtherCurrentPayables>
+   <ifrs-full:OtherCurrentPayables contextRef="ctx-5"
+                                   decimals="-3"
+                                   id="f1__s5__4__23"
+                                   unitRef="dkk">8341000</ifrs-full:OtherCurrentPayables>
+   <ifrs-full:CurrentLiabilities contextRef="ctx-4"
+                                 decimals="-3"
+                                 id="f1__s5__3__24"
+                                 unitRef="dkk">4638000</ifrs-full:CurrentLiabilities>
+   <ifrs-full:CurrentLiabilities contextRef="ctx-5"
+                                 decimals="-3"
+                                 id="f1__s5__4__24"
+                                 unitRef="dkk">8341000</ifrs-full:CurrentLiabilities>
+   <ifrs-full:Liabilities contextRef="ctx-4"
+                          decimals="-3"
+                          id="f1__s5__3__27"
+                          unitRef="dkk">4638000</ifrs-full:Liabilities>
+   <ifrs-full:Liabilities contextRef="ctx-5"
+                          decimals="-3"
+                          id="f1__s5__4__27"
+                          unitRef="dkk">8341000</ifrs-full:Liabilities>
+   <ifrs-full:EquityAndLiabilities contextRef="ctx-4"
+                                   decimals="-3"
+                                   id="f1__s5__3__30"
+                                   unitRef="dkk">462188000</ifrs-full:EquityAndLiabilities>
+   <ifrs-full:EquityAndLiabilities contextRef="ctx-5"
+                                   decimals="-3"
+                                   id="f1__s5__4__30"
+                                   unitRef="dkk">1887466000</ifrs-full:EquityAndLiabilities>
+   <ifrs-full:Equity contextRef="ctx-6"
+                     decimals="-3"
+                     id="f1__s6__3__5"
+                     unitRef="dkk">911498000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-9"
+                     decimals="-3"
+                     id="f1__s6__4__5"
+                     unitRef="dkk">2378609000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-12"
+                     decimals="-3"
+                     id="f1__s6__5__5"
+                     unitRef="dkk">-1410982000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-5"
+                     decimals="-3"
+                     id="f1__s6__6__5"
+                     unitRef="dkk">1879125000</ifrs-full:Equity>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-7"
+                                                                decimals="-3"
+                                                                id="f1__s6__3__6"
+                                                                unitRef="dkk">7329000</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-10"
+                                                                decimals="INF"
+                                                                id="f1__s6__4__6"
+                                                                unitRef="dkk">0</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-13"
+                                                                decimals="INF"
+                                                                id="f1__s6__5__6"
+                                                                unitRef="dkk">0</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-2"
+                                                                decimals="-3"
+                                                                id="f1__s6__6__6"
+                                                                unitRef="dkk">7329000</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:DividendsPaid contextRef="ctx-7"
+                            decimals="INF"
+                            id="f1__s6__3__7"
+                            unitRef="dkk">0</ifrs-full:DividendsPaid>
+   <ifrs-full:DividendsPaid contextRef="ctx-10"
+                            decimals="INF"
+                            id="f1__s6__4__7"
+                            unitRef="dkk">0</ifrs-full:DividendsPaid>
+   <ifrs-full:DividendsPaid contextRef="ctx-13"
+                            decimals="-3"
+                            id="f1__s6__5__7"
+                            unitRef="dkk">1466275000</ifrs-full:DividendsPaid>
+   <ifrs-full:DividendsPaid contextRef="ctx-2"
+                            decimals="-3"
+                            id="f1__s6__6__7"
+                            unitRef="dkk">1466275000</ifrs-full:DividendsPaid>
+   <ifrs-full:ProfitLoss contextRef="ctx-7"
+                         decimals="INF"
+                         id="f1__s6__3__8"
+                         unitRef="dkk">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-10"
+                         decimals="-3"
+                         id="f1__s6__4__8"
+                         unitRef="dkk">37371000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-13"
+                         decimals="INF"
+                         id="f1__s6__5__8"
+                         unitRef="dkk">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-2"
+                         decimals="-3"
+                         id="f1__s6__6__8"
+                         unitRef="dkk">37371000</ifrs-full:ProfitLoss>
+   <ifrs-full:Equity contextRef="ctx-8"
+                     decimals="-3"
+                     id="f1__s6__3__9"
+                     unitRef="dkk">918827000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-11"
+                     decimals="-3"
+                     id="f1__s6__4__9"
+                     unitRef="dkk">2415980000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-14"
+                     decimals="-3"
+                     id="f1__s6__5__9"
+                     unitRef="dkk">-2877257000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-4"
+                     decimals="-3"
+                     id="f1__s6__6__9"
+                     unitRef="dkk">457550000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-15"
+                     decimals="-3"
+                     id="f1__s6__3__15"
+                     unitRef="dkk">905399000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-17"
+                     decimals="-3"
+                     id="f1__s6__4__15"
+                     unitRef="dkk">1833923000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-19"
+                     decimals="-3"
+                     id="f1__s6__5__15"
+                     unitRef="dkk">-1410982000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-21"
+                     decimals="-3"
+                     id="f1__s6__6__15"
+                     unitRef="dkk">1328340000</ifrs-full:Equity>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-16"
+                                                                decimals="-3"
+                                                                id="f1__s6__3__16"
+                                                                unitRef="dkk">6099000</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-18"
+                                                                decimals="INF"
+                                                                id="f1__s6__4__16"
+                                                                unitRef="dkk">0</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-20"
+                                                                decimals="INF"
+                                                                id="f1__s6__5__16"
+                                                                unitRef="dkk">0</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners contextRef="ctx-3"
+                                                                decimals="-3"
+                                                                id="f1__s6__6__16"
+                                                                unitRef="dkk">6099000</ifrs-full:IncreaseDecreaseThroughOtherContributionsByOwners>
+   <ifrs-full:ProfitLoss contextRef="ctx-16"
+                         decimals="INF"
+                         id="f1__s6__3__17"
+                         unitRef="dkk">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-18"
+                         decimals="-3"
+                         id="f1__s6__4__17"
+                         unitRef="dkk">544686000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-20"
+                         decimals="INF"
+                         id="f1__s6__5__17"
+                         unitRef="dkk">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx-3"
+                         decimals="-3"
+                         id="f1__s6__6__17"
+                         unitRef="dkk">544686000</ifrs-full:ProfitLoss>
+   <ifrs-full:Equity contextRef="ctx-6"
+                     decimals="-3"
+                     id="f1__s6__3__18"
+                     unitRef="dkk">911498000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-9"
+                     decimals="-3"
+                     id="f1__s6__4__18"
+                     unitRef="dkk">2378609000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-12"
+                     decimals="-3"
+                     id="f1__s6__5__18"
+                     unitRef="dkk">-1410982000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx-5"
+                     decimals="-3"
+                     id="f1__s6__6__18"
+                     unitRef="dkk">1879125000</ifrs-full:Equity>
+   <ifrs-full:ProfitLossFromOperatingActivities contextRef="ctx-2"
+                                                decimals="-3"
+                                                id="f1__s7__3__5"
+                                                unitRef="dkk">37102000</ifrs-full:ProfitLossFromOperatingActivities>
+   <ifrs-full:ProfitLossFromOperatingActivities contextRef="ctx-3"
+                                                decimals="-3"
+                                                id="f1__s7__4__5"
+                                                unitRef="dkk">544683000</ifrs-full:ProfitLossFromOperatingActivities>
+   <VIA:AdjustmentsForUnrealisedGainsLossesOnChangeInFairValueOfFinancialAssets contextRef="ctx-2"
+                                                                                decimals="-3"
+                                                                                id="f1__s7__3__6"
+                                                                                unitRef="dkk">-1453438000</VIA:AdjustmentsForUnrealisedGainsLossesOnChangeInFairValueOfFinancialAssets>
+   <VIA:AdjustmentsForUnrealisedGainsLossesOnChangeInFairValueOfFinancialAssets contextRef="ctx-3"
+                                                                                decimals="-3"
+                                                                                id="f1__s7__4__6"
+                                                                                unitRef="dkk">554034000</VIA:AdjustmentsForUnrealisedGainsLossesOnChangeInFairValueOfFinancialAssets>
+   <VIA:AdjustmentsForGainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLoss contextRef="ctx-2"
+                                                                                 decimals="-3"
+                                                                                 id="f1__s7__3__7"
+                                                                                 unitRef="dkk">1494276000</VIA:AdjustmentsForGainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLoss>
+   <VIA:AdjustmentsForGainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLoss contextRef="ctx-3"
+                                                                                 decimals="INF"
+                                                                                 id="f1__s7__4__7"
+                                                                                 unitRef="dkk">0</VIA:AdjustmentsForGainsLossesOnFinancialAssetsAtFairValueThroughProfitOrLoss>
+   <ifrs-full:AdjustmentsForDecreaseIncreaseInTradeAndOtherReceivables contextRef="ctx-2"
+                                                                       decimals="INF"
+                                                                       id="f1__s7__3__8"
+                                                                       unitRef="dkk">0</ifrs-full:AdjustmentsForDecreaseIncreaseInTradeAndOtherReceivables>
+   <ifrs-full:AdjustmentsForDecreaseIncreaseInTradeAndOtherReceivables contextRef="ctx-3"
+                                                                       decimals="-3"
+                                                                       id="f1__s7__4__8"
+                                                                       unitRef="dkk">105000</ifrs-full:AdjustmentsForDecreaseIncreaseInTradeAndOtherReceivables>
+   <ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAndOtherPayables contextRef="ctx-2"
+                                                                    decimals="-3"
+                                                                    id="f1__s7__3__9"
+                                                                    unitRef="dkk">-3703000</ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAndOtherPayables>
+   <ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAndOtherPayables contextRef="ctx-3"
+                                                                    decimals="-3"
+                                                                    id="f1__s7__4__9"
+                                                                    unitRef="dkk">3197000</ifrs-full:AdjustmentsForIncreaseDecreaseInTradeAndOtherPayables>
+   <ifrs-full:CashFlowsFromUsedInOperations contextRef="ctx-2"
+                                            decimals="-3"
+                                            id="f1__s7__3__10"
+                                            unitRef="dkk">-7439000</ifrs-full:CashFlowsFromUsedInOperations>
+   <ifrs-full:CashFlowsFromUsedInOperations contextRef="ctx-3"
+                                            decimals="-3"
+                                            id="f1__s7__4__10"
+                                            unitRef="dkk">-6049000</ifrs-full:CashFlowsFromUsedInOperations>
+   <ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities contextRef="ctx-2"
+                                                                   decimals="-3"
+                                                                   id="f1__s7__3__11"
+                                                                   unitRef="dkk">297000</ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities>
+   <ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities contextRef="ctx-3"
+                                                                   decimals="-3"
+                                                                   id="f1__s7__4__11"
+                                                                   unitRef="dkk">5000</ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities>
+   <ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities contextRef="ctx-2"
+                                                              decimals="-3"
+                                                              id="f1__s7__3__12"
+                                                              unitRef="dkk">28000</ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities>
+   <ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities contextRef="ctx-3"
+                                                              decimals="-3"
+                                                              id="f1__s7__4__12"
+                                                              unitRef="dkk">2000</ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities>
+   <ifrs-full:CashFlowsFromUsedInOperatingActivities contextRef="ctx-2"
+                                                     decimals="-3"
+                                                     id="f1__s7__3__13"
+                                                     unitRef="dkk">-7170000</ifrs-full:CashFlowsFromUsedInOperatingActivities>
+   <ifrs-full:CashFlowsFromUsedInOperatingActivities contextRef="ctx-3"
+                                                     decimals="-3"
+                                                     id="f1__s7__4__13"
+                                                     unitRef="dkk">-6046000</ifrs-full:CashFlowsFromUsedInOperatingActivities>
+   <ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities contextRef="ctx-2"
+                                                                            decimals="INF"
+                                                                            id="f1__s7__3__16"
+                                                                            unitRef="dkk">0</ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities>
+   <ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities contextRef="ctx-3"
+                                                                            decimals="-3"
+                                                                            id="f1__s7__4__16"
+                                                                            unitRef="dkk">124000</ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities>
+   <ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities contextRef="ctx-2"
+                                                                                               decimals="-3"
+                                                                                               id="f1__s7__3__17"
+                                                                                               unitRef="dkk">1541276000</ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities>
+   <ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities contextRef="ctx-3"
+                                                                                               decimals="INF"
+                                                                                               id="f1__s7__4__17"
+                                                                                               unitRef="dkk">0</ifrs-full:ProceedsFromSalesOrMaturityOfFinancialInstrumentsClassifiedAsInvestingActivities>
+   <ifrs-full:CashFlowsFromUsedInInvestingActivities contextRef="ctx-2"
+                                                     decimals="-3"
+                                                     id="f1__s7__3__18"
+                                                     unitRef="dkk">1541276000</ifrs-full:CashFlowsFromUsedInInvestingActivities>
+   <ifrs-full:CashFlowsFromUsedInInvestingActivities contextRef="ctx-3"
+                                                     decimals="-3"
+                                                     id="f1__s7__4__18"
+                                                     unitRef="dkk">-124000</ifrs-full:CashFlowsFromUsedInInvestingActivities>
+   <VIA:CashFlowsFromUsedInOperatingAndInvestingActivities contextRef="ctx-2"
+                                                           decimals="-3"
+                                                           id="f1__s7__3__21"
+                                                           unitRef="dkk">1534106000</VIA:CashFlowsFromUsedInOperatingAndInvestingActivities>
+   <VIA:CashFlowsFromUsedInOperatingAndInvestingActivities contextRef="ctx-3"
+                                                           decimals="-3"
+                                                           id="f1__s7__4__21"
+                                                           unitRef="dkk">-6170000</VIA:CashFlowsFromUsedInOperatingAndInvestingActivities>
+   <VIA:ProceedsFromOtherContributionsByOwnersClassifiedAsFinancingActivities contextRef="ctx-2"
+                                                                              decimals="-3"
+                                                                              id="f1__s7__3__24"
+                                                                              unitRef="dkk">7329000</VIA:ProceedsFromOtherContributionsByOwnersClassifiedAsFinancingActivities>
+   <VIA:ProceedsFromOtherContributionsByOwnersClassifiedAsFinancingActivities contextRef="ctx-3"
+                                                                              decimals="-3"
+                                                                              id="f1__s7__4__24"
+                                                                              unitRef="dkk">6099000</VIA:ProceedsFromOtherContributionsByOwnersClassifiedAsFinancingActivities>
+   <ifrs-full:DividendsPaidClassifiedAsFinancingActivities contextRef="ctx-2"
+                                                           decimals="-3"
+                                                           id="f1__s7__3__25"
+                                                           unitRef="dkk">1466275000</ifrs-full:DividendsPaidClassifiedAsFinancingActivities>
+   <ifrs-full:DividendsPaidClassifiedAsFinancingActivities contextRef="ctx-3"
+                                                           decimals="INF"
+                                                           id="f1__s7__4__25"
+                                                           unitRef="dkk">0</ifrs-full:DividendsPaidClassifiedAsFinancingActivities>
+   <ifrs-full:CashFlowsFromUsedInFinancingActivities contextRef="ctx-2"
+                                                     decimals="-3"
+                                                     id="f1__s7__3__26"
+                                                     unitRef="dkk">-1458946000</ifrs-full:CashFlowsFromUsedInFinancingActivities>
+   <ifrs-full:CashFlowsFromUsedInFinancingActivities contextRef="ctx-3"
+                                                     decimals="-3"
+                                                     id="f1__s7__4__26"
+                                                     unitRef="dkk">6099000</ifrs-full:CashFlowsFromUsedInFinancingActivities>
+   <ifrs-full:IncreaseDecreaseInCashAndCashEquivalents contextRef="ctx-2"
+                                                       decimals="-3"
+                                                       id="f1__s7__3__29"
+                                                       unitRef="dkk">75160000</ifrs-full:IncreaseDecreaseInCashAndCashEquivalents>
+   <ifrs-full:IncreaseDecreaseInCashAndCashEquivalents contextRef="ctx-3"
+                                                       decimals="-3"
+                                                       id="f1__s7__4__29"
+                                                       unitRef="dkk">-71000</ifrs-full:IncreaseDecreaseInCashAndCashEquivalents>
+   <ifrs-full:Cash contextRef="ctx-5"
+                   decimals="-3"
+                   id="f1__s7__3__30"
+                   unitRef="dkk">164000</ifrs-full:Cash>
+   <ifrs-full:Cash contextRef="ctx-21"
+                   decimals="-3"
+                   id="f1__s7__4__30"
+                   unitRef="dkk">235000</ifrs-full:Cash>
+   <ifrs-full:Cash contextRef="ctx-4"
+                   decimals="-3"
+                   id="f1__s7__3__31"
+                   unitRef="dkk">75324000</ifrs-full:Cash>
+   <ifrs-full:Cash contextRef="ctx-5"
+                   decimals="-3"
+                   id="f1__s7__4__31"
+                   unitRef="dkk">164000</ifrs-full:Cash>
+</xbrli:xbrl>

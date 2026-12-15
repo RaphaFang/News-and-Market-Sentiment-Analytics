@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?><!--Created by Årsafslutning fra Wolters Kluwer 2024.2--><xbrli:xbrl xmlns:arr="http://xbrl.dcca.dk/arr" xmlns:cmn="http://xbrl.dcca.dk/cmn" xmlns:dst="http://xbrl.dcca.dk/dst" xmlns:entry="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature" xmlns:esg="http://xbrl.dcca.dk/esg" xmlns:frm="http://xbrl.dcca.dk/frm_DanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax" xmlns:fsa="http://xbrl.dcca.dk/fsa" xmlns:gsd="http://xbrl.dcca.dk/gsd" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2010-04-20" xmlns:ixt3="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt5="http://www.xbrl.org/inlineXBRL/transformation/2022-02-16" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:mrv="http://xbrl.dcca.dk/mrv" xmlns:sob="http://xbrl.dcca.dk/sob" xmlns:tax="http://xbrl.dcca.dk/tax" xmlns:tch="http://xbrl.dcca.dk/tch" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xlink="http://www.w3.org/1999/xlink"><link:schemaRef xlink:type="simple" xlink:href="http://archprod.service.eogs.dk/taxonomy/20231001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20231001.xsd" /><xbrli:context id="ID_0"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2024-02-01</xbrli:startDate><xbrli:endDate>2025-01-31</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="ID_2"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2024-02-01</xbrli:startDate><xbrli:endDate>2025-01-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension"><cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_1"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2024-02-01</xbrli:startDate><xbrli:endDate>2025-01-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension"><cmn:auditorIdentifier>RevPers2</cmn:auditorIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_6"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2024-02-01</xbrli:startDate><xbrli:endDate>2025-01-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_8"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2024-02-01</xbrli:startDate><xbrli:endDate>2025-01-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_7"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2024-02-01</xbrli:startDate><xbrli:endDate>2025-01-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_5"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-02-01</xbrli:startDate><xbrli:endDate>2024-01-31</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="ID_3"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2025-01-31</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id="ID_9"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2024-02-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_11"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2024-02-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_10"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2024-02-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_4"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">36553049</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2024-01-31</xbrli:instant></xbrli:period></xbrli:context><xbrli:unit id="percent"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit><xbrli:unit id="decimal"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit><xbrli:unit id="DKK"><xbrli:measure>iso4217:DKK</xbrli:measure></xbrli:unit><xbrli:unit id="Share"><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unit><arr:AddresseeOfAuditorsReportOnOtherReport contextRef="ID_0" xml:lang="da">Til den daglige ledelse i Meesenburg Holding ApS
+ </arr:AddresseeOfAuditorsReportOnOtherReport><arr:DescriptionOfOtherEngagement contextRef="ID_0" xml:lang="da">Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysninger.
+ 
+Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og International Ethics Standards Board for Accountants' internationale retningslinjer for revisorers etiske adfærd (IESBA Code) herunder principper om integritet, objektivitet, professionel kompetence og fornøden omhu.
+ , Vi har opstillet årsregnskabet for Meesenburg Holding ApS for regnskabsåret 1. februar 2024 - 31. januar 2025 på grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.
+ 
+Årsregnskabet omfatter anvendt regnskabspraksis, resultatopgørelse, balance, egenkapitalopgørelse og noter.
+ , Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+ , Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstilling af årsregnskabet, er Deres ansvar.
+ </arr:DescriptionOfOtherEngagement><arr:InformationOnSignatureOfAuditors contextRef="ID_0" xml:lang="da"> 	 
+Hørsholm, den 4. februar 2025	 
+ 	 
+Revitotal Statsautoriseret Revisionsfirma	 
+CVR-nr. 19857298	 
+ 	 
+ 	 
+ 	 
+Frantz  Slisz	 
+Statsautoriseret revisor	 
+mne34380	 
+</arr:InformationOnSignatureOfAuditors><arr:SignatureOfAuditorsDate contextRef="ID_0" xml:lang="da">2025-02-04</arr:SignatureOfAuditorsDate><arr:SignatureOfAuditorsPlace contextRef="ID_0" xml:lang="da">Hørsholm</arr:SignatureOfAuditorsPlace><cmn:IdentificationNumberCvrOfAuditFirm contextRef="ID_1" xml:lang="da">19857298</cmn:IdentificationNumberCvrOfAuditFirm><cmn:IdentificationNumberOfAuditor contextRef="ID_1" xml:lang="da">mne34380</cmn:IdentificationNumberOfAuditor><cmn:NameAndSurnameOfAuditor contextRef="ID_1" xml:lang="da">Frantz  Slisz</cmn:NameAndSurnameOfAuditor><cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ID_2" xml:lang="da">Thomas  Meesenburg</cmn:NameAndSurnameOfMemberOfExecutiveBoard><cmn:NameOfAuditFirm contextRef="ID_1" xml:lang="da">Revitotal Statsautoriseret Revisionsfirma</cmn:NameOfAuditFirm><cmn:TitleOfMemberOfExecutiveBoard contextRef="ID_2" xml:lang="da">Direktør</cmn:TitleOfMemberOfExecutiveBoard><cmn:TypeOfAuditorAssistance contextRef="ID_0" xml:lang="da">Andre erklæringer uden sikkerhed</cmn:TypeOfAuditorAssistance><fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="ID_0" xml:lang="da">true</fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod><fsa:Assets contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">1923598</fsa:Assets><fsa:Assets contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">2000532</fsa:Assets><fsa:AverageNumberOfEmployees contextRef="ID_0" xml:lang="da" unitRef="decimal" decimals="0">1</fsa:AverageNumberOfEmployees><fsa:AverageNumberOfEmployees contextRef="ID_5" xml:lang="da" unitRef="decimal" decimals="0">1</fsa:AverageNumberOfEmployees><fsa:CashAndCashEquivalents contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">1923598</fsa:CashAndCashEquivalents><fsa:CashAndCashEquivalents contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">2000532</fsa:CashAndCashEquivalents><fsa:ClassOfReportingEntity contextRef="ID_0" xml:lang="da">Regnskabsklasse B</fsa:ClassOfReportingEntity><fsa:ContributedCapital contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">40000</fsa:ContributedCapital><fsa:ContributedCapital contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">40000</fsa:ContributedCapital><fsa:CurrentAssets contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">1923598</fsa:CurrentAssets><fsa:CurrentAssets contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">2000532</fsa:CurrentAssets><fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="ID_0" xml:lang="da">Generelt om indregning og måling
+Regnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.
+ 
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. 
+ 
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+ 
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. 
+ 
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. 
+ 
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. 
+ 
+Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+ , Regnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.
+ 
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. 
+ 
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+ 
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. 
+ 
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. 
+ 
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. 
+ 
+Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+ </fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies><fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities contextRef="ID_0" xml:lang="da">Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ , Aktuelle skatteforpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ </fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities><fsa:DescriptionOfMethodsOfDividends contextRef="ID_0" xml:lang="da">Udbytte
+Forslag til udbytte for regnskabsåret indregnes som særskilt post under egenkapitalen. Forslag til udbytte indregnes som en forpligtelse på tidspunktet for vedtagelse på generalforsamlingen.
+ </fsa:DescriptionOfMethodsOfDividends><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities contextRef="ID_0" xml:lang="da">Balancen
+ 
+Likvider
+Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.
+ 
+Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ 
+Udbytte
+Forslag til udbytte for regnskabsåret indregnes som særskilt post under egenkapitalen. Forslag til udbytte indregnes som en forpligtelse på tidspunktet for vedtagelse på generalforsamlingen.
+ 
+Aktuelle skatteforpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ 
+Anden gæld
+Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ 
+Eventualaktiver og -forpligtelser
+Eventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="ID_0" xml:lang="da">Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer., Likvider
+Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity contextRef="ID_0" xml:lang="da"> 
+Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ 
+Udbytte
+Forslag til udbytte for regnskabsåret indregnes som særskilt post under egenkapitalen. Forslag til udbytte indregnes som en forpligtelse på tidspunktet for vedtagelse på generalforsamlingen.
+ , Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="ID_0" xml:lang="da">Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til administration mv.
+ , Andre eksterne omkostninger omfatter omkostninger til administration mv.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="ID_0" xml:lang="da">Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelser under acontoskatteordningen mv.
+ , Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelser under acontoskatteordningen mv.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="ID_0" xml:lang="da">Med henvisning til årsregnskabslovens § 32 er visse indtægter og omkostninger sammendraget i regnskabsposten bruttofortjeneste.
+ 
+Bruttofortjenesten består af en sammentrækning af regnskabsposterne andre eksterne omkostninger mv.
+ , Bruttofortjeneste og -tab
+Med henvisning til årsregnskabslovens § 32 er visse indtægter og omkostninger sammendraget i regnskabsposten bruttofortjeneste.
+ 
+Bruttofortjenesten består af en sammentrækning af regnskabsposterne andre eksterne omkostninger mv.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems contextRef="ID_0" xml:lang="da">Resultatopgørelsen
+ 
+Bruttofortjeneste og -tab
+Med henvisning til årsregnskabslovens § 32 er visse indtægter og omkostninger sammendraget i regnskabsposten bruttofortjeneste.
+ 
+Bruttofortjenesten består af en sammentrækning af regnskabsposterne andre eksterne omkostninger mv.
+ 
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til administration mv.
+ 
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelser under acontoskatteordningen mv.
+ 
+Skat af årets resultat
+Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="ID_0" xml:lang="da">Anden gæld
+Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ , Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ , Eventualaktiver og -forpligtelser
+Eventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="ID_0" xml:lang="da">Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ , Skat af årets resultat
+Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses><fsa:DisclosureOfAccountingPolicies contextRef="ID_0" xml:lang="da">Generelt
+Årsrapporten for Meesenburg Holding ApS for 2024/25 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B med tilvalg fra højere klasser.
+ 
+Den anvendte regnskabspraksis er uændret i forhold til tidligere år.
+ 
+Rapporteringsvaluta
+Årsrapporten er aflagt i danske kroner.
+ 
+Generelt
+ 
+Generelt om indregning og måling
+Regnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.
+ 
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. 
+ 
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+ 
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. 
+ 
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. 
+ 
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. 
+ 
+Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+ 
+Resultatopgørelsen
+ 
+Bruttofortjeneste og -tab
+Med henvisning til årsregnskabslovens § 32 er visse indtægter og omkostninger sammendraget i regnskabsposten bruttofortjeneste.
+ 
+Bruttofortjenesten består af en sammentrækning af regnskabsposterne andre eksterne omkostninger mv.
+ 
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til administration mv.
+ 
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelser under acontoskatteordningen mv.
+ 
+Skat af årets resultat
+Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ 
+Balancen
+ 
+Likvider
+Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.
+ 
+Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ 
+Udbytte
+Forslag til udbytte for regnskabsåret indregnes som særskilt post under egenkapitalen. Forslag til udbytte indregnes som en forpligtelse på tidspunktet for vedtagelse på generalforsamlingen.
+ 
+Aktuelle skatteforpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ 
+Anden gæld
+Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ 
+Eventualaktiver og -forpligtelser
+Eventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.
+ </fsa:DisclosureOfAccountingPolicies><fsa:DisclosureOfContingentLiabilities contextRef="ID_0" xml:lang="da">2. Eventualforpligtelser
+Der er ingen eventualforpligtelser pr. statusdagen.
+ 
+
+</fsa:DisclosureOfContingentLiabilities><fsa:DisclosureOfEmployeeBenefitsExpense contextRef="ID_0" xml:lang="da">1. Personaleomkostninger
+Gennemsnitligt antal beskæftigede	1	 	1
+ 	 	 	 
+Selskabet har ikke haft ansatte, bortset fra direktionen.
+ 
+</fsa:DisclosureOfEmployeeBenefitsExpense><fsa:DisclosureOfEquity contextRef="ID_0" xml:lang="da">
+ 	 	 	 	 	 	Udbytte for	 	 
+ 	 	Virksomheds	 	Overført	 	regnskabs-	 	 
+ 	 	kapital	 	resultat	 	året	 	I alt
+Egenkapital 1. februar 2024	 	40.000	 	1.831.532	 	122.000	 	1.993.532
+Foreslået udbytte	 	0	 	0	 	160.000	 	160.000
+Betalt udbytte	 	0	 	0	 	-122.000	 	-122.000
+Årets resultat	 	0	 	-112.684	 	0	 	-112.684
+Egenkapital 31. januar 2025	 	40.000	 	1.718.848	 	160.000	 	1.918.848
+ 	 	 	 	 	 	 	 	 
+ 
+ 
+</fsa:DisclosureOfEquity><fsa:DisclosureOfMortgagesAndCollaterals contextRef="ID_0" xml:lang="da">3. Sikkerhedsstillelser og pantsætninger
+Der er ingen sikkerhedsstillelser eller pantsætninger pr. statusdagen.
+ 
+</fsa:DisclosureOfMortgagesAndCollaterals><fsa:Dividend contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:Dividend><fsa:Dividend contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:Dividend><fsa:Dividend contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">160000</fsa:Dividend><fsa:DividendPaid contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:DividendPaid><fsa:DividendPaid contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:DividendPaid><fsa:DividendPaid contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">-122000</fsa:DividendPaid><fsa:Equity contextRef="ID_10" xml:lang="da" unitRef="DKK" decimals="0">-1831532</fsa:Equity><fsa:Equity contextRef="ID_11" xml:lang="da" unitRef="DKK" decimals="0">-122000</fsa:Equity><fsa:Equity contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">1918848</fsa:Equity><fsa:Equity contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">1993532</fsa:Equity><fsa:Equity contextRef="ID_9" xml:lang="da" unitRef="DKK" decimals="0">-40000</fsa:Equity><fsa:GrossProfitLoss contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">-7101</fsa:GrossProfitLoss><fsa:GrossProfitLoss contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">-9063</fsa:GrossProfitLoss><fsa:InformationOnReportingClassOfEntity contextRef="ID_0" xml:lang="da">Årsrapporten for Meesenburg Holding ApS for 2024/25 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B med tilvalg fra højere klasser.
+ </fsa:InformationOnReportingClassOfEntity><fsa:LiabilitiesAndEquity contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">1923598</fsa:LiabilitiesAndEquity><fsa:LiabilitiesAndEquity contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">2000532</fsa:LiabilitiesAndEquity><fsa:LiabilitiesOtherThanProvisions contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">4750</fsa:LiabilitiesOtherThanProvisions><fsa:LiabilitiesOtherThanProvisions contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">7000</fsa:LiabilitiesOtherThanProvisions><fsa:OtherFinanceIncome contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">54449</fsa:OtherFinanceIncome><fsa:OtherFinanceIncome contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">820</fsa:OtherFinanceIncome><fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">4750</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm><fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">7000</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm><fsa:ProfitLoss contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">47316</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">-8243</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">-112684</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ProfitLoss><fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">47316</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax><fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">-8243</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax><fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">-7101</fsa:ProfitLossFromOrdinaryOperatingActivities><fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">-9063</fsa:ProfitLossFromOrdinaryOperatingActivities><fsa:ProposedDividendRecognisedInEquity contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">160000</fsa:ProposedDividendRecognisedInEquity><fsa:ProposedDividendRecognisedInEquity contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">122000</fsa:ProposedDividendRecognisedInEquity><fsa:RestOfOtherFinanceExpenses contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">32</fsa:RestOfOtherFinanceExpenses><fsa:RestOfOtherFinanceExpenses contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:RestOfOtherFinanceExpenses><fsa:RetainedEarnings contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">1718848</fsa:RetainedEarnings><fsa:RetainedEarnings contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">1831532</fsa:RetainedEarnings><fsa:SelectedElementsFromReportingClassC contextRef="ID_0" xml:lang="da">false</fsa:SelectedElementsFromReportingClassC><fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ID_3" xml:lang="da" unitRef="DKK" decimals="0">4750</fsa:ShorttermLiabilitiesOtherThanProvisions><fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ID_4" xml:lang="da" unitRef="DKK" decimals="0">7000</fsa:ShorttermLiabilitiesOtherThanProvisions><fsa:TransferredToFromRetainedEarnings contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">112684</fsa:TransferredToFromRetainedEarnings><fsa:TransferredToFromRetainedEarnings contextRef="ID_5" xml:lang="da" unitRef="DKK" decimals="0">130243</fsa:TransferredToFromRetainedEarnings><gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="ID_0" xml:lang="da">Hørsholm, 2970</gsd:AddressOfSubmittingEnterprisePostcodeAndTown><gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="ID_0" xml:lang="da">Lyngsø Alle 3</gsd:AddressOfSubmittingEnterpriseStreetAndNumber><gsd:DateOfGeneralMeeting contextRef="ID_0" xml:lang="da">2025-02-05</gsd:DateOfGeneralMeeting><gsd:IdentificationNumberCvrOfReportingEntity contextRef="ID_0" xml:lang="da">36553049</gsd:IdentificationNumberCvrOfReportingEntity><gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="ID_0" xml:lang="da">19857298</gsd:IdentificationNumberCvrOfSubmittingEnterprise><gsd:InformationOnTypeOfSubmittedReport contextRef="ID_0" xml:lang="da">Årsrapport</gsd:InformationOnTypeOfSubmittedReport><gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="ID_0" xml:lang="da">Thomas  Meesenburg</gsd:NameAndSurnameOfChairmanOfGeneralMeeting><gsd:NameOfReportingEntity contextRef="ID_0" xml:lang="da">Meesenburg Holding ApS</gsd:NameOfReportingEntity><gsd:NameOfSubmittingEnterprise contextRef="ID_0" xml:lang="da">Revitotal Statsautoriseret Revisionsfirma</gsd:NameOfSubmittingEnterprise><gsd:PrecedingReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2023-02-01</gsd:PrecedingReportingPeriodStartDate><gsd:PredingReportingPeriodEndDate contextRef="ID_0" xml:lang="da">2024-01-31</gsd:PredingReportingPeriodEndDate><gsd:ReportingPeriodEndDate contextRef="ID_0" xml:lang="da">2025-01-31</gsd:ReportingPeriodEndDate><gsd:ReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2024-02-01</gsd:ReportingPeriodStartDate><mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs contextRef="ID_0" xml:lang="da">Selskabets resultatopgørelse for regnskabsåret 1. februar 2024 - 31. januar 2025 udviser et resultat på kr. 47.316, og selskabets balance pr. 31. januar 2025 udviser en balancesum på kr. 1.923.598, og en egenkapital på kr. 1.918.848.
+ , Udviklingen i aktiviteter og økonomiske forhold
+Selskabets resultatopgørelse for regnskabsåret 1. februar 2024 - 31. januar 2025 udviser et resultat på kr. 47.316, og selskabets balance pr. 31. januar 2025 udviser en balancesum på kr. 1.923.598, og en egenkapital på kr. 1.918.848.
+ </mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs><mrv:DescriptionOfPrimaryActivitiesOfEntity contextRef="ID_0" xml:lang="da">Selskabets væsentligste aktiviteter
+Selskabets væsentlige aktiviteter er at placere gevinsten fra salg af kapitalandele i aktiver, som kan skabe fremtidig drift.
+ </mrv:DescriptionOfPrimaryActivitiesOfEntity><mrv:ManagementsReview contextRef="ID_0" xml:lang="da">Selskabets væsentligste aktiviteter
+Selskabets væsentlige aktiviteter er at placere gevinsten fra salg af kapitalandele i aktiver, som kan skabe fremtidig drift.
+ 
+Udviklingen i aktiviteter og økonomiske forhold
+Selskabets resultatopgørelse for regnskabsåret 1. februar 2024 - 31. januar 2025 udviser et resultat på kr. 47.316, og selskabets balance pr. 31. januar 2025 udviser en balancesum på kr. 1.923.598, og en egenkapital på kr. 1.918.848.
+ 
+Begivenheder efter regnskabsårets afslutning
+Der er efter regnskabsårets afslutning ikke indtruffet begivenheder af væsentlig betydning for selskabets finansielle stilling.
+ </mrv:ManagementsReview><sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="ID_0" xml:lang="da">Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+ </sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement><sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="ID_0" xml:lang="da">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. januar 2025 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. februar 2024 - 31. januar 2025.
+ </sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults><sob:ConfirmationThatFinancialStatementsAreExemptedFromAuditing contextRef="ID_0" xml:lang="da">Betingelserne for at undlade revision af årsregnskabet anses som opfyldt.
+ </sob:ConfirmationThatFinancialStatementsAreExemptedFromAuditing><sob:DateOfApprovalOfAnnualReport contextRef="ID_0" xml:lang="da">2025-02-04</sob:DateOfApprovalOfAnnualReport><sob:IdentificationOfApprovedAnnualReport contextRef="ID_0" xml:lang="da">Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. februar 2024 - 31. januar 2025 for Meesenburg Holding ApS.
+ </sob:IdentificationOfApprovedAnnualReport><sob:ManagementsStatementAboutManagementsReview contextRef="ID_0" xml:lang="da">Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.
+ </sob:ManagementsStatementAboutManagementsReview><sob:PlaceOfSignatureOfStatement contextRef="ID_0" xml:lang="da">Holte</sob:PlaceOfSignatureOfStatement><sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="ID_0" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.
+ </sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting><sob:StatementByExecutiveAndSupervisoryBoards contextRef="ID_0" xml:lang="da">
+Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. februar 2024 - 31. januar 2025 for Meesenburg Holding ApS.
+ 
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+ 
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. januar 2025 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. februar 2024 - 31. januar 2025.
+ 
+Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.
+ 
+Betingelserne for at undlade revision af årsregnskabet anses som opfyldt.
+ 
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+ 
+ 
+Holte, den 4. februar 2025
+ 
+Direktion
+ 
+ 
+ 
+Thomas  Meesenburg
+	 
+ 
+ 
+ 
+ 
+ 
+	 
+ 
+ 
+ 
+ 
+ 
+
+Direktør	 	 
+ 	 	 
+</sob:StatementByExecutiveAndSupervisoryBoards></xbrli:xbrl>

@@ -1,0 +1,150 @@
+3DG HOLDING ApS
+CVR-nr.: 36029498
+Bækvej 23
+8340 Malling
+Årsrapport
+1. juli 2022 - 30. juni 2023
+Årsrapporten er fremlagt og godkendt på selskabets ordinære generalforsamling den
+30/10/2023
+Dennis Clausen Pedersen
+Dirigent
+Indhold
+Virksomhedsoplysninger
+Virksomhedsoplysninger
+Påtegninger
+Ledelsespåtegning
+Årsregnskab
+Anvendt regnskabspraksis
+Resultatopgørelse
+Balance
+Egenkapitalopgørelse
+Noter
+Virksomhedsoplysninger
+Virksomheden | 3DG HOLDING ApS
+Bækvej 23
+8340 Malling
+e-mailadresse: | cea@3dg.dk
+CVR-nr.: | 36029498
+Regnskabsår: | 01/07/2022 - 30/06/2023
+Ledelsespåtegning
+Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsperioden 01. juli 2022 - 30. juni 2023 for 3DG HOLDING ApS.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er ledelsens opfattelse, at årsregnskabet giver et retvisende billede af virksomhedens aktiver, passiver og finansielle stilling samt af resultatet.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Ledelsen anser betingelserne for at udelade revision for opfyldt.
+Malling, den
+30/10/2023
+Direktion
+Christian Esbo Agergaard
+Anvendt regnskabspraksis
+Årsrapporten er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for Regnskabsklasse B.
+Generelt
+Årsregnskab er aflagt i DKK.
+Generelt om indregning og måling
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes. Herudover indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris.
+Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening,herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen.
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde
+selskabet, og aktivets værdi kan måles pålideligt.
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå
+selskabet, og forpligtelsens værdi kan måles pålideligt.
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor.
+Resultatopgørelse
+Resultatopgørelse
+Skat af årets resultat
+Skat af årets resultat, som består af årets aktuelle skat og forskydning i udskudt skat, indregnes i
+resultatopgørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del,der kan henføres til posteringer direkte på egenkapitalen.
+Balance
+Kapitalandele i dattervirksomheder og associerede virksomheder
+Kapitalandele i dattervirksomheder og associerede virksomheder måles til kostpris.
+Tilgodehavender
+Tilgodehavender indregnes i balancen til amortiseret kostpris, hvilket i al væsentlighed svarer til
+pålydende værdi. Der nedskrives til imødegåelse af forventede tab.
+Udskudte skatteaktiver og -forpligtelser
+Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellem
+regnskabsmæssig og skattemæssig værdi af aktiver og forpligtelser, opgjort på grundlag af den planlagte anvendelse af aktivet, henholdsvis afvikling af forpligtelsen.
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud, måles til den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat af fremtidig indtjening eller ved modregning i udskudte skatteforpligtelser inden for samme juridiske skatteenhed..
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat.
+Ændring i udskudt skat, som følge af ændringer i skattesatser, indregnes i resultatopgørelsen.
+Aktuelle skattetilgodehavender og -forpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+Tillæg og godtgørelse under acontoskatteordningen indregnes i resultatopgørelsen under
+finansielle poster.
+Finansielle gældsforpligtelser
+Øvrige gældsforpligtelser måles til amortiseret kostpris, der i al væsentlighed svarer til nominel værdi.
+Resultatopgørelse
+1. jul. 2022 - 30. jun. 2023
+Note | 2022/23 | 2021/22
+kr. | kr.
+Bruttofortjeneste/Bruttotab | 0 | 0
+Resultat af ordinær primær drift | 0 | 0
+Øvrige finansielle omkostninger | -9 | -55
+Ordinært resultat før skat | -9 | -55
+Skat af årets resultat | 1 | 2 | 12
+Årets resultat | -7 | -43
+Forslag til resultatdisponering
+Overført resultat | -7 | -43
+I alt | -7 | -43
+Balance 30. juni 2023
+Aktiver
+Note | 2022/23 | 2021/22
+kr. | kr.
+Kapitalandele i associerede virksomheder | 41.400 | 41.400
+Finansielle anlægsaktiver i alt | 2 | 41.400 | 41.400
+Anlægsaktiver i alt | 41.400 | 41.400
+Udskudte skatteaktiver | 214 | 212
+Tilgodehavender i alt | 214 | 212
+Likvide beholdninger | 6.757 | 6.766
+Omsætningsaktiver i alt | 6.971 | 6.978
+Aktiver i alt | 48.371 | 48.378
+Balance 30. juni 2023
+Passiver
+Note | 2022/23 | 2021/22
+kr. | kr.
+Registreret kapital mv. | 50.000 | 50.000
+Overført resultat | -1.629 | -1.622
+Egenkapital i alt | 48.371 | 48.378
+Passiver i alt | 48.371 | 48.378
+Egenkapitalopgørelse
+1. jul. 2022 - 30. jun. 2023
+Registreret kapital mv. | Overført resultat | I alt
+kr. | kr. | kr.
+Egenkapital, primo | 50.000 | -1.622 | 48.378
+Årets resultat | -7 | -7
+Egenkapital, ultimo | 50.000 | -1.629 | 48.371
+Noter
+1. Skat af årets resultat
+2022/23 | 2021/22
+kr. | kr.
+Aktuel skat | 0 | 0
+Ændring af udskudt skat | -2 | -10
+Regulering vedrørende tidligere år | 0 | 0
+-2 | -10
+2. Finansielle anlægsaktiver i alt
+Kapitalandele i associerede virksomheder
+kr.
+Kostpris primo | 41.400
+Tilgang | 0
+Afgang | 0
+Kostpris ultimo | 41.400
+Regnskabsmæssig værdi ultimo | 41.400
+Kapitalandele i associeret virksomhed omfatter:
+Navn, retsform og hjemsted | Ejerandel | Egenkapital | Årets resultat
+Sunday Studio ApS, Århus | 50% | 192.241 | 157.557
+3. Yderligere oplysninger om aktiviteter mv.
+Hovedaktiviteter
+Selskabets hovedaktivitet består i at drive holdingvirksomhed og dermed beslægtet
+virksomhed.
+Udviklingen i aktiviteter og økonomiske forhold
+Årets resultat og økonomiske udvikling blev som forventet
+Begivenheder efter regnskabets afslutning
+Efter regnskabsårets afslutning er der ikke indtruffet begivenheder, som vil kunne forrykke
+selskabets finansielle stilling væsentligt
+4. Oplysning om ejerskab
+Ejerforhold
+Selskabet har registreret følgende anpartshaver med mere end 5% af anpartskapitalens stemmerettigheder eller pålydende værdi:
+Christian Esbo Agergaard
+Bækvej 23
+8340 Malling.
+5. Information om gennemsnitligt antal ansatte
+2022/23
+Gennemsnitligt antal ansatte | 0

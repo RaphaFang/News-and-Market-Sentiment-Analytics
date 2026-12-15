@@ -1,0 +1,88 @@
+chars 17339 wall 35.2
+prompt_tokens 7110 prompt_s 0.2 out_tokens 914 out_s 35.0 load_s 0.0
+thinking_chars 0
+{
+ "profit_loss": {
+  "as_shown": "528.214",
+  "scale": "units",
+  "evidence": "Ordinært resultat efter skat | 528.214 | -69.055"
+ },
+ "equity": {
+  "as_shown": "5.500.173",
+  "scale": "units",
+  "evidence": "Egenkapital i alt | 5.500.173 | 4.971.959"
+ },
+ "total_assets": {
+  "as_shown": "6.454.307",
+  "scale": "units",
+  "evidence": "Aktiver i alt | 6.454.307 | 5.863.718"
+ },
+ "gross_profit": {
+  "as_shown": "584.182",
+  "scale": "units",
+  "evidence": "Bruttofortjeneste | 584.182 | -145.437"
+ },
+ "cash": {
+  "as_shown": "1.833.978",
+  "scale": "units",
+  "evidence": "Likvide beholdninger | 1.833.978 | 1.036.782"
+ },
+ "short_term_liabilities": {
+  "as_shown": "783.266",
+  "scale": "units",
+  "evidence": "Kortfristede gældsforpligtelser i alt | 783.266 | 806.325"
+ },
+ "avg_employees": {
+  "status": "not_stated",
+  "value": null,
+  "evidence": "Gennemsnitligt antal beskæftigede medarbejdere | 1 | 1"
+ },
+ "auditor_assistance": {
+  "value": "none",
+  "evidence": "Vi har opstillet årsregnskabet for ASEK A/S for regnskabsåret 1. april 2024 - 31. marts 2025 på grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt."
+ },
+ "going_concern_uncertainty": {
+  "value": "no",
+  "evidence": "Der har ikke været usikkerhed ved indregning og måling."
+ },
+ "assets_pledged": {
+  "value": "no",
+  "evidence": null
+ },
+ "pledge_amounts": [
+  {
+   "as_shown": null,
+   "scale": null,
+   "evidence": null
+  }
+ ],
+ "lease_obligation": {
+  "value": "no",
+  "evidence": null
+ },
+ "annual_lease_amount": {
+  "as_shown": null,
+  "scale": null,
+  "evidence": null
+ },
+ "operating_status": {
+  "value": "active",
+  "evidence": "Selskabets aktivitet har i lighed med tidligere år bestået i udlejning af ejendomme."
+ },
+ "funding_dependency": [
+  {
+   "item": "none_mentioned",
+   "evidence": null
+  }
+ ],
+ "risk_factors": [
+  {
+   "item": "none_mentioned",
+   "evidence": null
+  }
+ ],
+ "outlook": {
+  "value": "positive",
+  "evidence": "Ledelsen anser årets resultat for tilfredsstillende."
+ }
+}

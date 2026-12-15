@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?instance-generator id="www.multiregnskab.dk" version="2021.02.01" creationdate="2025-05-07T09:05:12+02:00"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:dst="http://xbrl.dcca.dk/dst"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns:ref="http://www.xbrl.org/2006/ref"
+            xmlns:xh11d="http://www.w3.org/1999/xhtml/datatypes/"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2010-04-20"
+            xmlns:lnk="http://www.xbrl.org/2003/linkbase"
+            xmlns:xbrldt="http://xbrl.org/2005/xbrldt"
+            xmlns:basis="http://xbrl.dcca.dk/Regnskab%202.0%20Basis"
+            xmlns:ifrs="http://xbrl.iasb.org/taxonomy/2009-04-01/ifrs"
+            xmlns:ix="http://www.xbrl.org/2008/inlineXBRL"
+            xmlns:xhtml="http://www.w3.org/1999/xhtml"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:xl="http://www.xbrl.org/2003/XLink"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:xs="http://www.w3.org/2001/XMLSchema"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+  <lnk:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20201001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20201001.xsd" xlink:type="simple"/>
+  <!-- This year period -->
+  <xbrli:context id="typeriod">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:startDate>2024-05-17</xbrli:startDate>
+      <xbrli:endDate>2024-12-31</xbrli:endDate>
+    </xbrli:period>
+  </xbrli:context>
+  <!-- This year instant -->
+  <xbrli:context id="tyinstant">
+    <xbrli:entity>
+      <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+      <xbrli:instant>2024-12-31</xbrli:instant>
+    </xbrli:period>
+  </xbrli:context>
+  <!-- Contexts for result distribution - ResultDistributionDimension RetainedEarningsMember -->
+  <xbrli:context id="crd1ty">
+    <xbrli:entity>
+       <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+       <xbrli:startDate>2024-05-17</xbrli:startDate>
+       <xbrli:endDate>2024-12-31</xbrli:endDate>
+    </xbrli:period>
+    <xbrli:scenario>
+       <xbrldi:explicitMember dimension="fsa:ResultDistributionDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <!-- Currency -->
+  <xbrli:unit id="unitdkk">
+    <xbrli:measure>iso4217:DKK</xbrli:measure>
+  </xbrli:unit>
+  <xbrli:unit id="unitpure">
+    <xbrli:measure>xbrli:pure</xbrli:measure>
+  </xbrli:unit>
+  <!-- Contexts for executive board -->
+  <xbrli:context id="e1">
+     <xbrli:entity>
+           <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+     </xbrli:entity>
+     <xbrli:period>
+         <xbrli:startDate>2024-05-17</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+     </xbrli:period>
+     <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+             <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+     </xbrli:scenario>
+  </xbrli:context>
+  <!-- Contexts for supervisory board -->
+  <!-- Members of executive board -->
+  <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="e1" xml:lang="da">Katrine Nerup Kuhberg</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+  <cmn:TitleOfMemberOfExecutiveBoard contextRef="e1" xml:lang="da">ADM. DIR.</cmn:TitleOfMemberOfExecutiveBoard>
+  <!-- Members of supervisory board -->
+  <!-- Report basics -->
+  <gsd:InformationOnTypeOfSubmittedReport basis:version="3" contextRef="typeriod" xml:lang="da">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+  <gsd:ReportingPeriodStartDate contextRef="typeriod">2024-05-17</gsd:ReportingPeriodStartDate>
+  <gsd:ReportingPeriodEndDate contextRef="typeriod">2024-12-31</gsd:ReportingPeriodEndDate>
+  <gsd:DateOfGeneralMeeting contextRef="typeriod">2025-05-07</gsd:DateOfGeneralMeeting>
+  <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="typeriod" xml:lang="da">Katrine Nerup Kuhberg</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+  <!-- Auditor -->
+  <!-- Auditors statement -->
+  <cmn:TypeOfAuditorAssistance contextRef="typeriod">Ingen bistand</cmn:TypeOfAuditorAssistance>
+  <!-- Submitting enterprise -->
+  <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="typeriod">44841967</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+  <gsd:NameOfSubmittingEnterprise contextRef="typeriod" xml:lang="da">Kalibrér ApS</gsd:NameOfSubmittingEnterprise>
+  <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="typeriod" xml:lang="da">Gammel Jernbanevej 46, 1. tv</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+  <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="typeriod" xml:lang="da">2500 Valby</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+  <!-- Reporting entity -->
+  <gsd:IdentificationNumberCvrOfReportingEntity contextRef="typeriod">44841967</gsd:IdentificationNumberCvrOfReportingEntity>
+  <gsd:NameOfReportingEntity contextRef="typeriod" xml:lang="da">Kalibrér ApS</gsd:NameOfReportingEntity>
+  <gsd:AddressOfReportingEntityStreetName contextRef="typeriod" xml:lang="da">Gammel Jernbanevej</gsd:AddressOfReportingEntityStreetName>
+  <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="typeriod" xml:lang="da">46, 1. tv</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+  <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="typeriod" xml:lang="da">2500</gsd:AddressOfReportingEntityPostCodeIdentifier>
+  <gsd:AddressOfReportingEntityDistrictName contextRef="typeriod" xml:lang="da">Valby</gsd:AddressOfReportingEntityDistrictName>
+  <gsd:AddressOfReportingEntityCountryIdentificationCode contextRef="typeriod">DK</gsd:AddressOfReportingEntityCountryIdentificationCode>
+  <gsd:AddressOfReportingEntityCountry contextRef="typeriod">Danmark</gsd:AddressOfReportingEntityCountry>
+  <gsd:DateOfFoundationOfReportingEntity contextRef="typeriod">2024-05-17</gsd:DateOfFoundationOfReportingEntity>
+  <!-- Statement of executive - Ledelsespåtegning -->
+  <sob:PlaceOfSignatureOfStatement contextRef="typeriod" xml:lang="da">Valby</sob:PlaceOfSignatureOfStatement>
+  <sob:DateOfApprovalOfAnnualReport contextRef="typeriod">2025-05-07</sob:DateOfApprovalOfAnnualReport>
+  <sob:TheReportingEntityAppliesTheExceptionConcerningOptingOutOfTheStatementByManagementEtc contextRef="typeriod">false</sob:TheReportingEntityAppliesTheExceptionConcerningOptingOutOfTheStatementByManagementEtc>
+  <sob:IdentificationOfApprovedAnnualReport contextRef="typeriod" xml:lang="da">Direktionen har dags dato behandlet og godkendt årsrapporten for 
+regnskabsåret 17. maj 2024 - 31. december 2024 for Kalibrér ApS</sob:IdentificationOfApprovedAnnualReport>
+  <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="typeriod" xml:lang="da">Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+  <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="typeriod" xml:lang="da">Jeg anser den valgte regnskabspraksis for hensigtsmæssig og årsregnskabet 
+giver efter min opfattelse et retvisende billede af selskabets aktiver og 
+passiver, finansielle stilling samt resultatet.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+  <sob:ConfirmationThatFinancialStatementsAreExemptedFromAuditing contextRef="typeriod" xml:lang="da">Årsrapporten er ikke revideret. Ledelsen erklærer, at betingelserne herfor 
+er opfyldt.</sob:ConfirmationThatFinancialStatementsAreExemptedFromAuditing>
+  <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="typeriod" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+  <sob:ManagementsStatementAboutManagementsReview contextRef="typeriod" xml:lang="da">Ledelsesberetningen indeholder efter min opfattelse en retvisende 
+redegørelse for de forhold, beretningen omhandler.</sob:ManagementsStatementAboutManagementsReview>
+  <sob:StatementOnOptingOutOfAuditingFinancialStatementsInNextReportingPeriodDueToExemption contextRef="typeriod" xml:lang="da">Generalforsamlingen har besluttet at fravælge revision for den kommende regnskabsperiode og oplyser at selskabet opfylder betingelserne herfor.</sob:StatementOnOptingOutOfAuditingFinancialStatementsInNextReportingPeriodDueToExemption>
+  <!-- Managements review - Ledelsesberetning -->
+  <mrv:DescriptionOfPrimaryActivitiesOfEntity contextRef="typeriod" xml:lang="da">Selskabets formål er at drive virksomhed med investering i aktier og 
+anparter, samt enhver i forbindelse hermed stående virksomhed</mrv:DescriptionOfPrimaryActivitiesOfEntity>
+  <mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs contextRef="typeriod" xml:lang="da">Årets resultat anses for tilfredsstillende.</mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs>
+  <mrv:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod contextRef="typeriod" xml:lang="da">Der er ikke efter balancedagen indtruffet begivenheder af væsentlig 
+betydning for virksomhedens finansielle stilling.</mrv:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod>
+  <!-- Accounting policies - Anvendt regnskabspraksis -->
+  <fsa:ClassOfReportingEntity contextRef="typeriod" xml:lang="da">Regnskabsklasse B</fsa:ClassOfReportingEntity>
+  <fsa:InformationOnReportingClassOfEntity contextRef="typeriod" xml:lang="da">Årsrapporten for Kalibrér ApS er aflagt i overensstemmelse med 
+årsregnskabslovens bestemmelser for klasse B-virksomheder. </fsa:InformationOnReportingClassOfEntity>
+  <fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="typeriod" xml:lang="da">Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes. 
+Herudover indregnes værdireguleringer af finansielle aktiver og 
+forpligtelser, der måles til dagsværdi eller amortiseret kostpris. 
+Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt 
+for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og 
+hensatte forpligtelser samt tilbageførsler som følge af ændrede 
+regnskabsmæssige skøn af beløb, der tidligere har været indregnet i 
+resultatopgørelsen.
+
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige 
+økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles 
+pålideligt.
+
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige 
+økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles 
+pålideligt.
+
+Ved første indregning måles aktiver og forpligtelser til kostpris. 
+Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt 
+regnskabspost nedenfor.</fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="typeriod" xml:lang="da">Selskabet anvender bestemmelsen i årsregnskabslovens § 32, hvorefter 
+selskabets omsætning ikke er oplyst.
+
+Bruttofortjeneste er et sammendrag af nettoomsætning og andre eksterne 
+omkostninger.
+
+Andre eksterne omkostninger omfatter omkostninger til administration.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="typeriod" xml:lang="da">Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de 
+beløb, der vedrører regnskabsåret.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="typeriod" xml:lang="da">Skat af årets resultat består af årets aktuelle skat og forskydning i 
+udskudt skat og indregnes i resultatopgørelsen med den del, der kan 
+henføres til årets resultat, og direkte på egenkapitalen med den del, der 
+kan henføres til posteringer direkte på egenkapitalen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates contextRef="typeriod" xml:lang="da">Kapitalandele i associerede virksomheder måles til kostpris. I tilfælde, 
+hvor kostprisen overstiger genindvindingsværdien, nedskrives til denne 
+lavere værdi.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestments contextRef="typeriod" xml:lang="da">Andre værdipapirer og kapitalandele måles til kostpris. I tilfælde, hvor 
+kostprisen overstiger genindvindingsværdien, nedskrives til denne lavere 
+værdi.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestments>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="typeriod" xml:lang="da">Tilgodehavender indregnes i balancen til amortiseret kostpris, hvilket i al 
+væsentlighed svarer til pålydende værdi. Der nedskrives til imødegåelse af 
+forventede tab.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="typeriod" xml:lang="da">Likvide beholdninger omfatter indeståender i pengeinstitutter.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="typeriod" xml:lang="da">Gældsforpligtelser måles til amortiseret kostpris, der i al væsentlighed 
+svarer til nominel værdi.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="typeriod" xml:lang="da">Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i 
+balancen som beregnet skat af årets skattepligtige indkomst, reguleret for 
+skat af tidligere års skattepligtige indkomster samt for betalte 
+acontoskatter.
+
+Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige 
+forskelle mellem regnskabsmæssig og skattemæssig værdi af aktiver og 
+forpligtelser opgjort på grundlag af den planlagte anvendelse af aktivet 
+henholdsvis afvikling af forpligtelsen.
+
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget 
+skattemæssigt underskud, måles til den værdi, hvortil aktivet forventes at 
+kunne realiseres, enten ved udligning i skat af fremtidig indtjening eller 
+ved modregning i udskudte skatteforpligtelser inden for samme juridiske 
+skatteenhed. Eventuelle udskudte nettoskatteaktiver måles til 
+nettorealisationsværdi.
+
+Udskudt skat måles på grundlag af de skatteregler og skattesatser i de 
+respektive lande, der med balancedagens lovgivning vil være gældende, når 
+den udskudte skat forventes udløst som aktuel skat.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+  <fsa:AverageNumberOfEmployees contextRef="typeriod" decimals="INF" unitRef="unitpure">0</fsa:AverageNumberOfEmployees>
+  <fsa:SelectedElementsFromReportingClassC contextRef="typeriod" xml:lang="da">true</fsa:SelectedElementsFromReportingClassC>
+  <fsa:SelectedElementsFromReportingClassD contextRef="typeriod" xml:lang="da">false</fsa:SelectedElementsFromReportingClassD>
+  <!-- Results -->
+  <fsa:GrossProfitLoss contextRef="typeriod" decimals="0" unitRef="unitdkk">-4148</fsa:GrossProfitLoss>
+  <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="typeriod" decimals="0" unitRef="unitdkk">-4148</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+  <fsa:CurrentTaxExpense contextRef="typeriod" decimals="0" unitRef="unitdkk">0</fsa:CurrentTaxExpense>
+  <fsa:TaxExpense contextRef="typeriod" decimals="0" unitRef="unitdkk">0</fsa:TaxExpense>
+  <fsa:ProfitLoss contextRef="typeriod" decimals="0" unitRef="unitdkk">-4148</fsa:ProfitLoss>
+  <!-- Distribution -->
+  <fsa:ProfitLoss contextRef="crd1ty" decimals="0" unitRef="unitdkk">-4148</fsa:ProfitLoss>
+  <!-- Assets -->
+  <fsa:LongtermInvestmentsInAssociates contextRef="tyinstant" decimals="0" unitRef="unitdkk">8000</fsa:LongtermInvestmentsInAssociates>
+  <fsa:LongtermInvestmentsAndReceivables contextRef="tyinstant" decimals="0" unitRef="unitdkk">8000</fsa:LongtermInvestmentsAndReceivables>
+  <fsa:NoncurrentAssets contextRef="tyinstant" decimals="0" unitRef="unitdkk">8000</fsa:NoncurrentAssets>
+  <fsa:CashAndCashEquivalents contextRef="tyinstant" decimals="0" unitRef="unitdkk">27852</fsa:CashAndCashEquivalents>
+  <fsa:CurrentAssets contextRef="tyinstant" decimals="0" unitRef="unitdkk">27852</fsa:CurrentAssets>
+  <fsa:Assets contextRef="tyinstant" decimals="0" unitRef="unitdkk">35852</fsa:Assets>
+  <!-- Liabilities -->
+  <fsa:ContributedCapital contextRef="tyinstant" decimals="0" unitRef="unitdkk">40000</fsa:ContributedCapital>
+  <fsa:RetainedEarnings contextRef="tyinstant" decimals="0" unitRef="unitdkk">-4148</fsa:RetainedEarnings>
+  <fsa:Equity contextRef="tyinstant" decimals="0" unitRef="unitdkk">35852</fsa:Equity>
+  <fsa:LiabilitiesOtherThanProvisions contextRef="tyinstant" decimals="0" unitRef="unitdkk">0</fsa:LiabilitiesOtherThanProvisions>
+  <fsa:LiabilitiesAndEquity contextRef="tyinstant" decimals="0" unitRef="unitdkk">35852</fsa:LiabilitiesAndEquity>
+  <!-- StatementOfChangesInEquity - Primo -->
+  <!-- StatementOfChangesInEquity PRIMO Equity -->
+  <xbrli:context id="cg901">
+    <xbrli:entity>
+       <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+       <xbrli:instant>2024-05-17</xbrli:instant>
+    </xbrli:period>
+    <xbrli:scenario>
+       <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <fsa:Equity contextRef="cg901" decimals="0" unitRef="unitdkk">40000</fsa:Equity>
+  <!-- StatementOfChangesInEquity YEAR ProfitLoss -->
+  <xbrli:context id="cg902">
+    <xbrli:entity>
+       <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+       <xbrli:startDate>2024-05-17</xbrli:startDate>
+       <xbrli:endDate>2024-12-31</xbrli:endDate>
+    </xbrli:period>
+    <xbrli:scenario>
+       <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <fsa:ProfitLoss contextRef="cg902" decimals="0" unitRef="unitdkk">-4148</fsa:ProfitLoss>
+  <!-- StatementOfChangesInEquity - Ultimo -->
+  <!-- StatementOfChangesInEquity ULTIMO Equity -->
+  <xbrli:context id="cg903">
+    <xbrli:entity>
+       <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+       <xbrli:instant>2024-12-31</xbrli:instant>
+    </xbrli:period>
+    <xbrli:scenario>
+       <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <fsa:Equity contextRef="cg903" decimals="0" unitRef="unitdkk">40000</fsa:Equity>
+  <!-- StatementOfChangesInEquity ULTIMO Equity -->
+  <xbrli:context id="cg904">
+    <xbrli:entity>
+       <xbrli:identifier scheme="http://www.dcca.dk/cvr">44841967</xbrli:identifier>
+    </xbrli:entity>
+    <xbrli:period>
+       <xbrli:instant>2024-12-31</xbrli:instant>
+    </xbrli:period>
+    <xbrli:scenario>
+       <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </xbrli:scenario>
+  </xbrli:context>
+  <fsa:Equity contextRef="cg904" decimals="0" unitRef="unitdkk">-4148</fsa:Equity>
+  <!-- Note -->
+  <fsa:DisclosureOfMortgagesAndCollaterals contextRef="typeriod" xml:lang="da">Selskabet har ingen pantsætninger eller sikkerhedsstillelser.</fsa:DisclosureOfMortgagesAndCollaterals>
+</xbrli:xbrl>

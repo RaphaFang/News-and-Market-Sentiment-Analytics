@@ -1,0 +1,123 @@
+KVCR A/S
+CVR-nr.: 38995537
+Havnegade 26
+7680 Thyborøn
+Årsrapport
+1. januar 2023 - 31. december 2023
+Årsrapporten er fremlagt og godkendt på selskabets ordinære generalforsamling den
+21/03/2024
+Leif Knak
+Dirigent
+Indhold
+Virksomhedsoplysninger
+Virksomhedsoplysninger
+Påtegninger
+Ledelsespåtegning
+Ledelsesberetning
+Ledelsesberetning
+Årsregnskab
+Anvendt regnskabspraksis
+Resultatopgørelse
+Balance
+Noter
+Virksomhedsoplysninger
+Virksomheden | KVCR A/S
+Havnegade 26
+7680 Thyborøn
+CVR-nr.: | 38995537
+Regnskabsår: | 01/01/2023 - 31/12/2023
+Ledelsespåtegning
+Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsperioden 01. januar 2023 - 31. december 2023 for KVCR A/S.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er ledelsens opfattelse, at årsregnskabet giver et retvisende billede af virksomhedens aktiver, passiver og finansielle stilling samt af resultatet.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Ledelsen anser betingelserne for at udelade revision for opfyldt.
+Thyborøn, den
+15/03/2024
+Direktion
+Jean Vad Christensen
+Bestyrelse
+Lars Graff Vohnsen | Andi Knak
+Leif Knak | Jean Vad Christensen
+Ledelsesberetning
+Selskabets væsentligste aktiviteter
+Selskabets aktiviteter er at eje kapitalandele i Brygge Partners 1 A/S.
+Udvikling i aktiviteter og økonomiske forhold
+Årets resultat i 2023 udgør 8.637 tkr. Årets resultat anses for tilfredsstillende.
+Begivenheder efter regnskabsårets afslutning
+Der er efter regnskabsårets afslutning ikke indtruffet begivenheder, som væsentligt vil kunne påvirke selskabets finansielle stilling.
+Anvendt regnskabspraksis
+Årsrapporten er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for Regnskabsklasse B.
+RESULTATOPGØRELSEN
+Bruttofortjeneste eller -tab
+Bruttofortjeneste eller – tab omfatter andre eksterne omkostninger
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger, der vedrører virksomhedens primære aktiviteter, herunder kontorholdsomkostninger mv.
+Finansielle indtægter
+Renteindtægter, modtaget udbytte samt kursgevinster på obligationer og aktier.
+Finansielle omkostninger
+Finansielle omkostninger består af renteomkostninger.
+BALANCEN
+Finansielle anlægsaktiver
+Andre værdipapirer og kapitalandele måles til kostpris. Kapitalandelene nedskrives til genindvindingsværdi, hvis denne er lavere end den regnskabsmæssige værdi.
+Tilgodehavender
+Tilgodehavender måles til nominel værdi reduceret med nedskrivning til imødegåelse af forventede tab.
+Likvide beholdninger
+Likvide beholdninger omfatter kontante beholdninger og bankindestående.
+Gældsforpligtelser
+Gæld måles til nominel restgæld.
+Resultatopgørelse
+1. jan. 2023 - 31. dec. 2023
+Note | 2023 | 2022
+kr. | kr.
+Bruttofortjeneste/Bruttotab | 0 | 0
+Personaleomkostninger | 1 | 0 | 0
+Af- og nedskrivninger af materielle og immaterielle anlægsaktiver | 0 | 0
+Resultat af ordinær primær drift | 0 | 0
+Andre finansielle indtægter | 8.650.586 | 34.695
+Øvrige finansielle omkostninger | -327 | -4.102
+Ordinært resultat før skat | 8.650.259 | 30.593
+Skat af årets resultat | -13.684 | -7.062
+Årets resultat | 8.636.575 | 23.531
+Forslag til resultatdisponering
+Overført resultat | 8.636.575 | 23.531
+I alt | 8.636.575 | 23.531
+Balance 31. december 2023
+Aktiver
+Note | 2023 | 2022
+kr. | kr.
+Andre værdipapirer og kapitalandele | 2.830.500 | 2.830.500
+Finansielle anlægsaktiver i alt | 2.830.500 | 2.830.500
+Anlægsaktiver i alt | 2.830.500 | 2.830.500
+Andre tilgodehavender | 6.562.058 | 1.769.438
+Tilgodehavender i alt | 6.562.058 | 1.769.438
+Likvide beholdninger | 36.092 | 382
+Omsætningsaktiver i alt | 6.598.150 | 1.769.820
+Aktiver i alt | 9.428.650 | 4.600.320
+Balance 31. december 2023
+Passiver
+Note | 2023 | 2022
+kr. | kr.
+Registreret kapital mv. | 500.000 | 500.000
+Overført resultat | 8.918.966 | 282.392
+Egenkapital i alt | 9.418.966 | 782.392
+Skyldig selskabsskat | 3.684 | 1.214
+Anden gæld, herunder skyldige skatter og skyldige bidrag til social sikring | 6.000 | 3.816.714
+Kortfristede gældsforpligtelser i alt | 9.684 | 3.817.928
+Gældsforpligtelser i alt | 9.684 | 3.817.928
+Passiver i alt | 9.428.650 | 4.600.320
+Noter
+1. Personaleomkostninger
+2023 | 2022
+kr. | kr.
+Løn og gager | 0 | 0
+Pensionsbidrag | 0 | 0
+Andre omkostninger til social sikring | 0 | 0
+0 | 0
+2. Oplysning om eventualforpligtelser
+Ingen.
+3. Oplysning om sikkerhedsstillelser og aktiver pantsat som sikkerhed
+Ingen.
+4. Information om gennemsnitligt antal ansatte
+2023
+Gennemsnitligt antal ansatte | 0

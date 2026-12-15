@@ -1,0 +1,327 @@
+Kalvebod Brygge 39, 4., 1560 København V
+CVR-nr. 39 71 20 91
+Årsrapport 2024
+Godkendt på selskabets ordinære generalforsamling den 27. maj 2025
+Dirigent:
+...................................................
+Thomas Esben Khan
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+dokumentnøgle:
+Penneo
+Indhold
+Ledelsespåtegning | 2
+Den uafhængige revisors revisionspåtegning | 3
+Ledelsesberetning | 5
+Oplysninger om selskabet | 5
+Årsregnskab 1. januar - 31. december | 7
+Resultatopgørelse | 7
+Balance | 8
+Egenkapitalopgørelse | 9
+Noter | 10
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+dokumentnøgle:
+Penneo
+Ledelsespåtegning
+Bestyrelse og direktion har dags dato behandlet og godkendt årsrapporten for FORE CPH Bolig I
+Holdco ApS for regnskabsåret 1. januar - 31. december 2024.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og
+finansielle stilling pr. 31. december 2024 samt af resultatet af selskabets aktiviteter for regnskabs-
+året 1. januar - 31. december 2024.
+Det er endvidere vores opfattelse, at ledelsesberetningen indeholder en retvisende redegørelse for de
+forhold, beretningen omhandler.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+København, den 27. maj 2025
+Direktion:
+Thomas Esben Khan
+Bestyrelse:
+Jesper Ronald Petersen | Karsten Søholm | Thomas Kjærgaard Boesen
+formand
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+Niels Henrik Nygaard | Dennis Nørgaard Hansen | Søren Henning Johnsen
+dokumentnøgle:
+Mikkelsen
+Penneo
+Philip Christian Nymann
+Jensen
+Den uafhængige revisors revisionspåtegning
+Til kapitalejerne i FORE CPH Bolig I Holdco ApS
+Konklusion
+Vi har revideret årsregnskabet for FORE CPH Bolig I Holdco ApS for regnskabsåret 1. januar - 31.
+december 2024, der omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder
+anvendt regnskabspraksis. Årsregnskabet udarbejdes efter årsregnskabsloven.
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og
+finansielle stilling pr. 31. december 2024 samt af resultatet af selskabets aktiviteter for regnskabs-
+året 1. januar - 31. december 2024 i overensstemmelse med årsregnskabsloven.
+Grundlag for konklusion
+Vi har udført vores revision i overensstemmelse med internationale standarder om revision og de
+yderligere krav, der er gældende i Danmark. Vores ansvar ifølge disse standarder og krav er nærmere
+beskrevet i revisionspåtegningens afsnit "Revisors ansvar for revisionen af årsregnskabet". Det er
+vores opfattelse, at det opnåede revisionsbevis er tilstrækkeligt og egnet som grundlag for vores kon-
+klusion.
+Uafhængighed
+Vi er uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for
+Accountants' internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere
+etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i hen-
+hold til disse krav og IESBA Code.
+Ledelsens ansvar for årsregnskabet
+Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overens-
+stemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som le-
+delsen anser for nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset om
+denne skyldes besvigelser eller fejl.
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at
+fortsætte driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt at udar-
+bejde årsregnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten
+har til hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at
+gøre dette. | dokumentnøgle:
+Revisors ansvar for revisionen af årsregnskabet
+Penneo
+Vores mål er at opnå høj grad af sikkerhed for, om årsregnskabet som helhed er uden væsentlig fejlin-
+[...]
+ninger, som regnskabsbrugerne træffer på grundlag af årsregnskabet.
+Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og
+de yderligere krav, der er gældende i Danmark, foretager vi faglige vurderinger og opretholder profes-
+sionel skepsis under revisionen. Herudover:
+ | Identificerer og vurderer vi risikoen for væsentlig fejlinformation i årsregnskabet, uanset om
+denne skyldes besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på
+disse risici samt opnår revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for
+vores konklusion. Risikoen for ikke at opdage væsentlig fejlinformation forårsaget af besvigelser
+er højere end ved væsentlig fejlinformation forårsaget af fejl, idet besvigelser kan omfatte sam-
+mensværgelser, dokumentfalsk, bevidste udeladelser, vildledning eller tilsidesættelse af intern
+kontrol.
+ | Opnår vi forståelse af den interne kontrol med relevans for revisionen for at kunne udforme revi-
+sionshandlinger, der er passende efter omstændighederne, men ikke for at kunne udtrykke en
+konklusion om effektiviteten af selskabets interne kontrol.
+Den uafhængige revisors revisionspåtegning
+ | Tager vi stilling til, om den regnskabspraksis, som er anvendt af ledelsen, er passende, samt om
+de regnskabsmæssige skøn og tilknyttede oplysninger, som ledelsen har udarbejdet, er rimelige.
+ | Konkluderer vi, om ledelsens udarbejdelse af årsregnskabet på grundlag af regnskabsprincippet
+om fortsat drift er passende, samt om der på grundlag af det opnåede revisionsbevis er væsentlig
+usikkerhed forbundet med begivenheder eller forhold, der kan skabe betydelig tvivl om selskabets
+evne til at fortsætte driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal vi i vores
+revisionspåtegning gøre opmærksom på oplysninger herom i årsregnskabet eller, hvis sådanne
+oplysninger ikke er tilstrækkelige, modificere vores konklusion. Vores konklusion er baseret på
+det revisionsbevis, der er opnået frem til datoen for vores revisionspåtegning. Fremtidige begi-
+venheder eller forhold kan dog medføre, at selskabet ikke længere kan fortsætte driften.
+ | Tager vi stilling til den samlede præsentation, struktur og indhold af årsregnskabet, herunder
+noteoplysningerne, samt om årsregnskabet afspejler de underliggende transaktioner og begiven-
+heder på en sådan måde, at der gives et retvisende billede heraf.
+ | Planlægger og udfører vi revisionen af årsregnskabet for at opnå tilstrækkeligt og egnet revisions-
+bevis vedrørende de konsoliderede finansielle oplysninger for virksomhederne eller forretnings-
+enhederne som grundlag for at udforme en konklusion om årsregnskabet. Vi er ansvarlige for at
+lede, føre tilsyn med og gennemgå det udførte revisionsarbejde. Vi er eneansvarlige for vores re-
+visionskonklusion
+Vi kommunikerer med den øverste ledelse om bl.a. det planlagte omfang og den tidsmæssige place-
+ring af revisionen samt betydelige revisionsmæssige observationer, herunder eventuelle betydelige
+mangler i intern kontrol, som vi identificerer under revisionen.
+Udtalelse om ledelsesberetningen
+Ledelsen er ansvarlig for ledelsesberetningen.
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for
+konklusion med sikkerhed om ledelsesberetningen.
+[...]
+fundet væsentlig fejlinformation i ledelsesberetningen.
+Penneo
+Odense, den 27. maj 2025
+EY Godkendt Revisionspartnerselskab
+CVR-nr. 30 70 02 28
+Morten Schougaard Sørensen
+statsaut. revisor
+mne32129
+Ledelsesberetning
+Oplysninger om selskabet
+Navn | FORE CPH Bolig I Holdco ApS
+Adresse, postnr. by | Kalvebod Brygge 39, 4., 1560 København V
+CVR-nr. | 39 71 20 91
+Stiftet | 6. juli 2018
+Hjemstedskommune | København
+Regnskabsår | 1. januar - 31. december
+Telefon
+Bestyrelse | Jesper Ronald Petersen, formand
+Karsten Søholm
+Thomas Kjærgaard Boesen
+Niels Henrik Nygaard Mikkelsen
+Dennis Nørgaard Hansen
+Søren Henning Johnsen
+Philip Christian Nymann Jensen
+Direktion | Thomas Esben Khan
+Revision | EY Godkendt Revisionspartnerselskab
+Cortex Park Vest 3, 5230 Odense M
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+dokumentnøgle:
+Penneo
+Ledelsesberetning
+Beretning
+Selskabets væsentligste aktiviteter
+Selskabets formål er, direkte eller via besiddelse af kapitalandele i andre selskaber, at drive
+virksomhed med køb, salg, besiddelse samt udlejning af fast ejendom i Danmark og andre aktiviteter i
+relation hertil.
+Udvikling i aktiviteter og økonomiske forhold
+Selskabets resultatopgørelse for 2024 udviser et overskud på 3.330.798 kr. mod et overskud på
+3.639.411 kr. sidste år, og selskabets balance pr. 31. december 2024 udviser en egenkapital på
+42.927.654 kr.
+Ledelsen anser årets resultat for tilfredsstillende.
+Begivenheder efter balancedagen
+Der er efter balancedagen ikke indtruffet begivenheder af væsentlig betydning for selskabets
+finansielle stilling.
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+dokumentnøgle:
+Penneo
+Årsregnskab 1. januar - 31. december
+Resultatopgørelse
+Note | kr. | 2024 | 2023
+Bruttotab | -9.744 | -8.528
+Indtægter af kapitalandele i tilknyttede virksomheder | 3.357.832 | 3.748.166
+Finansielle indtægter | 0 | 6.690
+3 Finansielle omkostninger | -24.915 | -103.155
+Resultat før skat | 3.323.173 | 3.643.173
+4 Skat af årets resultat | 7.625 | -3.762
+Årets resultat | 3.330.798 | 3.639.411
+Forslag til resultatdisponering
+Foreslået udbytte indregnet under egenkapitalen | 0 | 1.800.000
+Reserve for nettoopskrivning efter indre værdis metode | 1.557.832 | 3.748.166
+Overført resultat | 1.772.966 | -1.908.755
+3.330.798 | 3.639.411
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+dokumentnøgle:
+Penneo
+Årsregnskab 1. januar - 31. december
+Balance
+Note | kr. | 2024 | 2023
+AKTIVER
+Anlægsaktiver
+5 Finansielle anlægsaktiver
+Kapitalandele i dattervirksomheder | 42.947.490 | 41.389.658
+42.947.490 | 41.389.658
+Anlægsaktiver i alt
+42.947.490 | 41.389.658
+Omsætningsaktiver
+Tilgodehavender
+Udskudte skatteaktiver | 7.625 | 0
+Tilgodehavende selskabsskat | 712.000 | 0
+Tilgodehavende sambeskatningsbidrag | 0 | 1.313.871
+719.625 | 1.313.871
+Likvide beholdninger | 4.957 | 16.153
+Omsætningsaktiver i alt | 724.582 | 1.330.024
+AKTIVER I ALT | 43.672.072 | 42.719.682
+PASSIVER
+Egenkapital
+Selskabskapital | 410.407 | 410.407
+Reserve for nettoopskrivning efter indre værdis metode | 11.245.988 | 9.688.156
+Overført resultat | 31.271.259 | 29.498.293
+Foreslået udbytte | 0 | 1.800.000
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+Egenkapital i alt | 42.927.654 | 41.396.856
+Gældsforpligtelser
+Kortfristede gældsforpligtelser
+Leverandører af varer og tjenesteydelser | 7.645 | 7.501
+Gæld til tilknyttede virksomheder | 736.773 | 311.858
+dokumentnøgle:
+Skyldig selskabsskat | 0 | 1.003.467
+744.418 | 1.322.826
+Penneo
+Gældsforpligtelser i alt | 744.418 | 1.322.826
+PASSIVER I ALT | 43.672.072 | 42.719.682
+1 Anvendt regnskabspraksis
+2 Personaleomkostninger
+6 Kontraktlige forpligtelser og eventualposter m.v.
+7 Pantsætninger og sikkerhedsstillelser
+Årsregnskab 1. januar - 31. december
+Egenkapitalopgørelse
+Reserve for
+nettoopskrivning
+efter indre | Foreslået
+kr. | Selskabskapital | værdis metode | Overført resultat | udbytte | I alt
+Egenkapital 1. januar 2023 | 410.407 | 5.939.990 | 31.407.048 | 0 | 37.757.445
+Overført via resultatdisponering | 0 | 3.748.166 | -1.908.755 | 1.800.000 | 3.639.411
+Egenkapital 1. januar 2024 | 410.407 | 9.688.156 | 29.498.293 | 1.800.000 | 41.396.856
+Overført via resultatdisponering | 0 | 1.557.832 | 1.772.966 | 0 | 3.330.798
+Udloddet udbytte | 0 | 0 | 0 | -1.800.000 | -1.800.000
+Egenkapital 31. december 2024 | 410.407 | 11.245.988 | 31.271.259 | 0 | 42.927.654
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+dokumentnøgle:
+Penneo
+Årsregnskab 1. januar - 31. december
+Noter
+1 | Anvendt regnskabspraksis
+Årsrapporten for FORE CPH Bolig I Holdco ApS for 2024 er aflagt i overensstemmelse med årsregn-
+skabslovens bestemmelser for klasse B-virksomheder med tilvalg af visse bestemmelser for klasse C.
+I henhold til årsregnskabslovens § 110, stk. 1, er der ikke udarbejdet koncernregnskab.
+Årsregnskabet er aflagt efter samme regnskabspraksis som sidste år.
+Præsentationsvaluta
+Årsregnskabet er aflagt i danske kroner (kr.).
+Resultatopgørelsen
+Bruttotab
+I resultatopgørelsen er eksterne omkostninger med henvisning til årsregnskabslovens § 32 sammen-
+draget til én regnskabspost benævnt bruttotab.
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger vedrørende virksomhedens primære aktivitet,
+der er afholdt i årets løb, herunder omkostninger til administration m.v.
+Resultat af kapitalandele i tilknyttede virksomheder
+I resultatopgørelsen indregnes den forholdsmæssige andel af de underliggende virksomheders
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+resultat efter eliminering af intern avance/tab og efter skat. I tilknyttede virksomheder foretages fuld
+eliminering af intern avance og tab uden hensyntagen til ejerandele.
+Finansielle indtægter og omkostninger
+dokumentnøgle:
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører
+regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørel-
+se under acontoskatteordningen m.v. | Penneo
+[...]
+om nedskrivningstest, hvis der foreligger indikationer på værdiforringelse.
+Tilgodehavender
+Virksomheden har valgt IAS 39 som fortolkningsbidrag for nedskrivninger af finansielle tilgodehaven-
+der.
+Tilgodehavender måles til amortiseret kostpris.
+ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+Der foretages nedskrivning til imødegåelse af tab, hvor der vurderes at være indtruffet en objektiv
+indikation på, at et tilgodehavende er værdiforringet. Hvis der foreligger en objektiv indikation på, at
+et individuelt tilgodehavende er værdiforringet, foretages nedskrivning på individuelt niveau.
+Likvider | dokumentnøgle:
+Likvider omfatter likvide beholdninger.
+Penneo
+Egenkapital
+Reserve for nettoopskrivning efter den indre værdis metode
+Reserve for nettoopskrivning efter den indre værdis metode omfatter nettoopskrivninger af kapitalande-
+le i tilknyttede og associerede virksomheder i forhold til kostpris. Reserven kan elimineres ved under-
+[...]
+Virksomheden har ingen ansatte.
+kr. | 2024 | 2023
+3 | Finansielle omkostninger
+Renteomkostninger til tilknyttede virksomheder | 24.915 | 0
+Andre finansielle omkostninger | 0 | 103.155
+24.915 | 103.155
+4 | Skat af årets resultat
+Beregnet skat af årets skattepligtige indkomst | 0 | -404
+Årets regulering af udskudt skat | -7.625 | 0
+Regulering af skat vedrørende tidligere år | 0 | 4.166
+-7.625 | 3.762
+5 | Finansielle anlægsaktiver
+Kapitalandele i
+dattervirksomhe
+kr. | der
+Kostpris 1. januar 2024 | 31.701.502
+Kostpris 31. december 2024 | 31.701.502
+Værdireguleringer 1. januar 2024 | 9.688.156 | ZL2KX-HUV2B-1EBHM-IHQHV-1AEE4-PEFCJ
+Modtaget udbytte | -1.800.000
+Årets resultat | 3.357.832
+Værdireguleringer 31. december 2024 | 11.245.988
+Regnskabsmæssig værdi 31. december 2024 | 42.947.490
+dokumentnøgle:
+Tilknyttede virksomheder
+Penneo
+Egenkapital | Resultat
+Navn | Hjemsted | Ejerandel | kr. | kr.
+CPH Bolig I ApS | København | 100,00 % | 42.947.490 | 3.357.832
+6 | Kontraktlige forpligtelser og eventualposter m.v.
+Andre eventualforpligtelser
+Virksomheden er som administrationsvirksomhed sambeskattet med øvrige danske
+dattervirksomheder og hæfter solidarisk med øvrige sambeskattede selskaber for betaling af
+selskabsskat fra og med indkomståret 2018 samt for kildeskat på renter, royalties og udbytter.
+7 | Pantsætninger og sikkerhedsstillelser
+Virksomheden har overfor CPH Bolig I ApS afgivet selvskyldnerkaution for alt mellemværende med
+pengeinstitut.
+Underskrifterne i dette dokument er juridisk bindende. Dokumentet er underskrevet via PenneoTM sikker
+digital underskrift. Underskrivernes identiteter er blevet registreret, og informationerne er listet herunder.
+“Med min underskrift bekræfter jeg indholdet og alle datoer i dette dokument.”
+[...]

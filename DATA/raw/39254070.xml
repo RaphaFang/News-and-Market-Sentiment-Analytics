@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:frm="http://xbrl.dcca.dk/frm_DanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax"
+            xmlns:ixt5="http://www.xbrl.org/inlineXBRL/transformation/2022-02-16"
+            xmlns:dst="http://xbrl.dcca.dk/dst"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2010-04-20"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:tax="http://xbrl.dcca.dk/tax"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:entry="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:esg="http://xbrl.dcca.dk/esg"
+            xmlns:tch="http://xbrl.dcca.dk/tch"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:ixt3="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20231001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20231001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="ID_0">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ID_1">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>0</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_2">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_3">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>2</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_4">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>0</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_5">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="gsd:TypeOfReportingPeriodDimension">gsd:RegisteredReportingPeriodDeviatingFromReportedReportingPeriodDueArbitraryDatesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_6">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>0</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_7">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2023-12-19</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ID_8">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ID_9">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ID_10">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2023-12-19</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_11">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2023-12-19</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_12">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_13">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_14">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ID_15">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">44508079</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:unit id="decimal">
+      <xbrli:measure>xbrli:pure</xbrli:measure>
+   </xbrli:unit>
+   <xbrli:unit id="DKK">
+      <xbrli:measure>iso4217:DKK</xbrli:measure>
+   </xbrli:unit>
+   <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="ID_0" xml:lang="da">38257846</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+   <gsd:NameOfSubmittingEnterprise contextRef="ID_0" xml:lang="da">RevisorDK, Godkendt Revisionsanpartsselskab</gsd:NameOfSubmittingEnterprise>
+   <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="ID_0" xml:lang="da">Håndværkervej 1 B, 1.</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="ID_0" xml:lang="da">9700 Brønderslev</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <cmn:TypeOfAuditorAssistance contextRef="ID_0" xml:lang="da">Andre erklæringer uden sikkerhed</cmn:TypeOfAuditorAssistance>
+   <gsd:InformationOnTypeOfSubmittedReport contextRef="ID_0" xml:lang="da">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+   <fsa:ClassOfReportingEntity contextRef="ID_0" xml:lang="da">Regnskabsklasse B</fsa:ClassOfReportingEntity>
+   <gsd:ReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2025-01-01</gsd:ReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="ID_0" xml:lang="da">2025-12-31</gsd:ReportingPeriodEndDate>
+   <gsd:PrecedingReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2023-12-19</gsd:PrecedingReportingPeriodStartDate>
+   <gsd:PredingReportingPeriodEndDate contextRef="ID_0" xml:lang="da">2024-12-31</gsd:PredingReportingPeriodEndDate>
+   <fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="ID_0" xml:lang="da">true</fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod>
+   <fsa:AverageNumberOfEmployees contextRef="ID_0" decimals="0" unitRef="decimal" xml:lang="da">0</fsa:AverageNumberOfEmployees>
+   <gsd:NameOfReportingEntity contextRef="ID_0" xml:lang="da">Af-Bolig II ApS</gsd:NameOfReportingEntity>
+   <gsd:AddressOfReportingEntityStreetName contextRef="ID_0" xml:lang="da">Foldbjergvej 69Foldbjergvej 69</gsd:AddressOfReportingEntityStreetName>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="ID_0" xml:lang="da">9760</gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="ID_0" xml:lang="da">Vrå</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="ID_0" xml:lang="da">44508079</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:ReportingPeriodNumber contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">2</gsd:ReportingPeriodNumber>
+   <gsd:DateOfGeneralMeeting contextRef="ID_0" xml:lang="da">2026-05-04</gsd:DateOfGeneralMeeting>
+   <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="ID_0" xml:lang="da">Michael Frederiksen</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <sob:IdentificationOfApprovedAnnualReport contextRef="ID_0" xml:lang="da">Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. januar 2025 - 31. december 2025 for Af-Bolig II ApS.</sob:IdentificationOfApprovedAnnualReport>
+   <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="ID_0" xml:lang="da">Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+   <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="ID_0" xml:lang="da">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2025 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. januar 2025 - 31. december 2025.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+   <sob:ManagementsStatementAboutManagementsReview contextRef="ID_0" xml:lang="da">Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.</sob:ManagementsStatementAboutManagementsReview>
+   <sob:ConfirmationThatFinancialStatementsAreExemptedFromAuditing contextRef="ID_0" xml:lang="da">Betingelserne for at undlade revision af årsregnskabet anses som opfyldt.</sob:ConfirmationThatFinancialStatementsAreExemptedFromAuditing>
+   <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="ID_0" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+   <sob:PlaceOfSignatureOfStatement contextRef="ID_0" xml:lang="da">Vrå</sob:PlaceOfSignatureOfStatement>
+   <sob:DateOfApprovalOfAnnualReport contextRef="ID_0" xml:lang="da">2026-05-04</sob:DateOfApprovalOfAnnualReport>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ID_1" xml:lang="da">Michael  Frederiksen</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ID_2" xml:lang="da">Anders  Frederiksen</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ID_3" xml:lang="da">Mads  Rubæk</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="ID_1" xml:lang="da">Direktør</cmn:TitleOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="ID_2" xml:lang="da">Direktør</cmn:TitleOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="ID_3" xml:lang="da">Direktør</cmn:TitleOfMemberOfExecutiveBoard>
+   <arr:AddresseeOfAuditorsReportOnOtherReport contextRef="ID_0" xml:lang="da">Til den daglige ledelse i Af-Bolig II ApS</arr:AddresseeOfAuditorsReportOnOtherReport>
+   <arr:DescriptionOfOtherEngagement contextRef="ID_0" xml:lang="da">Vi har opstillet årsregnskabet for Af-Bolig II ApS for regnskabsåret 1. januar 2025 - 31. december 2025 på grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.Årsregnskabet omfatter anvendt regnskabspraksis, resultatopgørelse, balance, egenkapitalopgørelse og noter.Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysninger.Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og International Ethics Standards Board for Accountants' internationale retningslinjer for revisorers etiske adfærd (IESBA Code) herunder principper om integritet, objektivitet, professionel kompetence og fornøden omhu.Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstilling af årsregnskabet, er Deres ansvar.Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.</arr:DescriptionOfOtherEngagement>
+   <arr:InformationOnSignatureOfAuditors contextRef="ID_0" xml:lang="da">Brønderslev, den 4. maj 2026RevisorDKGodkendt RevisionsanpartsselskabCVR-nr. 38257846Verner F. LarsenGodkendt revisormne862</arr:InformationOnSignatureOfAuditors>
+   <arr:SignatureOfAuditorsPlace contextRef="ID_0" xml:lang="da">Brønderslev</arr:SignatureOfAuditorsPlace>
+   <arr:SignatureOfAuditorsDate contextRef="ID_0" xml:lang="da">2026-05-04</arr:SignatureOfAuditorsDate>
+   <cmn:NameOfAuditFirm contextRef="ID_4" xml:lang="da">RevisorDKGodkendt Revisionsanpartsselskab</cmn:NameOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="ID_4" xml:lang="da">38257846</cmn:IdentificationNumberCvrOfAuditFirm>
+   <cmn:NameAndSurnameOfAuditor contextRef="ID_4" xml:lang="da">Verner F. Larsen</cmn:NameAndSurnameOfAuditor>
+   <cmn:DescriptionOfAuditor contextRef="ID_4" xml:lang="da">Godkendt revisor</cmn:DescriptionOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="ID_4" xml:lang="da">mne862</cmn:IdentificationNumberOfAuditor>
+   <gsd:NameOfReportingEntity contextRef="ID_0" xml:lang="da">Af-Bolig II ApS</gsd:NameOfReportingEntity>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="ID_0" xml:lang="da">9760</gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="ID_0" xml:lang="da">Vrå</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="ID_0" xml:lang="da">44508079</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:DateOfFoundationOfReportingEntity contextRef="ID_0" xml:lang="da">2023-12-19</gsd:DateOfFoundationOfReportingEntity>
+   <gsd:ReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2025-01-01</gsd:ReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="ID_5" xml:lang="da">2025-12-31</gsd:ReportingPeriodEndDate>
+   <gsd:AddressOfAuditorStreetName contextRef="ID_6" xml:lang="da">Håndværkervej 1 B, 1.</gsd:AddressOfAuditorStreetName>
+   <gsd:AddressOfAuditorPostCodeIdentifier contextRef="ID_6" xml:lang="da">9700</gsd:AddressOfAuditorPostCodeIdentifier>
+   <gsd:AddressOfAuditorDistrictName contextRef="ID_6" xml:lang="da">Brønderslev</gsd:AddressOfAuditorDistrictName>
+   <mrv:DescriptionOfPrimaryActivitiesOfEntity contextRef="ID_0" xml:lang="da">Selskabets væsentligste aktiviteterSelskabets væsentligste aktiviteter består i at udvikle og opføre fast ejendom samt køb, salg og udleje af fast ejendom.</mrv:DescriptionOfPrimaryActivitiesOfEntity>
+   <mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs contextRef="ID_0" xml:lang="da">Udviklingen i aktiviteter og økonomiske forholdSelskabets resultatopgørelse for regnskabsåret 1. januar 2025 - 31. december 2025 udviser et resultat på kr. 3.395.915, og selskabets balance pr. 31. december 2025 udviser en balancesum på kr. 44.554.969, og en egenkapital på kr. 6.147.734.</mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs>
+   <mrv:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod contextRef="ID_0" xml:lang="da">Begivenheder efter regnskabsårets afslutningDer er efter regnskabsårets afslutning ikke indtruffet begivenheder af væsentlig betydning for selskabets finansielle stilling.</mrv:DescriptionOfSignificantEventsOccurringAfterEndOfReportingPeriod>
+   <fsa:InformationOnReportingClassOfEntity contextRef="ID_0" xml:lang="da">Årsrapporten for Af-Bolig II ApS for 2025 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B.</fsa:InformationOnReportingClassOfEntity>
+   <fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="ID_0" xml:lang="da">Generelt om indregning og målingRegnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.</fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems contextRef="ID_0" xml:lang="da">Resultatopgørelsen</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="ID_0" xml:lang="da">Bruttofortjeneste og -tabMed henvisning til årsregnskabslovens § 32 er visse indtægter og omkostninger sammendraget i regnskabsposten bruttofortjeneste.Bruttofortjenesten består af en sammentrækning af regnskabsposterne nettoomsætning, andre driftsindtægter, ejendommenes driftsomkostninger samt andre eksterne omkostninger.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="ID_0" xml:lang="da">NettoomsætningNettoomsætning indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet sted inden årets udgang, og såfremt indtægten kan opgøres pålideligt og forventes modtaget. </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="ID_0" xml:lang="da">Andre eksterne omkostningerAndre eksterne omkostninger omfatter omkostninger til  ejendommenes driftsudgifger, reklame, administration mv.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGainsLossesFromCurrentValueAdjustmentsOfInvestmentProperty contextRef="ID_0" xml:lang="da">Dagsværdiregulering af investeringsaktiver og -gæld</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGainsLossesFromCurrentValueAdjustmentsOfInvestmentProperty>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGainsLossesFromCurrentValueAdjustmentsOfOtherInvestmentAssets contextRef="ID_0" xml:lang="da">Reguleringer af investeringsaktiver og -gæld målt til dagsværdi indregnes som selvstændig post i resultatopgørelsen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGainsLossesFromCurrentValueAdjustmentsOfOtherInvestmentAssets>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="ID_0" xml:lang="da">Finansielle indtægter og omkostningerFinansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelser under acontoskatteordningen mv.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="ID_0" xml:lang="da">Skat af årets resultatSkat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities contextRef="ID_0" xml:lang="da">Balancen</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="ID_0" xml:lang="da">Materielle anlægsaktiver</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestmentProperty contextRef="ID_0" xml:lang="da">Investeringsejendomme er indregnet til dagsværdi, hvor stigning eller fald i dagsværdien indregnes i resultatopgørelsen. Der afskrives ikke på ejendommene. Dagsværdien er opgjort som et afkastkrav på mellem 5 og 7%, afhængig af beliggenhed, vedligeholdelsesstand osv. Afkast omgøres til et normal-år, hvor der tages højde for lejekontraktens løbetid, lejens størrelse, lejers soliditet, forventet tomgang og ejendommens vedligeholdelsesstand. Gælden i ejendommene indregnes til amortiseret kostpris.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInvestmentProperty>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="ID_0" xml:lang="da">TilgodehavenderTilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.Nedskrivninger til tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender.Andre tilgodehavenderTilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="ID_0" xml:lang="da">LikviderLikvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity contextRef="ID_0" xml:lang="da">EgenkapitalEgenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfProvisions contextRef="ID_0" xml:lang="da">Hensatte forpligtelserUdskudt skat og årets regulering heraf opgøres som skatten af alle midlertidige forskelle mellem regnskabsmæssig og skattemæssig værdi af aktiver og forpligtelser opgjort på grundlag af den planlagte anvendelse af aktivet eller afvikling af forpligtelsen. Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettigede skattemæssige underskud, indregnes med den værdi, hvortil de forventes at blive anvendt, enten ved udligning i skat af fremtidig indtjening eller ved modregning i udskudte skatteforpligtelser i virksomheder inden for samme juridiske skatteenhed og jurisdiktion.Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som følge af ændringer i skattesatser indregnes i resultatopgørelsen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfProvisions>
+   <fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities contextRef="ID_0" xml:lang="da">Aktuelle skatteforpligtelserAktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.</fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="ID_0" xml:lang="da">GældsforpligtelserFinansielle gældsforpligtelser indregnes ved lånoptagelse til det modtagne provenu med fradrag af afholdte transaktionsomkostninger. I efterfølgende perioder måles de finansielle forpligtelser til amortiseret kostpris svarende til den kapitaliserede værdi ved anvendelse af den effektive rente, således at forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen over låneperioden.Prioritetsgæld er således målt til amortiseret kostpris, der for kontantlån svarer til lånets restgæld. For obligationslån svarer amortiseret kostpris til en restgæld beregnet som lånets underliggende kontantværdi på lånoptagelsestidspunktet reguleret med en over afdragstiden foretaget afskrivning af lånets kursregulering på optagelsestidspunktet.Anden gældAndre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.Eventualaktiver og -forpligtelserEventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+   <fsa:GrossProfitLoss contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">444158</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">81586</fsa:GrossProfitLoss>
+   <fsa:EmployeeBenefitsExpense contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">0</fsa:EmployeeBenefitsExpense>
+   <fsa:EmployeeBenefitsExpense contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">0</fsa:EmployeeBenefitsExpense>
+   <fsa:GainsLossesFromCurrentValueAdjustmentsOfInvestmentAssets contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">4068940</fsa:GainsLossesFromCurrentValueAdjustmentsOfInvestmentAssets>
+   <fsa:GainsLossesFromCurrentValueAdjustmentsOfInvestmentAssets contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">3371887</fsa:GainsLossesFromCurrentValueAdjustmentsOfInvestmentAssets>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">4513098</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">3453473</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:RestOfOtherFinanceExpenses contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">269114</fsa:RestOfOtherFinanceExpenses>
+   <fsa:RestOfOtherFinanceExpenses contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">54819</fsa:RestOfOtherFinanceExpenses>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">4243984</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">3398654</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:TaxExpense contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">848069</fsa:TaxExpense>
+   <fsa:TaxExpense contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">706835</fsa:TaxExpense>
+   <fsa:ProfitLoss contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">3395915</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">2691819</fsa:ProfitLoss>
+   <fsa:TransferredToFromRetainedEarnings contextRef="ID_0" decimals="0" unitRef="DKK" xml:lang="da">-3395915</fsa:TransferredToFromRetainedEarnings>
+   <fsa:TransferredToFromRetainedEarnings contextRef="ID_7" decimals="0" unitRef="DKK" xml:lang="da">-2691819</fsa:TransferredToFromRetainedEarnings>
+   <fsa:PropertyPlantAndEquipmentInProgress contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">6120027</fsa:PropertyPlantAndEquipmentInProgress>
+   <fsa:PropertyPlantAndEquipmentInProgress contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">4147491</fsa:PropertyPlantAndEquipmentInProgress>
+   <fsa:InvestmentProperty contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">38200000</fsa:InvestmentProperty>
+   <fsa:InvestmentProperty contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">13500000</fsa:InvestmentProperty>
+   <fsa:PropertyPlantAndEquipment contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">44320027</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">17647491</fsa:PropertyPlantAndEquipment>
+   <fsa:NoncurrentAssets contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">44320027</fsa:NoncurrentAssets>
+   <fsa:NoncurrentAssets contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">17647491</fsa:NoncurrentAssets>
+   <fsa:ShorttermReceivables contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">144157</fsa:ShorttermReceivables>
+   <fsa:ShorttermReceivables contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">166651</fsa:ShorttermReceivables>
+   <fsa:CashAndCashEquivalents contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">90785</fsa:CashAndCashEquivalents>
+   <fsa:CashAndCashEquivalents contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">233324</fsa:CashAndCashEquivalents>
+   <fsa:CurrentAssets contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">234942</fsa:CurrentAssets>
+   <fsa:CurrentAssets contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">399975</fsa:CurrentAssets>
+   <fsa:Assets contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">44554969</fsa:Assets>
+   <fsa:Assets contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">18047466</fsa:Assets>
+   <fsa:ContributedCapital contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">60000</fsa:ContributedCapital>
+   <fsa:ContributedCapital contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">60000</fsa:ContributedCapital>
+   <fsa:RetainedEarnings contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">6087734</fsa:RetainedEarnings>
+   <fsa:RetainedEarnings contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">2691819</fsa:RetainedEarnings>
+   <fsa:Equity contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">6147734</fsa:Equity>
+   <fsa:Equity contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">2751819</fsa:Equity>
+   <fsa:ProvisionsForDeferredTax contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">1554904</fsa:ProvisionsForDeferredTax>
+   <fsa:ProvisionsForDeferredTax contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">706835</fsa:ProvisionsForDeferredTax>
+   <fsa:Provisions contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">1554904</fsa:Provisions>
+   <fsa:Provisions contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">706835</fsa:Provisions>
+   <fsa:LongtermMortgageDebt contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">6392977</fsa:LongtermMortgageDebt>
+   <fsa:LongtermMortgageDebt contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">0</fsa:LongtermMortgageDebt>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">6392977</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">0</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">72628</fsa:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">0</fsa:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermDebtToCreditInstitutions contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">23446195</fsa:ShorttermDebtToCreditInstitutions>
+   <fsa:ShorttermDebtToCreditInstitutions contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">6724771</fsa:ShorttermDebtToCreditInstitutions>
+   <fsa:ShorttermPrepaymentsReceivedFromCustomers contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">336500</fsa:ShorttermPrepaymentsReceivedFromCustomers>
+   <fsa:ShorttermPrepaymentsReceivedFromCustomers contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">276800</fsa:ShorttermPrepaymentsReceivedFromCustomers>
+   <fsa:ShorttermTradePayables contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">19354</fsa:ShorttermTradePayables>
+   <fsa:ShorttermTradePayables contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">2015779</fsa:ShorttermTradePayables>
+   <fsa:ShorttermPayablesToAssociates contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">5088199</fsa:ShorttermPayablesToAssociates>
+   <fsa:ShorttermPayablesToAssociates contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">4148595</fsa:ShorttermPayablesToAssociates>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">1496478</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">1422867</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">30459354</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">14588812</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesOtherThanProvisions contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">36852331</fsa:LiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesOtherThanProvisions contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">14588812</fsa:LiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesAndEquity contextRef="ID_8" decimals="0" unitRef="DKK" xml:lang="da">44554969</fsa:LiabilitiesAndEquity>
+   <fsa:LiabilitiesAndEquity contextRef="ID_9" decimals="0" unitRef="DKK" xml:lang="da">18047466</fsa:LiabilitiesAndEquity>
+   <fsa:Equity contextRef="ID_10" decimals="0" unitRef="DKK" xml:lang="da">60000</fsa:Equity>
+   <fsa:Equity contextRef="ID_11" decimals="0" unitRef="DKK" xml:lang="da">2691819</fsa:Equity>
+   <fsa:ProfitLoss contextRef="ID_12" decimals="0" unitRef="DKK" xml:lang="da">0</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="ID_13" decimals="0" unitRef="DKK" xml:lang="da">3395915</fsa:ProfitLoss>
+   <fsa:Equity contextRef="ID_14" decimals="0" unitRef="DKK" xml:lang="da">60000</fsa:Equity>
+   <fsa:Equity contextRef="ID_15" decimals="0" unitRef="DKK" xml:lang="da">6087734</fsa:Equity>
+   <fsa:DisclosureOfEmployeeBenefitsExpense contextRef="ID_0" xml:lang="da">1. PersonaleomkostningerGennemsnitligt antal beskæftigede33Der udbetales ikke vederlag til direktionen.</fsa:DisclosureOfEmployeeBenefitsExpense>
+   <fsa:AverageNumberOfEmployees contextRef="ID_0" decimals="0" unitRef="decimal" xml:lang="da">3</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="ID_7" decimals="0" unitRef="decimal" xml:lang="da">3</fsa:AverageNumberOfEmployees>
+   <fsa:DisclosureOfLongtermLiabilities contextRef="ID_0" xml:lang="da">2. Langfristede gældsforpligtelserForfaldForfaldForfaldefter 1 årindenfor 1 årefter 5 årkr.kr.kr.Gæld til realkreditinstitutter6.392.97772.6286.165.8096.392.97772.6286.165.809</fsa:DisclosureOfLongtermLiabilities>
+   <fsa:DisclosureOfContingentLiabilities contextRef="ID_0" xml:lang="da">3. EventualforpligtelserDer er ingen eventualforpligtelser pr. statusdagen.</fsa:DisclosureOfContingentLiabilities>
+   <fsa:DisclosureOfMortgagesAndCollaterals contextRef="ID_0" xml:lang="da">4. Sikkerhedsstillelser og pantsætningerSelskabet har udstedt ejerpantebrev tkr. 1.500 i ejendommen Østergade 21, Vrå, til sikkerhed for mellemværende med pengeinstitut. Den bogførte værdi af ejendommen udgør tkr, 4.300.Selskabet har udstedt realkreditpantebreve for tkr. 6.535 i ejendommene Rævebakken 9A og 11A, Vrå, til sikkerhed for mellemværende med pengeinstitut. Den bogført værdi af ejendommene udgør tkr. 10.000.</fsa:DisclosureOfMortgagesAndCollaterals>
+</xbrli:xbrl>

@@ -1,0 +1,282 @@
+aA -OS | Aros statsautoriserede CVR-nr. 29 69 00 revisorer 65 | I/S
+statsautoriserede revisorer | Værkmestergade 3, 4. sal
+8000 Aarhus C
+Telefon 86 270 271
+Telefax 86 270 279
+E-mail: aros GO arosrevision.dk
+www.arosrevision.dk
+SpecialTandlægeCenter Gentofte ApS
+Baunegårdsvej 7L
+2820 Gentofte
+CVR-nr. 39 69 06 67
+Årsrapport for 2021
+Årsrapporten er fremlagt og godkendt
+på selskabets ordinære generalforsam-
+ling den 22. juni 2022
+dirigent Lise Pernille Egdø
+A7 | 7
+Fortegnelse over interessenter kan indhentes hos interessentskabet.
+Indholdsfortegnelse
+Side
+Påtegninger | ,
+Ledelsespåtegning | 1
+Revisors erklæring om opstilling af årsregnskab | 2
+Selskabsoplysninger
+Selskabsoplysninger | 3
+Årsregnskab
+Anvendt regnskabspraksis | 4
+Resultatopgørelse 1. januar - 31. december | 9
+Balance 31. december | 10
+Noter | 12
+Ledelsespåtegning
+Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. januar - 31.
+december 2021 for SpecialTandlægeCenter Gentofte ApS.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er min opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og fi-
+nansielle stilling pr. 31. december 2021 og resultatet af selskabets aktiviteter for regnskabsåret 1.
+januar - 31, december 2021.
+Årsregnskabet er ikke revideret. Ledelsen erklærer, at betingelserne herfor er opfyldt.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Gentofte, den 20. juni 2022
+Direktion | f
+£ ; | FJ7 | - | FH,
+Lise Pernille Eg | AA
+Revisors erklæring om opstilling af årsregnskab
+Til den daglige ledelse i SpecialTandlægeCenter Gentofte ApS
+Vi har opstillet årsregnskabet for SpecialTandlægeCenter Gentofte ApS for regnskabsåret 1. januar - 31.
+december 2021 på grundlag af selskabets bogføring og øvrige oplysninger, som virksomheden har tilve-
+jebragt.
+Årsregnskabet omfatter anvendt regnskabspraksis, resultatopgørelse, balance og noter.
+Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysnin-
+ger.
+Vi har anvendt vores faglige ekspertise til at assistere virksomheden med at udarbejde og præsentere
+årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelseri
+revisorloven og International Ethics Standards Board for Accountants' internationale retningslinjer for
+revisorers etiske adfærd (IESBA Code) herunder principper om integritet, objektivitet, professionel
+kompetence og fornøden omhu.
+Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillin-
+gen af årsregnskabet, er virksomhedens ansvar.
+Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi
+ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, virksomheden
+har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklu-
+sion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+København, den 20. juni 2022
+Aros statsautoriserede revisorer I/S
+statsautoriseret revisionsinteressentskab
+CVR-nr. 29 69 DO 65
+Villy Rabe;Bech Mousten
+statsautøriseret revisor
+MINE | mne94279
+Selskabsoplysninger
+Selskabet | SpecialTandlægeCenter Gentofte ApS
+Baunegårdsvej 7L
+2820 Gentofte
+CVR-nr.: | 39 69 06 67
+Regnskabsperiode: | 1.januar- 31. december 2021
+Stiftet: | 1. januar 2018
+Regnskabsår: | 4, regnskabsår
+Hjemsted: | Gentofte
+Direktion | Lise Pernille Egdø
+Revisor | Aros statsautoriserede revisorer I/S
+statsautoriseret revisionsinteressentskab
+Øster Allé 56, Tårn F1, 3 sal
+2100 København Ø
+Anvendt regnskabspraksis
+Årsrapporten for SpecialTandlægeCenter Gentofte ApS for 2021 er aflagt i overensstemmelse med
+årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B.
+Den anvendte regnskabspraksis er uændret i forhold til sidste år,
+Årsrapporten for 2021 er aflagt i kr.
+Generelt om indregning og måling
+I resultatopgørelsen indregnes indtægter i takt med, at de indtjenes. Herudover indregnes værdiregule-
+ringer af finansielle aktiver og forpligtelser. | resultatopgørelsen indregnes ligeledes alle omkostninger,
+herunder afskrivninger og nedskrivninger.
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selska-
+bet, og aktivets værdi kan måles pålideligt,
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå sel-
+skabet, og forpligtelsens værdi kan måles pålideligt.
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forplig-
+telser som beskrevet for hver enkelt regnskabspost nedenfor.
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en kon-
+stant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af
+eventuelle afdrag samt tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostpris
+og nominelt beløb.
+Ved indregning og måling tages hensyn til forudsigelige tab og risici, der fremkommer, inden
+årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+Resultatopgørelsen
+Bruttofortjeneste
+Selskabet anvender bestemmelsen i årsregnskabslovens 8 32, hvorefter selskabets omsætning ikke er
+oplyst.
+Bruttofortjeneste er et sammendrag af nettoomsætning, ændring i lagre af færdigvarer og varer under
+fremstilling samt andre driftsindtægter med fradrag af omkostninger til råvarer og hjælpematerialer og
+andre eksterne omkostninger.
+Nettoomsætning
+Indtægter fra salg af handelsvarer og færdigvarer, indregnes i resultatopgørelsen, når levering og risiko-
+overgang til køber har fundet sted, og hvis indtægten kan opgøres pålideligt og forventes modtaget.
+Anvendt regnskabspraksis
+Nettoomsætningen måles til dagsværdien af det aftalte vederlag ekskl. moms og afgifter. Alle former
+for afgivne rabatter er fratrukket i nettoomsætningen.
+Vareforbrug
+Omkostninger til råvarer og hjælpematerialer indeholder det forbrug af råvarer og hjælpematerialer,
+der er anvendt for at opnå årets nettoomsætning.
+Andre driftsindtægter
+Andre driftsindtægter indeholder regnskabsposter af sekundær karakter i forhold til virksomhedens ak-
+tiviteter, herunder fortjeneste ved salg af immaterielle og materielle anlægsaktiver.
+Andre driftsomkostninger
+Andre driftsomkostninger indeholder regnskabsposter af sekundær karakter i forhold til virksomhedens
+aktiviteter, herunder tab ved salg af immaterielle og materielle anlægsaktiver.
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til distribution, salg, reklame, administration, lo-
+kaler, tab på debitorer, operationelle leasingomkostninger mv.
+Personaleomkostninger
+Personaleomkostninger omfatter løn og gager, inklusive feriepenge og pensioner samt andre omkost-
+ninger til social sikring mv. til selskabets medarbejdere. I personaleomkostninger er fratrukket modtag-
+ne godtgørelser fra offentlige myndigheder.
+Af- og nedskrivninger
+Af- og nedskrivninger indeholder årets af- og nedskrivninger af immaterielle og materielle anlægsakti-
+ver.
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regn-
+skabsåret. Finansielle poster omfatter renteindtægter og -omkostninger, finansielle omkostninger ved
+finansiel leasing, realiserede og urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og
+transaktioner i fremmed valuta, amortisering af finansielle aktiver og forpligtelser samt tillæg og godt-
+gørelse under acontoskatteordningen mv.
+Skat af årets resultat
+Årets skat, som består af årets aktuelle selskabsskat og ændring i udskudt skat, indregnes i resultatop-
+gørelsen med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der
+kan henføres til posteringer direkte i egenkapitalen.
+Anvendt regnskabspraksis
+Balancen
+Immaterielle anlægsaktiver
+Goodwill
+Goodwill afskrives over den vurderede økonomiske levetid, der fastlægges på baggrund af ledelsens er-
+faringer inden for de enkelte forretningsområder. Goodwill afskrives lineært over afskrivningsperioden,
+der udgør 20 år. Afskrivningsperioden er fastlagt ud fra en vurdering af, at der er tale om strategisk er-
+hvervede virksomheder med en stærk markedsposition og langsigtet indtjeningsprofil.
+Materielle anlægsaktiver
+Produktionsanlæg og maskiner samt andre anlæg, driftsmateriel og inventar måles til kostpris med fra-
+drag af akkumulerede af- og nedskrivninger.
+Afskrivningsgrundlaget er kostpris med fradrag af forventet restværdi efter afsluttet brugstid.
+Kostpris omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tids-
+punkt, hvor aktivet er klar til brug. For egne fremstillede aktiver omfatter kostprisen direkte og indirek-
+te omkostninger til materialer, komponenter, underleverandører og løn.
+Anvendt regnskabspraksis
+Der foretages lineære afskrivninger baseret på følgende vurdering af aktivernes forventede brugstider
+og restværdier:
+Brugstid | Restværdi
+Andre anlæg, driftsmateriel og inventar | 3-10 år | 0-10 %
+Indretning af lejede lokaler | 3-10 år | 0-10 %
+Aktiver med en forventet levetid på under et år omkostningsføres i anskaffelsesåret.
+Andre finansielle anlægsaktiver
+Andre finansielle anlægsaktiver, der består af depositum, måles til kostpris på balancedagen. | tilfælde
+hvor kostprisen overstiger nettorealisationsværdien, nedskrives til denne lavere værdi.
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris.
+Der foretages nedskrivning til imødegåelse af tab, hvor der vurderes at være indtruffet en objektiv indi-
+kation på, at et tilgodehavende eller en portefølje af tilgodehavender er værdiforringet. Hvis der forelig-
+ger en objektiv indikation på, at et individuelt tilgodehavende er værdiforringet, foretages nedskrivning
+på individuelt niveau.
+Igangværende arbejder for fremmed regning
+lgangværende arbejder for fremmed regning måles til salgsværdien af det udførte arbejde. Salgsværdi-
+en måles på baggrund af færdiggørelsesgraden på balancedagen og de samlede forventede indtægter
+på det enkelte igangværende arbejde. Færdiggørelsesgraden opgøres som andelen af de afholdte om-
+kostninger i forhold til forventede samlede omkostninger på det enkelte igangværende arbejde.
+Likvide beholdninger
+Likvide beholdninger omfatter kassebeholdning samt indestående i pengeinstitutter,
+Egenkapital
+Udbytte
+Foreslået udbytte vises som en særskilt post under egenkapitalen. Udbytte indregnes som en forpligtel-
+se på tidspunktet for vedtagelse på generalforsamlingen.
+Selskabsskat og udskudt skat
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af
+årets skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betal-
+te acontoskatter.
+Anvendt regnskabspraksis
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil
+være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som
+følge af ændringer i skattesatser indregnes i resultatopgørelsen bortset fra poster, der føres direkte på
+egenkapitalen.
+Gældsforpligtelser
+Gældsforpligtelser, som omfatter gæld til leverandører, tilknyttede virksomheder samt anden gæld, må-
+les til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+Resultatopgørelse 1. januar - 31. december
+Note | 2021 | 2020
+kr. | kr,
+Bruttofortjeneste | 5.392.917 | 4,617.911
+Personaleomkostninger | 1 | -5.211,258 | -4,142.609
+Resultat før af- og nedskrivninger | 181.659 | 475,302
+Af- og nedskrivninger af immaterielle og materielle anlægsaktiver | -330.372 | -324.092
+Resultat før finansielle poster | -148.713 | 151.210
+Finansielle indtægter | 246 | 600
+Finansielle omkostninger | -29,861 | -18.013
+Resultat før skat | -178.328 | 133.797
+Skat af årets resultat | 2 | 39.028 | -30.808
+Årets resultat | -139.300 | 102.989
+Foreslået udbytte | 114.400 | 400.000
+Overført resultat | -253.700 | -297.011
+-139.300 | 102.989
+Balance 31. december
+Note | 2021 | 2020
+kr. | kr,
+Aktiver
+Goodwill | 1.760.000 | 1.870.000
+Immaterielle anlægsaktiver | 1.760.000 | 1.870.000
+Andre anlæg, driftsmateriel og inventar | 1.123.048 | 1.250.893
+Indretning af lejede lokaler | 109.152 | 126.335
+Materielle anlægsaktiver | 1.232.200 | 1.377.228
+Deposita | 63.384 | 75.792
+Finansielle anlægsaktiver | 63.384 | 75.792
+Anlægsaktiver i alt | 3.055.584 | 3.323.020
+Tilgodehavender fra salg og tjenesteydelser | 676.950 | 239.254
+Igangværende arbejder for fremmed regning | 134.993 | 8.874
+Andre tilgodehavender | 17.600 | 32.415
+Selskabsskat | 8.000 | 251.182
+Tilgodehavender | 837.543 | 531.725
+Likvide beholdninger | 1.955.227 | 1.660.242
+Omsætningsaktiver i alt | 2.792.770 | 2.191.967
+Aktiveri alt | 5.848.354 | 5.514.987
+statsautoriserede revisorer
+Balance 31. december
+Note | 2021 | 2020
+kr, | kr.
+Passiver
+Virksomhedskapital | 50.000 | 50.000
+Overført resultat | 2.446.468 | 2.700.168
+Foreslået udbytte for regnskabsåret | 114.400 | 400.000
+Egenkapital | 2.610.868 | 3.150.168
+Hensættelse til udskudt skat | 556.243 | 595,271
+Hensatte forpligtelser i alt | 556.243 | 595.271
+Feriepengeforpligtelser | (ø] | 86.692
+Langfristede gældsforpligtelser | 3 | 0 | 86.692
+Modtagne forudbetalinger fra kunder | 64.744 | 26.129
+Leverandører af varer og tjenesteydelser | 234.422 | 214.855
+Selskabsskat | 0 | 4.642
+Anden gæld | 2.382.077 | 1.437.230
+Kortfristede gældsforpligtelser | 2.681.243 | 1.682.856
+Gældsforpligtelser i alt | 2.681.243 | 1.769.548
+Passiver i alt | 5,848,354 | 5.514.987
+Hovedaktivitet | 2
+statsautoriserede revisorer
+Noter
+2021 | 2020
+kr, | kr,
+1 | Personaleomkostninger
+Lønninger | 2.309.043 | 2.207.992
+Pensioner | 1.799,799 | 1.068.038
+Andre omkostninger til social sikring | 37.708 | 29.407
+Andre personaleomkostninger | 1.064.708 | 837.172
+5.211.258 | 4.142.609
+Gennemsnitligt antal beskæftigede medarbejdere | 5 | 4
+2021 | 2020
+kr. | kr,
+2 | Skataf årets resultat
+Årets aktuelle skat | 0 | 53.460
+Årets udskudte skat | -39.028 | -22.652
+-39.028 | 30.808
+3 | Langfristede gældsforpligtelser
+Gæld
+Gæld | 31. december | Afdrag | Restgæld
+1. januar 2021 | 2021 | næste år | efter 5 år
+Feriepengeforpligtelser | 86.692 | 0 | 0 | 0
+86.692 | 0 | 0 | 0
+4 > Hovedaktivitet
+Selskabets formål er at drive tandlægevirksomhed og anden hermed beslægtet virksomhed.

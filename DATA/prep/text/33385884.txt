@@ -1,0 +1,309 @@
+Tlf.: 87 10 63 00 | BDO Statsautoriseret revisionsaktieselskab
+randers@bdo.dk | Thors Bakke 4, 2.
+www.bdo.dk | DK-8900 Randers C
+CVR-nr. 20 22 26 7020222670
+H O HOLDING APS
+KERTEMINDEVEJ 15, 8940 RANDERS SV
+ÅRSRAPPORT | Års
+1. OKTOBER 2021 - 30. SEPTEMBER 2022
+Årsrapporten er fremlagt og godkendt på
+selskabets ordinære generalforsamling,
+den 3. januar 2023
+__________________________________
+Henrik Olesen
+CVR-NR. 29 84 55 30
+INDHOLDSFORTEGNELSE
+Side
+Selskabsoplysninger
+Selskabsoplysninger...................................................................................... | 3
+Erklæringer
+Ledelsespåtegning........................................................................................ | 4
+Den uafhængige revisors erklæring om udvidet gennemgang.................................... | 5-6
+Ledelsesberetning
+Ledelsesberetning........................................................................................ | 7
+Årsregnskab 1. oktober 2021 - 30. september 2022
+Resultatopgørelse........................................................................................ | 8
+Balance..................................................................................................... | 9-10
+Egenkapitalopgørelse.................................................................................... | 11
+Noter....................................................................................................... | 12-13
+Anvendt regnskabspraksis............................................................................... | 14-15
+BDO Statsautoriseret revisionsaktieselskab, en danskejet revisions- og rådgivningsvirksomhed, er medlem af BDO International Limited - et UK-baseret selskab med begrænset
+hæftelse - og en del af det internationale BDO netværk bestående af uafhængige medlemsfirmaer.
+SELSKABSOPLYSNINGER
+Selskabet | H O Holding ApS | E
+Kertemindevej 15
+8940 Randers SV
+CVR-nr.: | 29 84 55 30 29845530
+Stiftet: | 7. september 2006
+Kommune: | Randers
+Regnskabsår: | 1. oktober 2021 - 30. september 2022 | 1
+Direktion | Henrik Olesen
+Revision | BDO Statsautoriseret revisionsaktieselskab
+Thors Bakke 4, 2.
+8900 Randers C
+Pengeinstitut | Nordea Bank Danmark A/S
+Kirkegade 3
+8900 Randers C
+LEDELSESPÅTEGNING
+Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. oktober 2021 - 30.
+september 2022 for H O Holding ApS.
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+Det er min opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og
+finansielle stilling pr. 30. september 2022 samt af resultatet af selskabets aktiviteter for regnskabsåret
+1. oktober 2021 - 30. september 2022.
+Ledelsesberetningen indeholder efter min opfattelse en retvisende redegørelse for de forhold,
+beretningen omhandler.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Randers, den 3. januar 2023 | 0
+Direktion:
+________________________
+Henrik Olesen
+DEN UAFHÆNGIGE REVISORS ERKLÆRING OM UDVIDET GENNEMGANG
+Til kapitalejeren i H O Holding ApS
+Konklusion | Konk
+Vi har udført udvidet gennemgang af årsregnskabet for H O Holding ApS for regnskabsåret 1. oktober
+2021 - 30. september 2022, der omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter,
+herunder anvendt regnskabspraksis. Årsregnskabet udarbejdes efter årsregnskabsloven.
+Baseret på det udførte arbejde er det vores opfattelse, at årsregnskabet giver et retvisende billede af
+selskabets aktiver, passiver og finansielle stilling pr. 30. september 2022 samt af resultatet af
+selskabets aktiviteter for regnskabsåret 1. oktober 2021 - 30. september 2022 i overensstemmelse med
+årsregnskabsloven.
+Grundlag for konklusion | Grun
+Vi har udført vores udvidede gennemgang i overensstemmelse med Erhvervsstyrelsens erklærings-
+standard for små virksomheder og FSR – danske revisorers standard om udvidet gennemgang af
+årsregnskaber, der udarbejdes efter årsregnskabsloven. Vores ansvar ifølge disse standarder og krav er
+nærmere beskrevet i afsnittet ”Revisors ansvar for den udvidede gennemgang af årsregnskabet”. Vi er
+uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for
+Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere
+etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i
+henhold til disse krav og IESBA Code. Det er vores opfattelse, at det opnåede bevis er tilstrækkeligt og
+egnet som grundlag for vores konklusion.
+Ledelsens ansvar for årsregnskabet
+Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overens-
+stemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som
+ledelsen anser for nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset
+om denne skyldes besvigelser eller fejl.
+Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte
+driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt at udarbejde års-
+regnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til
+hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre
+dette.
+Revisors ansvar for den udvidede gennemgang af årsregnskabet
+Vores ansvar er at udtrykke en konklusion om årsregnskabet. Dette kræver, at vi planlægger og udfører
+handlinger med henblik på at opnå begrænset sikkerhed for vores konklusion om årsregnskabet og
+derudover udfører specifikt krævede supplerende handlinger med henblik på at opnå yderligere
+sikkerhed for vores konklusion.
+En udvidet gennemgang omfatter handlinger, der primært består af forespørgsler til ledelsen og, hvor
+det er hensigtsmæssigt, andre i virksomheden, analytiske handlinger og de specifikt krævede
+supplerende handlinger samt vurdering af det opnåede bevis.
+Omfanget af handlinger, der udføres ved en udvidet gennemgang, er mindre end ved en revision, og vi
+udtrykker derfor ingen revisionskonklusion om årsregnskabet.
+Udtalelse om ledelsesberetningen
+Ledelsen er ansvarlig for ledelsesberetningen.
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for
+konklusion med sikkerhed om ledelsesberetningen.
+DEN UAFHÆNGIGE REVISORS ERKLÆRING OM UDVIDET GENNEMGANG
+I tilknytning til vores udvidede gennemgang af årsregnskabet er det vores ansvar at læse ledelsesberet-
+ningen og i den forbindelse overveje, om ledelsesberetningen er væsentligt inkonsistent med årsregn-
+skabet eller vores viden opnået ved den udvidede gennemgang eller på anden måde synes at indeholde
+væsentlig fejlinformation.
+Vores ansvar er derudover at overveje, om ledelsesberetningen indeholder krævede oplysninger i
+henhold til årsregnskabsloven.
+Baseret på det udførte arbejde er det vores opfattelse, at ledelsesberetningen er i overensstemmelse
+med årsregnskabet og er udarbejdet i overensstemmelse med årsregnskabslovens krav. Vi har ikke
+fundet væsentlig fejlinformation i ledelsesberetningen.
+Randers, den 3. januar 2023 | 03-01-202
+BDO Statsautoriseret revisionsaktieselskab | 2022
+CVR-nr. 20 22 26 70
+Søren Rasborg | Erklær
+Statsautoriseret revisor
+MNE-nr. mne27742
+LEDELSESBERETNING
+Væsentligste aktiviteter
+Selskabets væsentligste aktiviteter er at eje kapitalandele i dattervirksomheder samt investering i
+andre værdipapirer.
+Betydningsfulde begivenheder, indtruffet efter regnskabsårets afslutning
+Der er ikke efter regnskabsårets afslutning indtruffet begivenheder af væsentlig betydning for
+selskabets finansielle stilling.
+RESULTATOPGØRELSE 1. OKTOBER - 30. SEPTEMBER
+Note | 2021/22 | 2020/21
+kr. | kr.
+BRUTTOTAB................................................................ | -12.471 | -26.614
+DRIFTSRESULTAT......................................................... | -12.471 | -26.614
+Indtægter af kapitalandele i dattervirksomheder................... | 1.291.070 | 2.921.699
+Andre finansielle indtægter............................................. | 1 | 77.156 | 393.722
+Andre finansielle omkostninger......................................... | 2 | -536.106 | -27.941
+RESULTAT FØR SKAT..................................................... | 819.649 | 3.260.866
+Skat af årets resultat..................................................... | 3 | 125.147 | -76.919
+ÅRETS RESULTAT......................................................... | 944.796 | 3.183.947
+FORSLAG TIL RESULTATDISPONERING
+Foreslået udbytte for regnskabsåret................................... | 114.400 | 113.000
+Ekstraordinært udbytte.................................................. | 1.250.000 | 0
+Henlæggelser til reserve for nettoopskrivning efter indre
+værdis metode............................................................. | 1.291.070 | 2.921.699
+Overført resultat.......................................................... | -1.710.674 | 149.248
+I ALT......................................................................... | 944.796 | 3.183.947
+BALANCE 30. SEPTEMBER
+AKTIVER | Note | 2022 | 2021
+kr. | kr.
+Kapitalandele i dattervirksomheder................................... | 14.097.975 | 15.056.905
+Finansielle anlægsaktiver.............................................. | 4 | 14.097.975 | 15.056.905
+ANLÆGSAKTIVER......................................................... | 14.097.975 | 15.056.905
+Tilgodehavende hos tilknyttede virksomheder....................... | 191.338 | 433.928
+Andre tilgodehavender................................................... | 200.000 | 202.226
+Tilgodehavende selskabsskat............................................ | 155.281 | 0
+Tilgodehavende sambeskatningsbidrag................................ | 597.837 | 1.116.361
+Tilgodehavender.......................................................... | 1.144.456 | 1.752.515
+Andre værdipapirer og kapitalandele.................................. | 5 | 3.448.360 | 3.274.553
+Værdipapirer.............................................................. | 3.448.360 | 3.274.553
+Likvide beholdninger.................................................... | 1.702 | 37.053
+OMSÆTNINGSAKTIVER................................................... | 4.594.518 | 5.064.121
+AKTIVER.................................................................... | 18.692.493 | 20.121.026
+BALANCE 30. SEPTEMBER
+PASSIVER | Note | 2022 | 2021
+kr. | kr.
+Anpartskapital............................................................. | 125.000 | 125.000
+Reserve for nettoopskrivning efter indre værdis metode.......... | 9.347.975 | 10.306.905
+Overført overskud......................................................... | 8.763.891 | 8.224.566
+Forslag til udbytte........................................................ | 114.400 | 113.000
+EGENKAPITAL.............................................................. | 18.351.266 | 18.769.471
+Selskabsskat................................................................ | 278.521 | 1.018.614
+Langfristede gældsforpligtelser....................................... | 6 | 278.521 | 1.018.614
+Leverandører af varer og tjenesteydelser............................ | 4.000 | 4.000
+Gæld, tilknyttede virksomheder........................................ | 58.706 | 328.941
+Kortfristede gældsforpligtelser....................................... | 62.706 | 332.941
+GÆLDSFORPLIGTELSER.................................................. | 341.227 | 1.351.555
+PASSIVER................................................................... | 18.692.493 | 20.121.026
+Eventualposter mv. | 7
+Medarbejderforhold | 8
+EGENKAPITALOPGØRELSE
+Reserve for
+nettoopskriv-
+ning efter
+indre værdis | Overført | Forslag til
+Anpartskapital | metode | overskud | udbytte | I alt
+Egenkapital 1. oktober 2021................. | 125.000 10.306.905 | 8.224.565 | 113.000 18.769.470
+Forslag til resultatdisponering.............. | 1.291.070 -1.710.674 | 1.364.400 | 944.796
+Transaktioner med ejere
+Ordinært udbytte.............................. | -113.000 | -113.000
+Ekstraordinært udbytte...................... | -1.250.000 -1.250.000
+Overførsler
+Modt./dekl. udbytte.......................... | -2.250.000 | 2.250.000 | 0
+Egenkapital 30. september 2022......... | 125.000 9.347.975 8.763.891 | 114.400 18.351.266
+NOTER
+2021/22 | 2020/21 | Note
+kr. | kr.
+Andre finansielle indtægter | 1
+Renteindtægter fra tilknyttede virksomheder....................... | 6.256 | 14.396
+Finansielle indtægter i øvrigt........................................... | 70.900 | 379.326
+77.156 | 393.722
+Andre finansielle omkostninger | 2
+Renteomkostninger til tilknyttede virksomheder.................... | 1.909 | 15.791
+Finansielle omkostninger i øvrigt....................................... | 534.197 | 12.150
+536.106 | 27.941
+Skat af årets resultat | 3
+Beregnet skat af årets skattepligtige indkomst...................... | -103.718 | 76.919
+Regulering skat vedrørende tidligere år............................... | -21.429 | 0
+-125.147 | 76.919
+Finansielle anlægsaktiver | 4
+Kapitalandele i
+dattervirksom-
+heder
+Kostpris 1. oktober 2021.................................................................... | 4.750.000
+Kostpris 30. september 2022............................................................. | 4.750.000
+Værdireguleringer 1. oktober 2021....................................................... | 11.403.801
+Udloddet resultat ............................................................................ | -2.250.000
+Årets værdireguleringer .................................................................... | 1.565.294
+Værdireguleringer 30. september 2022................................................ | 10.719.095
+Af- og nedskrivninger på merværdier og goodwill 1. oktober 2021................. | 1.096.896
+Afskrivninger på goodwill................................................................... | 274.224
+Af- og nedskrivninger på merværdier og goodwill 30. september 2022........ | 1.371.120
+Regnskabsmæssig værdi 30. september 2022........................................ | 14.097.975
+Andre værdipapirer og kapitalandele | 5
+Under omsætningsaktiver indgår værdipapirer målt til dagsværdi med følgende beløb:
+Investerings- Investeringsfore- | Akk. investe- | Danske unote-
+forening aktier ning obligationer | ringsforening | rede aktier
+Dagsværdi 30. september 2022. | 1.425.839 | 486.104 | 886.417 | 650.000
+Årets værdiregulering i resul-
+tatopgørelsen...................... | -188.504 | -80.923 | -236.349 | 0
+NOTER
+Note
+Langfristede gældsforpligtelser | 6
+30/9 2022 | Afdrag | Restgæld | 30/9 2021
+gæld i alt | næste år | efter 5 år | gæld i alt
+Selskabsskat........................................ | 278.521 | 0 | 0 | 1.018.614
+278.521 | 0 | 0 1.018.614
+Eventualposter mv. | 7
+Hæftelse i sambeskatningen
+Koncernens danske selskaber hæfter solidarisk for skat af koncernens sambeskattede indkomst
+og for eventuelle kildeskatter såsom udbytteskat mv.
+Skyldig skat af koncernens sambeskattede indkomst udgør 279 tkr. pr. balancedagen.
+2021/22 | 2020/21
+Medarbejderforhold | 8
+Antal personer beskæftiget i gennemsnit: | 1 | 1
+ANVENDT REGNSKABSPRAKSIS
+Årsrapporten for H O Holding ApS for 2021/22 er aflagt i overensstemmelse med den danske årsregn- Reg true
+skabslovs bestemmelser for virksomheder i regnskabsklasse B med tilvalg af regler fra regnskabsklasse | true
+C.
+Årsrapporten er udarbejdet efter samme regnskabspraksis som sidste år.
+RESULTATOPGØRELSEN
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til salg, reklame, administration, lokaler, tab på
+debitorer, leasingomkostninger mv.
+Indtægter af kapitalandele i dattervirksomheder
+I moderselskabets resultatopgørelse indregnes den forholdsmæssige andel af de enkelte tilknyttede
+virksomheders resultat efter fuld eliminering af intern avance/tab og fradrag af afskrivning på
+goodwill.
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indeholder renteindtægter og -omkostninger, realiserede og
+urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta,
+amortisering af finansielle aktiver og forpligtelser samt tillæg og godtgørelse under acontoskatteord-
+ningen mv. Finansielle indtægter og omkostninger indregnes med de beløb, der vedrører regnskabsåret.
+Skat
+Årets skat, som består af årets aktuelle skat og forskydning i udskudt skat, indregnes i resultatop-
+gørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del, der
+kan henføres til posteringer direkte på egenkapitalen.
+BALANCEN
+Finansielle anlægsaktiver
+Kapitalandele i dattervirksomheder måles i moderselskabets balance efter den indre værdis metode,
+der anses som en målemetode.
+Kapitalandele i dattervirksomheder måles i balancen til den forholdsmæssige andel af virksomhedernes
+regnskabsmæssige indre værdi opgjort efter moderselskabets regnskabspraksis med fradrag eller tillæg
+af urealiserede koncerninterne avancer og tab og med tillæg eller fradrag af resterende værdi af
+positiv eller negativ goodwill opgjort efter overtagelsesmetoden. Negativ goodwill indregnes i
+resultatopgørelsen ved købet af kapitalandelen. Vedrører den negative goodwill overtagne
+eventualforpligtelser, indtægtsføres negativ goodwill først, når eventualforpligtelserne er afviklet eller
+bortfaldet.
+Ved køb af virksomheder anvendes overtagelsesmetoden med omvurdering af alle identificerede aktiver
+og forpligtelser til dagsværdi på overtagelsesdagen. Dagsværdien er opgjort på baggrund af handler på
+et aktivt marked, alternativt beregnet ved anvendelse af almindeligt accepterede værdiansættelses-
+modeller.
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien
+reduceres med nedskrivning til imødegåelse af forventede tab.
+Værdipapirer
+Værdipapirer indregnet under omsætningsaktiver, omfatter børsnoterede obligationer, aktier og andre
+værdipapirer, der måles til dagsværdi på balancedagen. Børsnoterede værdipapirer måles til børskurs.
+Ikke børsnoterede værdipapirer og kapitalandele måles til kostpris.
+ANVENDT REGNSKABSPRAKSIS
+Skyldig skat og udskudt skat
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af
+årets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for
+betalte acontoskatter.
+Selskabet er sambeskattet med koncernforbundne danske selskaber. Den aktuelle selskabsskat fordeles
+mellem de sambeskattede selskaber i forhold til disses skattepligtige indkomster og med fuld fordeling
+med | refusion | vedrørende | skattemæssige | underskud. | De | sambeskattede | selskaber | indgår | i
+acontoskatteordningen. Skyldig og tilgodehavende sambeskatningsbidrag indregnes i balancen under
+henholdsvis omsætningsaktiver og gæld.
+Udskudt skat måles af midlertidige forskelle mellem regnskabsmæssig og skattemæssig værdi af aktiver
+og forpligtelser.
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud,
+måles til den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat af frem-
+tidig indtjening, eller ved modregning i udskudte skatteforpligtelser inden for samme juridiske skatte-
+enhed.
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning
+vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som
+følge af ændringer i skattesatser indregnes i resultatopgørelsen bortset fra poster, der føres direkte på
+egenkapitalen.
+Gældsforpligtelser
+Amortiseret kostpris for kortfristede gældsforpligtelser svarer normalt til nominel værdi.

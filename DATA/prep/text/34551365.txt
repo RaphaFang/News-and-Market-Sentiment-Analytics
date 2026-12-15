@@ -1,0 +1,266 @@
+PO2 ApS
+Bernhardt Jensens Boulevard 67,1, 8000 Aarhus C
+Årsrapport for
+3. juni 2022 - 31. december 2022
+CVR-nr. 43 32 07 34
+Årsrapporten er
+fremlagt og godkendt
+på selskabets ordinære
+generalforsamling
+den 30/6 2023
+Kim Branick
+Dirigent
+Indholdsfortegnelse
+Side
+Påtegninger
+Ledelsespåtegning | 1
+Revisors erklæring om opstilling af årsregnskab | 2
+Selskabsoplysninger
+Selskabsoplysninger | 3
+Årsregnskab
+Resultatopgørelse 3. juni - 31. december | 4
+Balance 31. december | 5
+Egenkapitalopgørelse | 7
+Noter til årsregnskabet | 8
+Ledelsespåtegning
+Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 3. juni - 31. december 2022
+for PO2 ApS.
+Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven. Selskabet opfylder betingelserne for at
+undlade at lade årsregnskabet revidere.
+Årsregnskabet giver efter min opfattelse et retvisende billede af selskabets aktiver, passiver og finansielle
+stilling pr. 31. december 2022 samt af resultatet af selskabets aktiviteter for 2022.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Aarhus C, den 30. juni 2023
+Direktion
+8307b0e3ad43f8
+Kim Branick
+Direktør
+Revisors erklæring om opstilling af årsregnskab
+Til ledelsen i PO2 ApS
+Vi har opstillet årsregnskabet for PO2 ApS for regnskabsåret 3. juni - 31. december 2022 på grundlag af
+selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.
+Årsregnskabet omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder anvendt
+regnskabspraksis.
+Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysninger.
+Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet i
+overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og
+International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske
+adfærd (IESBA Code), herunder principper vedrørende integritet, objektivitet, professionel kompetence og
+fornøden omhu.
+Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillingen af
+årsregnskabet, er Deres ansvar.
+Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke
+forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til brug for
+at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvorvidt
+årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+Trekantområdet, den 30. juni 2023
+PricewaterhouseCoopers
+Statsautoriseret Revisionspartnerselskab
+CVR-nr. 33 77 12 31
+34c55fc1c2a1ce
+Morten Jacobsen
+statsautoriseret revisor
+mne44140
+Selskabsoplysninger
+Selskabet | PO2 ApS
+Bernhardt Jensens Boulevard 67,1
+8000 Aarhus C
+CVR-nr: 43 32 07 34
+Regnskabsperiode: 3. juni - 31. december
+Stiftet: 3. juni 2022
+Regnskabsår: 1. regnskabsår
+Hjemstedskommune: Aarhus
+Direktion | Kim Branick
+Revisor | PricewaterhouseCoopers
+Statsautoriseret Revisionspartnerselskab
+Herredsvej 32
+7100 Vejle
+Resultatopgørelse 3. juni - 31. december
+Note | 2022
+DKK
+7 måneder
+Bruttoresultat før værdiregulering | -28.910
+Værdiregulering af investeringsaktiver | 2 | 1.592.741
+Bruttofortjeneste efter værdiregulering | 1.563.831
+Finansielle omkostninger | -203.280
+Resultat før skat | 1.360.551
+Skat af årets resultat | 3 | -300.544
+Årets resultat | 1.060.007
+Resultatdisponering
+2022
+DKK
+Forslag til resultatdisponering
+Overført resultat | 1.060.007
+1.060.007
+Balance 31. december
+Aktiver
+Note | 2022
+DKK
+Investeringsejendomme | 5.300.303
+Materielle anlægsaktiver | 4 | 5.300.303
+Anlægsaktiver | 5.300.303
+Andre tilgodehavender | 35.580
+Tilgodehavender | 35.580
+Omsætningsaktiver | 35.580
+Aktiver | 5.335.883
+Balance 31. december
+Passiver
+Note | 2022
+DKK
+Selskabskapital | 40.000
+Overført resultat | 1.060.007
+Egenkapital | 1.100.007
+Hensættelse til udskudt skat | 300.544
+Hensatte forpligtelser | 300.544
+Anden gæld | 2.962.400
+Langfristede gældsforpligtelser | 2.962.400
+Leverandører af varer og tjenesteydelser | 10.000
+Gæld til tilknyttede virksomheder | 962.932
+Kortfristede gældsforpligtelser | 972.932
+Gældsforpligtelser | 3.935.332
+Passiver | 5.335.883
+Væsentligste aktiviteter | 1
+Eventualposter og øvrige økonomiske forpligtelser | 5
+Anvendt regnskabspraksis | 6
+Egenkapitalopgørelse
+Selskabs | Overført | I alt
+kapital | resultat
+DKK | DKK | DKK
+Egenkapital 3. juni | 0 | 0 | 0
+Kontant indbetaling i forbindelse med stiftelse | 40.000 | 0 | 40.000
+Årets resultat | 0 | 1.060.007 | 1.060.007
+Egenkapital 31. december | 40.000 | 1.060.007 | 1.100.007
+Noter til årsregnskabet
+1. | Væsentligste aktiviteter
+Selskabets formål er opførelse, køb, udlejning og salg af fast ejendom og anden hermed beslægtet
+virksomhed.
+2022
+DKK
+2. | Værdiregulering af investeringsaktiver
+Værdiregulering til dagsværdi | 1.592.741
+1.592.741
+2022
+DKK
+3. | Skat af årets resultat
+Årets udskudte skat | 300.544
+300.544
+Noter til årsregnskabet
+4. | Aktiver der måles til dagsværdi
+Investerings
+ejendomme
+DKK
+Kostpris 3. juni | 0
+Tilgang i årets løb | 3.707.562
+Kostpris 31. december | 3.707.562
+Værdireguleringer 3. juni | 0
+Årets værdireguleringer | 1.592.741
+Værdireguleringer 31. december | 1.592.741
+Regnskabsmæssig værdi 31. december | 5.300.303
+Forudsætninger ved opgørelse af dagsværdi af investeringsejendommene
+Investeringsejendomme består af grundarealer beliggende i Skælskør, hvor der er planlagt byggeri af boliger.
+Værdiansættelsen tager udgangspunkt i byggeretskvadratmeter, som er værdiansat ud fra forventet
+omkostning til byggeri, forventet lejeindtægt og afkastkrav. Omkostninger til byggeri er fastsat ud fra faktisk
+tilbud. Det planlagte byggeri er værdiansat med afkastkrav på 4,75 % og under forudsætning af lav tomgang,
+stabilt lejeniveau og lave vedligeholdelsesomkostninger.
+2022
+DKK
+5. | Eventualposter og øvrige økonomiske forpligtelser
+Pant og sikkerhedsstillelse
+Følgende aktiver er stillet til sikkerhed for bankforbindelser:
+Til sikkerhed for pantebrevsgæld, 11.500 t.kr, er der givet pant i grunde og bygninger, | 5.300.303
+hvis regnskabsmæssige værdi pr. 31. december 2022 udgør:
+Der stilles sikkerhed for den samlede pantebrevsgæld på tværs af selskaberne PO1 ApS, PO2 ApS, PO3 ApS
+og PO4 ApS.
+Andre eventualforpligtelser
+Koncernens selskaber hæfter solidarisk for skat af koncernens sambeskattede indkomst mv. Det samlede
+beløb for skyldig selskabsskat fremgår af årsrapporten for Anpartsselskabet af 30.7.1993, der er
+administrationsselskab i forhold til sambeskatningen. Koncernens selskaber hæfter endvidere solidarisk for
+danske kildeskatter i form af udbytteskat, royaltyskat og renteskat. Eventuelle senere korrektioner til
+selskabsskatter og kildeskatter kan medføre, at selskabets hæftelse udgør et større beløb.
+Noter til årsregnskabet
+6. | Anvendt regnskabspraksis
+Årsrapporten for PO2 ApS for 2022 er udarbejdet i overensstemmelse med årsregnskabslovens bestemmelser
+for virksomheder i regnskabsklasse B med tilvalg af enkelte regler i klasse C.
+Årsregnskabet for 2022 er aflagt i DKK.
+Generelt om indregning og måling
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes. Herudover indregnes værdireguleringer
+af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i
+resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger,
+nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af
+beløb, der tidligere har været indregnet i resultatopgørelsen.
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og
+aktivets værdi kan måles pålideligt.
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå
+selskabet, og forpligtelsens værdi kan måles pålideligt.
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser
+som beskrevet for hver enkelt regnskabspost nedenfor.
+Resultatopgørelse
+Andre eksterne omkostninger
+Andre eksterne omkostninger indeholder omkostninger til administration mv.
+Bruttoresultat
+Bruttotab opgøres med henvisning til årsregnskabslovens § 32 som et sammendrag af og andre eksterne
+omkostninger.
+Finansielle poster
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører
+regnskabsåret.
+Skat af årets resultat
+Skat af årets resultat, som består af årets aktuelle skat og årets udskudte skat, indregnes i resultatopgørelsen
+med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del, der kan henføres til
+egenkapitaltransaktioner.
+Selskabet er sambeskattet med Anpartsselskabet af 30.7.1993. Den danske selskabsskat fordeles mellem de
+sambeskattede danske selskaber i forhold til disses skattepligtige indkomster.
+Balance
+Investeringsejendomme
+Investeringsejendomme udgør investeringer i grunde og bygninger med det formål at opnå afkast af den
+investerede kapital i form af løbende driftsafkast og/eller kapitalgevinst ved videresalg.
+Noter til årsregnskabet
+Investeringsejendomme måles ved anskaffelse til kostpris omfattende anskaffelsespris inkl. købsomkost
+ninger. Kostprisen for egne opførte investeringsejendomme omfatter anskaffelsesprisen og omkostninger
+direkte tilknyttet anskaffelsen, herunder købsomkostninger og indirekte omkostninger til lønforbrug,
+materialer, komponenter og underleverandører indtil det tidspunkt, hvor aktivet er klar til at blive taget i
+brug.
+Renteomkostninger på lån indregnes ikke i kostprisen i opførelses- og ombygningsperioder.
+Det er ledelsens vurdering, at der ikke har været vanskeligheder med klassifikationen af ejendommene som
+investeringsejendomme.
+Dagsværdien er udtryk for den pris ejendommen kan handles til mellem velinformerede og villige parter på
+uafhængige vilkår på balancedagen. Fastlæggelse af dagsværdi medfører væsentlige regnskabsmæssige skøn.
+De anvendte skøn er baseret på historiske oplysninger samt forudsætninger, som ledelsen vurderer forsvar
+lige, men som i sagens natur er usikre og uforudsigelige. De faktiske begivenheder eller omstændigheder vil
+sandsynligvis afvige fra de i beregningerne forudsatte, idet forudsatte begivenheder ofte ikke indtræder som
+forventet. Disse afvigelser kan være væsentlige. Der er i noterne givet oplysninger om de anvendte
+forudsætninger.
+Afkastbaseret model
+Dagsværdien for investeringsejendomme pr. 31. december 2022 er for hver enkelt ejendom opgjort ved hjælp
+af en afkastbaseret model, hvor den forventede fremtidige pengestrømme for det kommende år sammen med
+en afkastgrad danner grundlag for ejendommens dagsværdi. Beregningerne tager udgangspunkt i ejendom
+menes budget for det kommende år. Der er i budgettet taget højde for lejeudvikling, tomgang, driftsomkost
+ninger, vedligeholdelse og administration mv. Den budgetterede pengestrøm divideres med den skønnede
+afkastgrad, hvorved ejendommens dagsværdi fremkommer.
+Den herved beregnede værdi korrigeres for eventuelle driftsfremmede aktiver, såsom likvider, deposita mv.,
+såfremt disse ikke indgår særskilt andet sted i balancen.
+Tilgodehavender
+Tilgodehavender måles i balancen til amortiseret kostpris eller en lavere nettorealisationsværdi, hvilket
+normalt udgør nominel værdi med fradrag af nedskrivning til imødegåelse af tab.
+Udskudte skatteaktiver og -forpligtelser
+Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellem regnskabs
+mæssig og skattemæssig værdi af aktiver og forpligtelser, opgjort på grundlag af den planlagte anvendelse af
+aktivet, henholdsvis afvikling af forpligtelsen.
+Udskudte skatteaktiver, herunder skatteværdien af fremførselsberettiget skattemæssigt underskud, måles til
+den værdi, hvortil aktivet forventes at kunne realiseres, enten ved udligning i skat af fremtidig indtjening eller
+ved modregning i udskudte skatteforpligtelser inden for samme juridiske skatteenhed.
+Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være
+gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat, som følge af
+ændringer i skattesatser, indregnes i resultatopgørelsen eller i egenkapitalen, når den udskudte skat vedrører
+poster, der er indregnet i egenkapitalen.
+Aktuelle skattetilgodehavender og -forpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets
+skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for betalte
+acontoskatter. Tillæg og godtgørelse under acontoskatteordningen indregnes i resultatopgørelsen under
+finansielle poster.
+Noter til årsregnskabet
+Finansielle gældsforpligtelser
+Lån indregnes ved låneoptagelsen til det modtagne provenu med fradrag af afholdte
+transaktionsomkostninger. I efterfølgende perioder måles lånene til amortiseret kostpris, således at
+forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen som en renteomkostning
+over låneperioden.
+Øvrige gældsforpligtelser måles til amortiseret kostpris, der i al væsentlighed svarer til nominel værdi.

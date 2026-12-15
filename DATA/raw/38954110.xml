@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:b="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature"
+            xmlns:c="http://xbrl.dcca.dk/cmn"
+            xmlns:d="http://xbrl.dcca.dk/fsa"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26"
+            xmlns:e="http://xbrl.dcca.dk/gsd"
+            xmlns:f="http://xbrl.dcca.dk/sob"
+            xmlns:g="http://xbrl.dcca.dk/arr"
+            xmlns:h="http://xbrl.dcca.dk/mrv"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20241001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="c11">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c78">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfExecutiveBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									1
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c63">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfSupervisoryBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									1
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c64">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfSupervisoryBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									2
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c65">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfMemberOfSupervisoryBoardDimension">
+								    <c:memberOfBoardIdentifier>
+									3
+								</c:memberOfBoardIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c12">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:typedMember dimension="c:IdentificationOfAuditorDimension">
+								    <c:auditorIdentifier>
+									1
+								</c:auditorIdentifier>
+							  </xbrldi:typedMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c32">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2024-01-01</xbrli:startDate>
+							  <xbrli:endDate>2024-12-31</xbrli:endDate>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c49">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2025-12-31</xbrli:instant>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c48">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2024-12-31</xbrli:instant>
+						</xbrli:period>
+					</xbrli:context>
+   <xbrli:context id="c87">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2025-01-01</xbrli:instant>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:explicitMember dimension="d:ClassesOfEquityDimension">
+								d:ContributedCapitalMember
+							</xbrldi:explicitMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c105">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2025-01-01</xbrli:instant>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:explicitMember dimension="d:ClassesOfEquityDimension">
+								d:RetainedEarningsMember
+							</xbrldi:explicitMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c106">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:startDate>2025-01-01</xbrli:startDate>
+							  <xbrli:endDate>2025-12-31</xbrli:endDate>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:explicitMember dimension="d:ClassesOfEquityDimension">
+								d:RetainedEarningsMember
+							</xbrldi:explicitMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c89">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2025-12-31</xbrli:instant>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:explicitMember dimension="d:ClassesOfEquityDimension">
+								d:ContributedCapitalMember
+							</xbrldi:explicitMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:context id="c107">
+						<xbrli:entity>
+							  <xbrli:identifier scheme="http://www.dcca.dk/cvr">30708075</xbrli:identifier>
+						</xbrli:entity>
+						<xbrli:period>
+							  <xbrli:instant>2025-12-31</xbrli:instant>
+						</xbrli:period>
+						<xbrli:scenario>
+							  <xbrldi:explicitMember dimension="d:ClassesOfEquityDimension">
+								d:RetainedEarningsMember
+							</xbrldi:explicitMember>
+						</xbrli:scenario>
+					</xbrli:context>
+   <xbrli:unit id="u3">
+						<xbrli:measure>iso4217:DKK</xbrli:measure>
+					</xbrli:unit>
+   <xbrli:unit id="u4">
+						<xbrli:measure>xbrli:pure</xbrli:measure>
+					</xbrli:unit>
+   <g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyOtherMattersExtendedReview contextRef="c11">false</g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyOtherMattersExtendedReview>
+   <d:SelectedElementsFromReportingClassD contextRef="c11">false</d:SelectedElementsFromReportingClassD>
+   <e:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="c11" id="ParaIndex_1599_CellNumber_XB2.B1E_CellInstance_0">8000 Aarhus C</e:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyLegislationOnFinancialReportingIncludingAccountingAndStorageOfAccountingRecordsExtendedReview contextRef="c11">false</g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyLegislationOnFinancialReportingIncludingAccountingAndStorageOfAccountingRecordsExtendedReview>
+   <g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyTheCompaniesActOrEquivalentLegislationThatTheCompanyIsSubjectToExtendedReview contextRef="c11">false</g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyTheCompaniesActOrEquivalentLegislationThatTheCompanyIsSubjectToExtendedReview>
+   <e:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="c11" id="ParaIndex_1598_CellNumber_XB2.B1D_CellInstance_0">Værkmestergade 3, 4. sal</e:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <d:ClassOfReportingEntity contextRef="c11">Regnskabsklasse B</d:ClassOfReportingEntity>
+   <g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyTheCriminalCodeAndFiscalTaxAndSubsidyLegislationExtendedReview contextRef="c11">false</g:ReportingResponsibilitiesAccordingToTheDanishExecutiveOrderOnApprovedAuditorsReportsEspeciallyTheCriminalCodeAndFiscalTaxAndSubsidyLegislationExtendedReview>
+   <d:SelectedElementsFromReportingClassC contextRef="c11">false</d:SelectedElementsFromReportingClassC>
+   <e:InformationOnTypeOfSubmittedReport contextRef="c11">Årsrapport</e:InformationOnTypeOfSubmittedReport>
+   <e:IdentificationNumberCvrOfSubmittingEnterprise contextRef="c11" id="ParaIndex_1598_CellNumber_XB2.B1B_CellInstance_0">29690065</e:IdentificationNumberCvrOfSubmittingEnterprise>
+   <e:NameOfSubmittingEnterprise contextRef="c11" id="ParaIndex_1598_CellNumber_XB2.B1C_CellInstance_0">Aros statsautoriserede revisorer</e:NameOfSubmittingEnterprise>
+   <e:ReportingPeriodStartDate contextRef="c11">2025-01-01</e:ReportingPeriodStartDate>
+   <e:ToolForPreparingTheXBRLInstanceDocument contextRef="c11" id="ParaIndex_1610_CellNumber_XB2.B4B_CellInstance_0">CaseWare-FSR</e:ToolForPreparingTheXBRLInstanceDocument>
+   <e:ReportingPeriodEndDate contextRef="c11">2025-12-31</e:ReportingPeriodEndDate>
+   <e:PrecedingReportingPeriodStartDate contextRef="c11">2024-01-01</e:PrecedingReportingPeriodStartDate>
+   <e:PredingReportingPeriodEndDate contextRef="c11">2024-12-31</e:PredingReportingPeriodEndDate>
+   <e:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="c11" id="ParaIndex_1601_CellNumber_XB2.B1K_CellInstance_0">Line Bjerregaard Jessen</e:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <e:DateOfGeneralMeeting contextRef="c11">2026-02-20</e:DateOfGeneralMeeting>
+   <c:TypeOfAuditorAssistance contextRef="c11" id="ParaIndex_1610_CellNumber_XB2.B4A_CellInstance_0">Erklæring om udvidet gennemgang</c:TypeOfAuditorAssistance>
+   <e:InformationOnTypeOfSubmittedReport contextRef="c11">Årsrapport</e:InformationOnTypeOfSubmittedReport>
+   <f:IdentificationOfApprovedAnnualReport contextRef="c11" id="ParaIndex_733" xml:lang="da">Bestyrelsen og direktionen har dags da­to be­hand­let og god­kendt års­rap­por­ten for regn­skabs­året 1. januar - 31. december 2025 for Seismonaut A/S.</f:IdentificationOfApprovedAnnualReport>
+   <f:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="c11" id="ParaIndex_738" xml:lang="da">Års­rap­por­ten af­læg­ges i ov­er­ens­stem­mel­se med års­regn­skabs­lov­en.</f:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+   <f:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="c11" id="ParaIndex_743" xml:lang="da">Det er vo­res op­fat­tel­se, at års­regn­ska­bet gi­ver et ret­vi­sen­de bil­lede af sel­ska­bets ak­ti­ver, pas­si­ver og fi­nan­si­el­le stil­ling pr. 31. december 2025 og re­sul­ta­tet af sel­ska­bets ak­ti­vi­te­ter for regn­skabs­året 1. januar - 31. december 2025.</f:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+   <f:ManagementsStatementAboutManagementsReview contextRef="c11" id="ParaIndex_748" xml:lang="da">Le­del­ses­be­ret­ning­en in­de­hol­der ef­ter vo­res op­fat­tel­se en ret­vi­sen­de re­de­gø­rel­se for de for­hold, be­ret­ning­en om­hand­ler.</f:ManagementsStatementAboutManagementsReview>
+   <f:StatementOnOptingOutOfAuditingFinancialStatementsInNextReportingPeriodDueToExemption contextRef="c11" id="ParaIndex_753" xml:lang="da">Le­del­sen ind­stil­ler til ge­ne­ral­for­sam­ling­en, at års­regn­ska­bet for 2026 ik­ke skal re­vi­de­res. Le­del­sen an­ser be­tin­gel­ser­ne for at und­la­de re­vi­sion for op­fyldt.</f:StatementOnOptingOutOfAuditingFinancialStatementsInNextReportingPeriodDueToExemption>
+   <f:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="c11" id="ParaIndex_763" xml:lang="da">Års­rap­por­ten ind­stil­les til ge­ne­ral­for­sam­ling­ens god­ken­del­se.</f:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+   <c:NameAndSurnameOfMemberOfExecutiveBoard contextRef="c78" id="ParaIndex_779_CellNumber_A1.A1_CellInstance_0">Line Bjerregaard Jessen</c:NameAndSurnameOfMemberOfExecutiveBoard>
+   <c:TitleOfMemberOfExecutiveBoard contextRef="c78" id="ParaIndex_781_CellNumber_A1.T1_CellInstance_0">direktør</c:TitleOfMemberOfExecutiveBoard>
+   <c:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c63" id="ParaIndex_853_CellNumber_A2.A1_CellInstance_0">Niels Crone Madsen</c:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <c:TitleOfMemberOfSupervisoryBoard contextRef="c63" id="ParaIndex_855_CellNumber_A2.TIT1_CellInstance_0">formand</c:TitleOfMemberOfSupervisoryBoard>
+   <c:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c64" id="ParaIndex_861_CellNumber_A2.B1_CellInstance_0">Kristian Holmgaard Bernth</c:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <c:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="c65" id="ParaIndex_869_CellNumber_A2.C1_CellInstance_0">Line Bjerregaard Jessen</c:NameAndSurnameOfMemberOfSupervisoryBoard>
+   <g:AddresseeOfAuditorsReportOnExtendedReviewOfFinancialStatements contextRef="c11" id="ParaIndex_1047" xml:lang="da">Til kapitalejeren i Seismonaut A/S</g:AddresseeOfAuditorsReportOnExtendedReviewOfFinancialStatements>
+   <g:TypeOfModifiedOpinionOnAuditedFinancialStatementsExtendedReview contextRef="c11" id="ParaIndex_1051" xml:lang="da">Konklusion</g:TypeOfModifiedOpinionOnAuditedFinancialStatementsExtendedReview>
+   <g:OpinionOnFinancialStatementsExtendedReview contextRef="c11" id="ParaIndex_1053" xml:lang="da">Vi har ud­ført ud­vid­et gen­nem­gang af års­regn­ska­bet for Seismonaut A/S for regn­skabs­å­ret 1. januar - 31. december 2025, der om­fat­ter an­vendt regn­skabs­prak­sis, re­sul­tat­op­gø­rel­se, ba­lan­ce og no­ter. Årsregnskabet ud­ar­bej­des ef­ter års­regn­skabs­lov­en.Baseret på det udførte arbejde er det vores opfattelse, at års­regn­ska­bet giver et retvisende billede af sel­ska­bets aktiver, passiver og finansielle stilling pr. 31. december 2025 samt af resultatet af sel­ska­bets aktiviteter for regnskabsåret 1. januar - 31. december 2025 i overens­stemmelse med års­regn­skabs­lov­en.</g:OpinionOnFinancialStatementsExtendedReview>
+   <g:TypeOfBasisForModifiedOpinionOnFinancialStatementsExtendedReview contextRef="c11" id="ParaIndex_1059" xml:lang="da">Grundlag for konklusion</g:TypeOfBasisForModifiedOpinionOnFinancialStatementsExtendedReview>
+   <g:DescriptionOfQualificationsOfFinancialStatementsExtendedReview contextRef="c11" id="ParaIndex_1065" xml:lang="da">Vi har udf­ørt vores ud­vid­ede gen­nem­gang i over­ens­stem­mel­se med Er­hvervs­styrel­sens er­klæ­rings­stand­ard for små virk­som­hed­er og FSR - dans­ke re­visor­ers stand­ard om ud­vid­et gen­nem­gang af års­regn­skab­er, der ud­ar­bej­des ef­ter års­regn­skabs­lov­en. Vores an­svar i­føl­ge dis­se stand­ard­er og krav er nær­me­re be­skrev­et i af­snit­tet “Re­vi­sors an­svar for den ud­vid­ede gen­nem­gang af års­regn­ska­bet“. Vi er u­af­hæng­ige af selskabet i ov­er­ens­stem­mel­se med International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yd­er­lig­ere etiske krav, der er gæld­en­de i Dan­mark, li­ge­som vi har op­fyldt vores ø­vri­ge e­tis­ke for­plig­tel­ser i hen­hold til dis­se krav og IESBA Code. Det er vores op­fat­tel­se, at det op­nå­ede be­vis er til­stræk­ke­ligt og eg­net som grund­lag for vores konklusion.</g:DescriptionOfQualificationsOfFinancialStatementsExtendedReview>
+   <g:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatementsExtendedReview contextRef="c11" id="ParaIndex_1097" xml:lang="da">Led­el­sen har an­svar­et for ud­ar­bej­del­sen af et års­regn­skab, der gi­ver et ret­vi­sen­de bil­lede i over­ens­stem­mel­se med års­regn­skabs­lov­en. Led­el­sen har end­vi­de­re an­svar­et for den in­ter­ne kon­trol, som led­el­sen an­ser for nød­ven­dig for at ud­ar­bej­de et års­regn­skab ud­en væ­sent­lig fejl­in­for­ma­ti­on, u­an­set om den­ne skyl­des be­svig­el­ser el­ler fejl.Ved ud­ar­bej­del­sen af års­regn­skab­et er led­el­sen an­svar­lig for at vur­de­re sel­ska­bets ev­ne til at fort­sæt­te drif­ten, at op­ly­se om for­hold ved­rør­en­de fort­sat drift, hvor det­te er re­le­vant, samt at ud­ar­bej­de års­regn­skab­et på grund­lag af regn­skabs­prin­cip­pet om fort­sat drift, med­mind­re led­el­sen ent­en har til hen­sigt at li­kvi­de­re selskabet, ind­stil­le drif­ten el­ler ik­ke har and­et rea­li­stisk al­ter­na­tiv end at gø­re det­te.</g:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatementsExtendedReview>
+   <g:StatementOfAuditorsResponsibilityExtendedReview contextRef="c11" id="ParaIndex_1103" xml:lang="da">Vores an­svar er at ud­tryk­ke en kon­klu­sion om års­regn­skab­et. Det­te kræv­er, at vi plan­læg­ger og ud­før­er hand­ling­er med hen­blik på at op­nå be­græn­set sik­ker­hed for vores kon­klu­sion om års­regn­skab­et og der­ud­over ud­fører spe­ci­fikt kræv­ede sup­ple­rende hand­linger med hen­blik på at op­nå yder­ligere sik­ker­hed for vores kon­klu­sion.En ud­vid­et gen­nem­gang om­fat­ter hand­ling­er, der prim­ært be­står af fore­spørgs­ler til led­el­sen og, hvor det er hen­sigts­mæs­sigt, and­re i virk­som­hed­en, ana­ly­tis­ke hand­ling­er og de spe­ci­fikt kræv­ede sup­ple­ren­de hand­ling­er samt vur­der­ing af det op­nåe­de be­vis.Om­fang­et af hand­ling­er, der ud­før­es ved en ud­vid­et gen­nem­gang, er mind­re end ved en re­vi­sion, og vi ud­tryk­ker der­for ing­en re­vi­sions­kon­klusion om års­regn­skab­et.</g:StatementOfAuditorsResponsibilityExtendedReview>
+   <g:StatementOnManagementsReviewAuditorsReportOnExtendedReviewFinancialStatementsExtendedReview contextRef="c11" id="ParaIndex_1121" xml:lang="da">Udtalelse om ledelsesberetningenLed­el­sen er an­svar­lig for led­el­ses­be­ret­ning­en.Vores kon­klu­si­on om års­regn­skab­et om­fat­ter ik­ke led­el­ses­be­ret­ning­en, og vi ud­tryk­ker ing­en form for kon­klu­si­on med sik­ker­hed om led­el­ses­be­ret­ning­en.I til­knyt­ning til vores ud­vid­ede gen­nem­gang af års­regn­skab­et er det vores an­svar at læse led­el­ses­be­ret­ning­en og i den for­bind­el­se ov­er­ve­je, om led­el­ses­be­ret­ning­en er væ­sent­ligt in­kon­si­stent med års­regn­skab­et el­ler vores vi­den op­nå­et ved den ud­vid­ede gen­nem­gang el­ler på and­en må­de sy­nes at in­de­hol­de væ­sent­lig fejl­in­for­ma­ti­on.Vores an­svar er der­ud­ov­er at ov­er­ve­je, om led­el­ses­be­ret­ning­en in­de­hold­er kræ­ve­de op­lys­ning­er i hen­hold til års­regn­skabs­lov­en.Ba­se­ret på det ud­før­te ar­bej­de er det vores op­fat­tel­se, at led­el­ses­be­ret­ning­en er i over­ens­stem­mel­se med års­regn­skab­et og er ud­ar­bej­det i over­ens­stem­mel­se med års­regn­skabs­lov­ens krav. Vi har ik­ke fund­et væ­sent­lig fejl­in­for­ma­ti­on i led­el­ses­be­ret­ning­en.</g:StatementOnManagementsReviewAuditorsReportOnExtendedReviewFinancialStatementsExtendedReview>
+   <g:SignatureOfAuditorsPlace contextRef="c11" id="ParaIndex_1179_CellNumber_RP2.KON_CellInstance_0">Aarhus</g:SignatureOfAuditorsPlace>
+   <g:SignatureOfAuditorsDate contextRef="c11">2026-02-20</g:SignatureOfAuditorsDate>
+   <c:NameOfAuditFirm contextRef="c12" id="ParaIndex_1182_CellNumber_RP2.A2_CellInstance_0">Aros</c:NameOfAuditFirm>
+   <c:NameAndSurnameOfAuditor contextRef="c12" id="ParaIndex_1193_CellNumber_P3.A1_CellInstance_0">Morten Boye Ballum Birkebæk</c:NameAndSurnameOfAuditor>
+   <c:DescriptionOfAuditor contextRef="c12" id="ParaIndex_1194_CellNumber_P3.AT1_CellInstance_0">statsautoriseret revisor</c:DescriptionOfAuditor>
+   <c:IdentificationNumberOfAuditor contextRef="c12" id="ParaIndex_1197_CellNumber_P3.ATTT1_CellInstance_0">mne34278</c:IdentificationNumberOfAuditor>
+   <e:NameOfReportingEntity contextRef="c11" id="ParaIndex_1243_CellNumber_SO1.B3_CellInstance_0">Seismonaut A/S</e:NameOfReportingEntity>
+   <e:AddressOfReportingEntityStreetName contextRef="c11" id="ParaIndex_1246_CellNumber_SO1.B4_CellInstance_0">Jorcks PAssage </e:AddressOfReportingEntityStreetName>
+   <e:AddressOfReportingEntityStreetBuildingIdentifier contextRef="c11" id="ParaIndex_1246_CellNumber_SO1.D4_CellInstance_0">1 B, 4.</e:AddressOfReportingEntityStreetBuildingIdentifier>
+   <e:AddressOfReportingEntityPostCodeIdentifier contextRef="c11" id="ParaIndex_1252_CellNumber_SO1.B6_CellInstance_0">1162 </e:AddressOfReportingEntityPostCodeIdentifier>
+   <e:AddressOfReportingEntityDistrictName contextRef="c11" id="ParaIndex_1252_CellNumber_SO1.D6_CellInstance_0">København K</e:AddressOfReportingEntityDistrictName>
+   <e:IdentificationNumberCvrOfReportingEntity contextRef="c11" id="ParaIndex_1275_CellNumber_SO1.B11_CellInstance_0">30708075</e:IdentificationNumberCvrOfReportingEntity>
+   <e:DateOfFoundationOfReportingEntity contextRef="c11">2007-07-05</e:DateOfFoundationOfReportingEntity>
+   <e:RegisteredOfficeOfReportingEntity contextRef="c11" id="ParaIndex_1297_CellNumber_SO1.B16_CellInstance_0">København</e:RegisteredOfficeOfReportingEntity>
+   <c:IdentificationNumberCvrOfAuditFirm contextRef="c12" id="ParaIndex_1451_CellNumber_SO1.BB3_CellInstance_0">29690065</c:IdentificationNumberCvrOfAuditFirm>
+   <e:AddressOfAuditorStreetName contextRef="c12"
+                                 id="ParaIndex_1455_CellNumber_SO1.B1043_CellInstance_0">Værkmestergade</e:AddressOfAuditorStreetName>
+   <e:AddressOfAuditorStreetBuildingIdentifier contextRef="c12"
+                                               id="ParaIndex_1455_CellNumber_SO1.D1043_CellInstance_0">3. 4, sal</e:AddressOfAuditorStreetBuildingIdentifier>
+   <e:AddressOfAuditorPostCodeIdentifier contextRef="c12"
+                                         id="ParaIndex_1458_CellNumber_SO1.B1044_CellInstance_0">8000</e:AddressOfAuditorPostCodeIdentifier>
+   <e:AddressOfAuditorDistrictName contextRef="c12"
+                                   id="ParaIndex_1458_CellNumber_SO1.D1044_CellInstance_0">Aarhus</e:AddressOfAuditorDistrictName>
+   <h:DescriptionOfPrimaryActivitiesOfEntity contextRef="c11" id="ParaIndex_1670" xml:lang="da">Selskabets væ­sent­lig­ste ak­ti­vi­te­terSelskabets hovedaktivitet er drift af konsulentvirksomhed samt hermed beslægtede aktiviteter.</h:DescriptionOfPrimaryActivitiesOfEntity>
+   <h:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs contextRef="c11" id="ParaIndex_1710" xml:lang="da">Udviklingen i aktiviteter og økonomiske forholdSelskabets resultatopgørelse for 2025 udviser et overskud på kr. 1.338.686, og selskabets balance pr. 31. december 2025 udviser en egenkapital på kr. 585.186.Ledelsen anser resultatet for 2025 for at være særdeles tilfredsstillende. 
+													
+													 
+													
+													Ledelsen forventer ligeledes positive resultater i de kommende regnskabsår, ligesom det er ledelsens forventning, at egenkapitalen kan reetableres ved de kommende års drift.</h:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs>
+   <d:InformationOnReportingClassOfEntity contextRef="c11" id="ParaIndex_3138" xml:lang="da">Årsrapporten for Seismonaut A/S for 2025 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for virk­som­he­der i regn­skabs­klas­se B.Den an­vend­te regn­skabs­prak­sis er u­æn­dret i for­hold til sid­ste år.Årsrapporten for 2025 er aflagt i kr.</d:InformationOnReportingClassOfEntity>
+   <d:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="c11" id="ParaIndex_3227" xml:lang="da">I re­sul­tat­op­gø­rel­sen ind­reg­nes ind­tæg­ter i takt med, at de ind­tje­nes. Her­ud­over ind­reg­nes vær­di­re­gu­le­ring­er af fi­nan­si­el­le ak­ti­ver og for­plig­tel­ser. I re­sul­tat­op­gø­rel­sen ind­reg­nes li­ge­le­des al­le om­kost­nin­ger, her­under af­skriv­nin­ger og ned­skriv­nin­ger. Ak­ti­ver ind­reg­nes i ba­lan­cen, når det er sand­syn­ligt, at frem­ti­di­ge ø­ko­no­mis­ke for­de­le vil til­fly­de sel­ska­bet, og ak­ti­vets vær­di kan må­les på­li­de­ligt.For­plig­tel­ser ind­reg­nes i ba­lan­cen, når det er sand­syn­ligt, at frem­ti­di­ge ø­ko­no­mis­ke for­de­le vil fra­gå sel­ska­bet, og for­plig­tel­sens vær­di kan må­les på­li­de­ligt.Ved før­ste ind­reg­ning må­les ak­ti­ver og for­plig­tel­ser til kost­pris. Ef­ter­­føl­gen­de må­les ak­ti­ver og for­­plig­tel­ser som be­skre­vet for hver en­kelt regn­skabs­post ne­den­for.Vis­se fi­nan­si­el­le ak­ti­ver og for­plig­tel­ser må­les til a­mor­ti­se­ret kost­pris, hvor­ved der ind­reg­nes en kon­stant ef­fek­tiv ren­te over lø­be­ti­den. A­mor­ti­se­ret kost­pris op­gø­res som op­rin­de­lig kost­pris med fra­drag af e­ven­tu­el­le af­drag samt til­læg/fra­drag af den ak­ku­mu­le­re­de a­mor­ti­se­ring af for­skel­len mel­lem kost­pris og no­mi­nelt be­løb. Ved ind­reg­ning og må­ling ta­ges hen­syn til for­ud­si­ge­li­ge tab og ri­si­ci, der frem­kom­mer, in­den årsrapporten af­læg­ges, og som be- el­ler af­kræf­ter for­hold, der ek­si­ste­re­de på ba­lan­ce­da­gen.</d:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="c11" id="ParaIndex_3358" xml:lang="da">Sel­ska­bet an­ven­der be­stem­mel­sen i års­regn­skabs­lo­vens § 32, hvor­efter sel­ska­bets om­sæt­ning ik­ke er op­lyst.Bruttofortjeneste er et sam­men­drag af net­to­om­sæt­ning, æn­dring i lag­re af fær­dig­va­rer og va­rer un­der frem­stil­ling samt an­dre drifts­ind­tæg­ter med fra­drag af om­kost­ning­er til rå­va­rer og hjæl­pe­ma­te­ri­aler og an­dre eks­ter­ne om­kost­nin­ger.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="c11" id="ParaIndex_3418" xml:lang="da">Ind­tæg­ter fra salg af handelsvarer og færdigvarer, ind­reg­nes i re­sul­tat­op­gø­rel­sen, når le­ve­ring og ri­si­ko­over­gang til kø­ber har fun­det sted, og hvis ind­tæg­ten kan op­gø­res på­li­de­ligt og for­ven­tes mod­ta­get.Net­to­om­sæt­nin­gen må­les til dags­vær­di­en af det af­tal­te ve­der­lag ekskl. moms og af­gif­ter. Alle for­mer for af­giv­ne ra­bat­ter er fra­truk­ket i net­to­om­sæt­nin­gen.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+   <d:DescriptionOfRawMaterialsAndConsumablesUsed contextRef="c11" id="ParaIndex_3503" xml:lang="da">Om­kost­ning­er til rå­va­rer og hjæl­pe­ma­te­ri­al­er in­de­hold­er det for­brug af rå­va­rer og hjæl­pe­ma­te­ri­al­er, der er an­vendt for at op­nå år­ets net­to­om­sæt­ning.</d:DescriptionOfRawMaterialsAndConsumablesUsed>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome contextRef="c11" id="ParaIndex_3557" xml:lang="da">Andre driftsindtægter indeholder regnskabsposter af sekundær karakter i forhold til virksomhedens aktiviteter, herunder fortjeneste ved salg af immaterielle og materielle anlægsaktiver, driftstabs- og konflikterstatninger samt lønrefusioner. Erstatninger indregnes, når det er overvejende sandsynligt, at virksomheden vil modtage erstatningen.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfOtherOperatingIncome>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="c11" id="ParaIndex_3621" xml:lang="da">Andre eksterne omkostninger om­fat­ter om­kost­ning­er til dis­tri­bu­tion, salg, re­kla­me, ad­mi­ni­stra­tion, lo­kal­er, tab på de­bi­tor­er, o­pe­ra­tio­nel­le le­a­sing­om­kost­ning­er mv.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense contextRef="c11" id="ParaIndex_3680" xml:lang="da">Per­so­na­le­om­kost­ning­er om­fat­ter løn og ga­ger, in­klu­si­ve fe­rie­pen­ge og pen­sion­er samt an­dre om­kost­ning­er til so­ci­al si­kring mv. til sel­skab­ets med­ar­bej­de­re.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense>
+   <d:DescriptionOfMethodsOfImpairmentLossesAndDepreciation contextRef="c11" id="ParaIndex_3734" xml:lang="da">Af- og ned­skriv­nin­ger af im­ma­te­ri­el­le og ma­te­ri­el­le an­lægs­ak­ti­ver in­de­hol­der år­ets af- og ned­skriv­nin­ger af im­ma­te­ri­el­le og ma­te­ri­el­le an­lægs­ak­ti­ver.</d:DescriptionOfMethodsOfImpairmentLossesAndDepreciation>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="c11" id="ParaIndex_3789" xml:lang="da">Finansielle ind­tæg­ter og om­kost­nin­ger ind­reg­nes i re­sul­tat­op­gø­rel­sen med de be­løb, der ved­rø­rer regn­skabs­året. Fi­nan­siel­le pos­ter om­fat­ter ren­te­ind­tæg­ter og -om­kost­nin­ger, fi­nan­siel­le om­kost­nin­ger ved fi­nan­siel lea­sing, rea­li­se­re­de og urea­li­se­re­de kurs­ge­vins­ter og -tab ved­rø­ren­de vær­di­pa­pi­rer, gæld og trans­ak­tio­ner i frem­med va­lu­ta, amor­ti­se­ring af fi­nan­siel­le ak­ti­ver og for­plig­tel­ser samt til­læg og godt­gø­rel­se un­der acon­to­skat­te­ord­nin­gen mv.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="c11" id="ParaIndex_3864" xml:lang="da">Årets skat, som be­står af årets ak­tuel­le sel­skabs­skat og æn­dring i ud­skudt skat, ind­reg­nes i re­sul­tat­op­gø­rel­sen med den del, der kan hen­fø­res til årets re­sul­tat, og di­rek­te i egen­ka­pi­ta­len med den del, der kan hen­føres til po­ste­rin­ger di­rek­te i egen­ka­pi­ta­len.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="c11" id="ParaIndex_3976" xml:lang="da">Pro­duk­tions­an­læg og ma­ski­ner samt andre an­læg, drifts­ma­te­riel og in­ven­tar mål­es til kost­pris med fra­drag af ak­ku­mu­le­re­de af- og ned­skriv­ning­er.Af­skriv­nings­grund­la­get er kost­pris med fra­drag af for­ven­tet rest­vær­di ef­ter af­slut­tet brugs­tid.Kost­pris om­fat­ter an­skaf­fel­ses­pri­sen og om­kost­nin­ger di­rek­te til­knyt­tet an­skaf­fel­sen ind­til det tids­punkt, hvor ak­ti­vet er klar til brug. For eg­ne frem­stil­le­de ak­ti­ver om­fat­ter kost­pri­sen di­rek­te og in­di­rek­te om­kost­nin­ger til ma­te­ri­al­er, kom­po­nen­ter, und­er­le­ve­ran­dør­er og løn.Der fo­re­tag­es li­neæ­re af­skriv­ning­er ba­se­ret på føl­gen­de vur­de­ring af ak­ti­ver­nes for­ven­te­de brugs­tider og rest­vær­di­er:  Brugstid RestværdiAn­dre an­læg, drifts­ma­te­ri­el og in­ven­tar 0-10 år 0-10 %Ak­tiv­er med en kost­pris på und­er kr. 34.400 om­kost­nings­fø­res i an­skaf­fel­ses­år­et.Fortjeneste og tab ved salg af materielle anlægsaktiver opgøres som forskellen mellem salgsprisen med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet.
+													
+													 
+													
+													Fortjeneste eller tab ved salg af materielle anlægsaktiver indregnes i resultatopgørelsen under andre driftsindtægter henholdsvis andre driftsomkostninger.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="c11" id="ParaIndex_4286" xml:lang="da">Til­go­de­hav­en­der må­les til a­mor­ti­se­ret kost­pris.Der fo­re­ta­ges ned­skriv­ning til i­mø­de­gå­el­se af tab, hvor der vur­de­res at væ­re ind­truf­fet en ob­jek­tiv in­di­ka­tion på, at et til­go­de­hav­en­de el­ler en por­te­føl­je af til­go­de­hav­en­der er vær­di­for­rin­get. Hvis der fo­re­lig­ger en ob­jek­tiv in­di­ka­tion på, at et in­di­vi­du­elt til­go­de­hav­en­de er vær­di­for­rin­get, fo­re­tag­es ned­skriv­ning på in­di­vi­du­elt ni­ve­au.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfContractWorkInProgress contextRef="c11" id="ParaIndex_4355" xml:lang="da">Igangværende arbejder for fremmed regning må­les til salgs­vær­di­en af det ud­før­te ar­bej­de. Salgs­vær­di­en må­les på bag­grund af fær­dig­gø­rel­ses­gra­den på ba­lan­ce­da­gen og de sam­le­de for­ven­te­de ind­tæg­ter på det en­kel­te i­gang­væ­ren­de ar­bej­de. Fær­dig­gø­rel­ses­gra­den op­gø­res som an­de­len af de af­hold­te om­kost­nin­ger i for­hold til for­ven­te­de sam­le­de om­kost­nin­ger på det en­kel­te i­gang­væ­ren­de ar­bej­de.Når salgs­vær­di­en på et en­kelt i­gang­væ­ren­de ar­bej­de ik­ke kan op­gø­res på­li­de­ligt, må­les salgs­vær­di­en til de med­gå­ede om­kost­nin­ger el­ler net­to­re­a­li­sa­tions­vær­di­en, hvis den­ne er la­ve­re.Det en­kel­te i­gang­væ­ren­de ar­bej­de ind­reg­nes i ba­lan­cen un­der til­go­de­ha­ven­der el­ler gælds­for­plig­tel­ser. Net­to­ak­ti­ver ud­gø­res af sum­men af de i­gang­væ­ren­de ar­bej­der, hvor salgs­vær­di­en af det ud­før­te ar­bej­de over­sti­ger a­con­to­fak­tu­re­rin­ger. Net­to­for­plig­tel­ser ud­gø­res af sum­men af de i­gang­væ­ren­de ar­bej­der, hvor a­con­to­fak­tu­re­rin­ger over­sti­ger salgs­vær­di­en.Om­kost­nin­ger i for­bin­del­se med salgs­ar­bej­de og op­nå­el­se af kon­trak­ter ind­reg­nes i re­sul­tat­op­gø­rel­sen, i takt med at de af­hol­des.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfContractWorkInProgress>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="c11" id="ParaIndex_4479" xml:lang="da">Lik­vi­de behold­ning­er om­fat­ter kas­se­be­hold­ning samt indestå­ende i pen­ge­institut­ter.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+   <d:DescriptionOfMethodsOfDividends contextRef="c11" id="ParaIndex_4579" xml:lang="da">Ud­byt­teFo­re­slå­et ud­byt­te vi­ses som en sær­skilt post un­der e­gen­ka­pi­ta­len. Ud­byt­te ind­reg­nes som en for­plig­tel­se på tids­punk­tet for ved­ta­gel­se på ge­ne­ral­for­sam­ling­en.</d:DescriptionOfMethodsOfDividends>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="c11" id="ParaIndex_4648" xml:lang="da">Ak­tu­el­le skat­te­for­plig­tel­ser og til­go­de­ha­ven­de ak­tuel skat ind­reg­nes i ba­lan­cen som be­reg­net skat af årets skat­te­plig­ti­ge ind­komst, re­gu­le­ret for skat af tid­li­ge­re års skat­te­plig­ti­ge ind­komster samt for be­tal­te a­con­to­skat­ter.Ud­skudt skat må­les ef­ter den ba­lan­ce­o­ri­en­te­re­de gælds­me­to­de af mid­ler­ti­di­ge for­skel­le mel­lem regn­skabs­mæs­sig og skat­te­mæs­sig vær­di af ak­ti­ver og for­plig­tel­ser op­gjort på grund­lag af den plan­lag­te an­ven­del­se af ak­ti­vet hen­holds­vis af­vik­ling af for­plig­tel­sen. Ud­skudt skat må­les til net­to­rea­li­sa­tions­vær­di.Ud­skudt skat må­les på grund­lag af de skat­te­reg­ler og skat­te­sat­ser, der med ba­lan­ce­da­gens lov­giv­ning vil være gæld­en­de, når den ud­skud­te skat for­ven­tes ud­løst som ak­tu­el skat. Æn­dring i ud­skudt skat som føl­ge af æn­drin­ger i skat­te­sat­ser ind­reg­nes i re­sul­tat­op­gø­rel­sen bort­set fra pos­ter, der føres di­rek­te på eg­en­ka­pi­ta­len.Ud­skud­te skat­te­ak­ti­ver, her­un­der skat­te­vær­di­en af frem­før­sels­be­ret­ti­get skat­te­mæs­sigt un­der­skud, må­les til den vær­di, hvor­til ak­ti­vet for­ven­tes at kun­ne re­a­li­se­res, en­ten ved ud­lig­ning i skat af frem­ti­dig ind­tje­ning el­ler ved mod­reg­ning i ud­skud­te skat­te­for­plig­tel­ser in­den for sam­me ju­ri­dis­ke skat­te­en­hed. Even­tu­el­le ud­skudte net­to­skat­te­ak­ti­ver måles til nettorealisationsværdi.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+   <d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="c11" id="ParaIndex_4747" xml:lang="da">Gælds­for­plig­tel­ser, som om­fat­ter gæld til le­ve­ran­dø­rer, til­knyt­tede virk­som­he­der samt an­den gæld, må­les til amor­ti­se­ret kost­pris, hvil­ket sæd­van­lig­vis sva­rer til no­mi­nel vær­di.</d:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+   <d:GrossProfitLoss contextRef="c11" decimals="0" unitRef="u3">7107859</d:GrossProfitLoss>
+   <d:GrossProfitLoss contextRef="c32" decimals="0" unitRef="u3">6357590</d:GrossProfitLoss>
+   <d:EmployeeBenefitsExpense contextRef="c11" decimals="0" unitRef="u3">5235022</d:EmployeeBenefitsExpense>
+   <d:EmployeeBenefitsExpense contextRef="c32" decimals="0" unitRef="u3">5543500</d:EmployeeBenefitsExpense>
+   <d:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="c11" decimals="0" unitRef="u3">41628</d:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <d:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="c32" decimals="0" unitRef="u3">60110</d:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <d:ProfitLossFromOrdinaryOperatingActivities contextRef="c11" decimals="0" unitRef="u3">1831209</d:ProfitLossFromOrdinaryOperatingActivities>
+   <d:ProfitLossFromOrdinaryOperatingActivities contextRef="c32" decimals="0" unitRef="u3">753980</d:ProfitLossFromOrdinaryOperatingActivities>
+   <d:OtherFinanceIncome contextRef="c11" decimals="0" unitRef="u3">1</d:OtherFinanceIncome>
+   <d:OtherFinanceIncome contextRef="c32" decimals="0" unitRef="u3">107</d:OtherFinanceIncome>
+   <d:OtherFinanceExpenses contextRef="c11" decimals="0" unitRef="u3">104635</d:OtherFinanceExpenses>
+   <d:OtherFinanceExpenses contextRef="c32" decimals="0" unitRef="u3">176218</d:OtherFinanceExpenses>
+   <d:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c11" decimals="0" unitRef="u3">1726575</d:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <d:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c32" decimals="0" unitRef="u3">577869</d:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <d:TaxExpense contextRef="c11" decimals="0" unitRef="u3">387889</d:TaxExpense>
+   <d:TaxExpense contextRef="c32" decimals="0" unitRef="u3">-620783</d:TaxExpense>
+   <d:ProfitLoss contextRef="c11" decimals="0" unitRef="u3">1338686</d:ProfitLoss>
+   <d:ProfitLoss contextRef="c32" decimals="0" unitRef="u3">1198652</d:ProfitLoss>
+   <d:TransferredToFromRetainedEarnings contextRef="c11" decimals="0" unitRef="u3">1338686</d:TransferredToFromRetainedEarnings>
+   <d:TransferredToFromRetainedEarnings contextRef="c32" decimals="0" unitRef="u3">1198652</d:TransferredToFromRetainedEarnings>
+   <d:FixturesFittingsToolsAndEquipment contextRef="c49" decimals="0" unitRef="u3">66322</d:FixturesFittingsToolsAndEquipment>
+   <d:FixturesFittingsToolsAndEquipment contextRef="c48" decimals="0" unitRef="u3">97232</d:FixturesFittingsToolsAndEquipment>
+   <d:LeaseholdImprovements contextRef="c49" decimals="0" unitRef="u3">116778</d:LeaseholdImprovements>
+   <d:LeaseholdImprovements contextRef="c48" decimals="0" unitRef="u3">127496</d:LeaseholdImprovements>
+   <d:PropertyPlantAndEquipment contextRef="c49" decimals="0" unitRef="u3">183100</d:PropertyPlantAndEquipment>
+   <d:PropertyPlantAndEquipment contextRef="c48" decimals="0" unitRef="u3">224728</d:PropertyPlantAndEquipment>
+   <d:NoncurrentAssets contextRef="c49" decimals="0" unitRef="u3">183100</d:NoncurrentAssets>
+   <d:NoncurrentAssets contextRef="c48" decimals="0" unitRef="u3">224728</d:NoncurrentAssets>
+   <d:ShorttermTradeReceivables contextRef="c49" decimals="0" unitRef="u3">153750</d:ShorttermTradeReceivables>
+   <d:ShorttermTradeReceivables contextRef="c48" decimals="0" unitRef="u3">447261</d:ShorttermTradeReceivables>
+   <d:ContractWorkInProgress contextRef="c49" decimals="0" unitRef="u3">93000</d:ContractWorkInProgress>
+   <d:ContractWorkInProgress contextRef="c48" decimals="0" unitRef="u3">47000</d:ContractWorkInProgress>
+   <d:ShorttermReceivablesFromAssociates contextRef="c49" decimals="0" unitRef="u3">1875</d:ShorttermReceivablesFromAssociates>
+   <d:ShorttermReceivablesFromAssociates contextRef="c48" decimals="0" unitRef="u3">1875</d:ShorttermReceivablesFromAssociates>
+   <d:OtherShorttermReceivables contextRef="c49" decimals="0" unitRef="u3">0</d:OtherShorttermReceivables>
+   <d:OtherShorttermReceivables contextRef="c48" decimals="0" unitRef="u3">101566</d:OtherShorttermReceivables>
+   <d:CurrentDeferredTaxAssets contextRef="c49" decimals="0" unitRef="u3">237756</d:CurrentDeferredTaxAssets>
+   <d:CurrentDeferredTaxAssets contextRef="c48" decimals="0" unitRef="u3">625645</d:CurrentDeferredTaxAssets>
+   <d:ShorttermReceivables contextRef="c49" decimals="0" unitRef="u3">486381</d:ShorttermReceivables>
+   <d:ShorttermReceivables contextRef="c48" decimals="0" unitRef="u3">1223347</d:ShorttermReceivables>
+   <d:CashAndCashEquivalents contextRef="c49" decimals="0" unitRef="u3">1182609</d:CashAndCashEquivalents>
+   <d:CashAndCashEquivalents contextRef="c48" decimals="0" unitRef="u3">2415</d:CashAndCashEquivalents>
+   <d:CurrentAssets contextRef="c49" decimals="0" unitRef="u3">1668990</d:CurrentAssets>
+   <d:CurrentAssets contextRef="c48" decimals="0" unitRef="u3">1225762</d:CurrentAssets>
+   <d:Assets contextRef="c49" decimals="0" unitRef="u3">1852090</d:Assets>
+   <d:Assets contextRef="c48" decimals="0" unitRef="u3">1450490</d:Assets>
+   <d:ContributedCapital contextRef="c49" decimals="0" unitRef="u3">1000000</d:ContributedCapital>
+   <d:ContributedCapital contextRef="c48" decimals="0" unitRef="u3">1000000</d:ContributedCapital>
+   <d:RetainedEarnings contextRef="c49" decimals="0" unitRef="u3">-414814</d:RetainedEarnings>
+   <d:RetainedEarnings contextRef="c48" decimals="0" unitRef="u3">-1703499</d:RetainedEarnings>
+   <d:Equity contextRef="c49" decimals="0" unitRef="u3">585186</d:Equity>
+   <d:Equity contextRef="c48" decimals="0" unitRef="u3">-703499</d:Equity>
+   <d:ShorttermDebtToBanks contextRef="c49" decimals="0" unitRef="u3">19886</d:ShorttermDebtToBanks>
+   <d:ShorttermDebtToBanks contextRef="c48" decimals="0" unitRef="u3">781043</d:ShorttermDebtToBanks>
+   <d:ShorttermPrepaymentsReceivedFromCustomers contextRef="c49" decimals="0" unitRef="u3">60000</d:ShorttermPrepaymentsReceivedFromCustomers>
+   <d:ShorttermPrepaymentsReceivedFromCustomers contextRef="c48" decimals="0" unitRef="u3">422750</d:ShorttermPrepaymentsReceivedFromCustomers>
+   <d:ShorttermTradePayables contextRef="c49" decimals="0" unitRef="u3">114031</d:ShorttermTradePayables>
+   <d:ShorttermTradePayables contextRef="c48" decimals="0" unitRef="u3">63948</d:ShorttermTradePayables>
+   <d:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="c49" decimals="0" unitRef="u3">1072987</d:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <d:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="c48" decimals="0" unitRef="u3">886248</d:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <d:ShorttermLiabilitiesOtherThanProvisions contextRef="c49" decimals="0" unitRef="u3">1266904</d:ShorttermLiabilitiesOtherThanProvisions>
+   <d:ShorttermLiabilitiesOtherThanProvisions contextRef="c48" decimals="0" unitRef="u3">2153989</d:ShorttermLiabilitiesOtherThanProvisions>
+   <d:LiabilitiesOtherThanProvisions contextRef="c49" decimals="0" unitRef="u3">1266904</d:LiabilitiesOtherThanProvisions>
+   <d:LiabilitiesOtherThanProvisions contextRef="c48" decimals="0" unitRef="u3">2153989</d:LiabilitiesOtherThanProvisions>
+   <d:LiabilitiesAndEquity contextRef="c49" decimals="0" unitRef="u3">1852090</d:LiabilitiesAndEquity>
+   <d:LiabilitiesAndEquity contextRef="c48" decimals="0" unitRef="u3">1450490</d:LiabilitiesAndEquity>
+   <d:WagesAndSalaries contextRef="c11" decimals="0" unitRef="u3">4250298</d:WagesAndSalaries>
+   <d:WagesAndSalaries contextRef="c32" decimals="0" unitRef="u3">4490416</d:WagesAndSalaries>
+   <d:PostemploymentBenefitExpense contextRef="c11" decimals="0" unitRef="u3">731650</d:PostemploymentBenefitExpense>
+   <d:PostemploymentBenefitExpense contextRef="c32" decimals="0" unitRef="u3">840687</d:PostemploymentBenefitExpense>
+   <d:SocialSecurityContributions contextRef="c11" decimals="0" unitRef="u3">66561</d:SocialSecurityContributions>
+   <d:SocialSecurityContributions contextRef="c32" decimals="0" unitRef="u3">90998</d:SocialSecurityContributions>
+   <d:OtherEmployeeExpense contextRef="c11" decimals="0" unitRef="u3">186513</d:OtherEmployeeExpense>
+   <d:OtherEmployeeExpense contextRef="c32" decimals="0" unitRef="u3">121399</d:OtherEmployeeExpense>
+   <d:EmployeeBenefitsExpense contextRef="c11" decimals="0" unitRef="u3">5235022</d:EmployeeBenefitsExpense>
+   <d:EmployeeBenefitsExpense contextRef="c32" decimals="0" unitRef="u3">5543500</d:EmployeeBenefitsExpense>
+   <d:AverageNumberOfEmployees contextRef="c11" decimals="INF" unitRef="u4">7</d:AverageNumberOfEmployees>
+   <d:AverageNumberOfEmployees contextRef="c32" decimals="INF" unitRef="u4">10</d:AverageNumberOfEmployees>
+   <d:OtherInterestExpenses contextRef="c11" decimals="0" unitRef="u3">104635</d:OtherInterestExpenses>
+   <d:OtherInterestExpenses contextRef="c32" decimals="0" unitRef="u3">118830</d:OtherInterestExpenses>
+   <d:DebtReliefOrSimilarFinanceExpenses contextRef="c11" decimals="0" unitRef="u3">0</d:DebtReliefOrSimilarFinanceExpenses>
+   <d:DebtReliefOrSimilarFinanceExpenses contextRef="c32" decimals="0" unitRef="u3">57388</d:DebtReliefOrSimilarFinanceExpenses>
+   <d:OtherFinanceExpenses contextRef="c11" decimals="0" unitRef="u3">104635</d:OtherFinanceExpenses>
+   <d:OtherFinanceExpenses contextRef="c32" decimals="0" unitRef="u3">176218</d:OtherFinanceExpenses>
+   <d:Equity contextRef="c87" decimals="0" unitRef="u3">1000000</d:Equity>
+   <d:Equity contextRef="c105" decimals="0" unitRef="u3">-1753500</d:Equity>
+   <d:ProfitLoss contextRef="c106" decimals="0" unitRef="u3">1338686</d:ProfitLoss>
+   <d:Equity contextRef="c89" decimals="0" unitRef="u3">1000000</d:Equity>
+   <d:Equity contextRef="c107" decimals="0" unitRef="u3">-414814</d:Equity>
+   <d:DisclosureOfLiabilitiesUnderLeases contextRef="c11" id="ParaIndex_45258" xml:lang="da">HuslejeforpligtelseSelskabets huslejekontrakt har et opsigelsesvarsel på 6 måneder. Forpligtelsen udgør TDKK 90.</d:DisclosureOfLiabilitiesUnderLeases>
+   <d:DisclosureOfMortgagesAndCollaterals contextRef="c11" id="ParaIndex_48022" xml:lang="da">Til sikkerhed for mellemværende med pengeinstitut er der givet virksomhedspant TDKK 3.000 i følgende aktiver: Indretning af lejede lokaler, driftsinventar, goodwill og simple fordringer fra salg af varer og tjenesteydelser, hvis regnskabsmæssige værdi udgør TDKK 337.</d:DisclosureOfMortgagesAndCollaterals>
+</xbrli:xbrl>

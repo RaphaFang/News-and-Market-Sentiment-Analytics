@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2022-02-16"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:ifrs-full="https://xbrl.ifrs.org/taxonomy/2024-03-27/ifrs-full"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:VIA="http://xbrl.customerdomain.com/2025-12-31"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            id="DKGAAP"
+            xml:lang="en">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPExcludingBalanceSheetIncomeStatementIncludingManagementsReview20241001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="ctx-1">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx-22">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-23">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>2</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-24">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>3</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-26">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>2</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx-25">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">37889407</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>1</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <gsd:AddressOfReportingEntityStreetName contextRef="ctx-1" id="f1__s9__7__12" xml:lang="en">Strandvejen</gsd:AddressOfReportingEntityStreetName>
+   <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="ctx-1" id="f1__s9__7__13" xml:lang="en">58</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="ctx-1" id="f1__s9__7__14" xml:lang="en">2900</gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="ctx-1" id="f1__s9__7__6" xml:lang="en">Benjamin Kramarz</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <gsd:NameOfReportingEntity contextRef="ctx-1" id="f1__s9__7__10" xml:lang="en">Via Equity Fond III K/S</gsd:NameOfReportingEntity>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="ctx-1" id="f1__s9__7__15" xml:lang="en"> Hellerup</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="ctx-1" id="f1__s9__7__16">37889407</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:RegisteredOfficeOfReportingEntity contextRef="ctx-1" id="f1__s9__7__17" xml:lang="en">Gentofte</gsd:RegisteredOfficeOfReportingEntity>
+   <gsd:NameOfSubmittingEnterprise contextRef="ctx-1" id="f1__s9__7__18" xml:lang="en">Deloitte Statsautoriseret Revisionspartnerselskab</gsd:NameOfSubmittingEnterprise>
+   <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="ctx-1" id="f1__s9__7__19" xml:lang="en">Weidekampsgade 6</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="ctx-1" id="f1__s9__7__20" xml:lang="en"> 2300  Copenhagen S</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <sob:StatementByExecutiveAndSupervisoryBoards contextRef="ctx-1" id="f1__s9__7__22" xml:lang="en">Statement by the Management on the annual reportThe Manager and the General Partner have today considered and approved the annual report of Via Equity Fond III K/S 01.01.2025 31.12.2025 for the financial year   -  .  The annual report is presented in accordance with International Financial Reporting Standards as adopted by the EU and additional disclosure requirements of the Danish Financial Statements Act.  In our opinion, the financial statements give a true and fair view of the Fund’s financial position at  31.12.2025of the results of its operations and the cash ﬂows for the financial year   -  01.01.2025 31.12.2025We believe that the management commentary contains a fair review of the aﬀairs and conditions referred to therein. We recommend the annual report for adoption at the Annual General Meeting.</sob:StatementByExecutiveAndSupervisoryBoards>
+   <sob:PlaceOfSignatureOfStatement contextRef="ctx-1" id="f1__s9__7__23" xml:lang="en">Hellerup</sob:PlaceOfSignatureOfStatement>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-22" id="f1__s9__7__25" xml:lang="en">Benjamin Kramarz</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-23" id="f1__s9__7__26" xml:lang="en">Jesper Hørsholt</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ctx-24" id="f1__s9__7__27" xml:lang="en">John Helmsøe-Zinck</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <mrv:StatementOfCorporateSocialResponsibility contextRef="ctx-1" id="f1__s9__7__30" xml:lang="en">Corporate social responsibilityThe Fund considers social responsibility an integral part of making investments. The Fund aims at not making investments in companies that deliberately and repeatedly violates rules that have been laid down by national authorities in the markets in which the company operates or any rules, norms and/or standards that ensue from conventions or international agreements ratified by the EU and/or Denmark; nor engaging in activities that may be legal but that have aggressive tax planning as the main purpose or in activities that promotes violent conﬂicts.   The Fund focuses on active ownership to promote the long-term value creation of the investments. As part of exercising the rights as a shareholder the Fund is when possible, through the management company, represented on portfolio companies’ general meetings and in the boards as active board members.   The Fund has no corporate social responsibility policies. The Fund is not selling any products or services and has neither any turnover nor traditional customers as such as well as no employees. As a result, the fund manager has not identified relevant environment and social related risks within the Fund’s own operations. All activities related to social responsibilities, ESG related activities and risk assessments including, but not limited to, environmental principles and policies, social principles and policies, governance principles and policies are handled by the fund manager.</mrv:StatementOfCorporateSocialResponsibility>
+   <mrv:StatementOfPolicyForDataEthics contextRef="ctx-1" id="f1__s9__7__31" xml:lang="en">Data ethicsThe Fund has no data ethics policy. The Fund is not selling any products or services and has neither any turnover nor traditional customers as such as well as no employees. The Fund is not collecting or processing any data including the use of algorithms or artificial intelligence nor is the Fund using any third party processed data except for generally available public data which is used for the Funds own financial analyses.</mrv:StatementOfPolicyForDataEthics>
+   <arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements contextRef="ctx-1" id="f1__s9__7__33" xml:lang="en">To the shareholders of Via Equity Fond III K/S</arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements>
+   <arr:OpinionOnAuditedFinancialStatements contextRef="ctx-1" id="f1__s9__7__34" xml:lang="en">OpinionWe have audited the financial statements of   for the financial period  Via Equity Fond III K/S 01.01.202531.12.2025, which comprise the statement of comprehensive income, balance sheet, statement of changes in equity, cash ﬂow statement and notes, including a summary of significant accounting policies. The financial statements are prepared in accordance with the IFRS Accounting Standards as adopted by the EU and additional requirements of the Danish Financial Statements Act. In our opinion, the financial statements give a true and fair view of the Fund’s financial position at  31.12.2025of the results of its operations and cash ﬂows for the financial period   -  01.01.2025 31.12.2025the IFRS Accounting Standards as adopted by the EU and additional requirements of the Danish Financial Statements Act.</arr:OpinionOnAuditedFinancialStatements>
+   <arr:DescriptionOfQualificationsOfAuditedFinancialStatements contextRef="ctx-1" id="f1__s9__7__35" xml:lang="en">Basis for opinionWe conducted our audit in accordance with International Standards on Auditing (ISAs) and additional requirements  applicable in Denmark. Our responsibilities under those standards and requirements are further  described in the "Auditor’s responsibilities for the audit of the financial statements" section of this auditor’s  report. We are independent of the Company in accordance with the International Ethics Standards Board for   Accountants’ International Code of Ethics for Professional Accountants (IESBA Code) and the additional ethical   requirements applicable in Denmark, and we have fulfilled our other ethical responsibilities in accordance with   these requirements and the IESBA Code. We believe that the audit evidence we have obtained is suﬃcient and appropriate to provide a basis  for our opinion.</arr:DescriptionOfQualificationsOfAuditedFinancialStatements>
+   <arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements contextRef="ctx-1" id="f1__s9__7__36" xml:lang="en">General Partner's responsibilities for the financial statementsThe General Partner is responsible for the preparation of financial statements that give a true and fair view in accordance with the IFRS Accounting Standards as adopted by the EU and additional requirements of the Danish Financial Statements Act, and for such internal control as the General Partner determines is necessary to enable the preparation of financial statements that are free from material misstatement, whether due to fraud or error.  In preparing the financial statements, the General Partner is responsible for assessing the Fund’s ability to continue as a going concern, for disclosing, as applicable, matters related to going concern, and for using the going concern basis of accounting in preparing the financial statements unless the the General Partner either intends to liquidate the Fund or to cease operations or has no realistic alternative but to do so.</arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements>
+   <arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed contextRef="ctx-1" id="f1__s9__7__37" xml:lang="en">Auditor's responsibilities for the audit of the financial statementsOur objectives are to obtain reasonable assurance about whether the financial statements as a whole are  free from material misstatement, whether due to fraud or error, and to issue an auditor’s report that includes  our opinion. Reasonable assurance is a high level of assurance, but is not a guarantee that an audit conducted  in accordance with ISAs and the additional requirements applicable in Denmark will always detect a material  misstatement when it exists. Misstatements can arise from fraud or error and are considered material if,  individually or in the aggregate, they could reasonably be expected to inﬂuence the economic decisions of  users taken on the basis of these financial statements. As part of an audit conducted in accordance with ISAs and the additional requirements applicable in Denmark,  we exercise professional judgement and maintain professional scepticism throughout the audit. We also:Identify and assess the risks of material misstatement of the financial statements, whether due to  fraud or error, design and perform audit procedures responsive to those risks, and obtain audit evidence  that is suﬃcient and appropriate to provide a basis for our opinion. The risk of not detecting a  material misstatement resulting from fraud is higher than for one resulting from error, as fraud may  involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control. Obtain an understanding of internal control relevant to the audit in order to design audit procedures  that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the  eﬀectiveness of the Entity’s internal control. Evaluate the appropriateness of accounting policies used and the reasonableness of accounting estimates  and related disclosures made by Management. Conclude on the appropriateness of Management’s use of the going concern basis of accounting in  preparing the financial statements, and, based on the audit evidence obtained, whether a material  uncertainty exists related to events or conditions that may cast significant doubt on the Entity’s ability to continue as a going concern. If we conclude that a material uncertainty exists, we are required to  draw attention in our auditor’s report to the related disclosures in the financial statements or, if such  disclosures are inadequate, to modify our opinion. Our conclusions are based on the audit evidence  obtained up to the date of our auditor’s report. However, future events or conditions may cause the  Entity to cease to continue as a going concern. Evaluate the overall presentation, structure and content of the financial statements, including the disclosures  in the notes, and whether the financial statements represent the underlying transactions and  events in a manner that gives a true and fair view.We communicate with those charged with governance regarding, among other matters, the planned scope  and timing of the audit and significant audit findings, including any significant deficiencies in internal control  that we identify during our audit.</arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed>
+   <arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements contextRef="ctx-1" id="f1__s9__7__38" xml:lang="en">Statement on the management commentaryThe General Partner is responsible for the management commentary.  Our opinion on the financial statements does not cover the management commentary, and we do not express  any form of assurance conclusion thereon.  In connection with our audit of the financial statements, our responsibility is to read the management  commentary and, in doing so, consider whether the management commentary is materially inconsistent with  the financial statements or our knowledge obtained in the audit or otherwise appears to be materially  misstated.  Moreover, it is our responsibility to consider whether the management commentary provides the information  required under the Danish Financial Statements Act. Based on the work we have performed, we conclude that the management commentary is in accordance with  the financial statements and has been prepared in accordance with the requirements of the Danish Financial  Statements Act. We did not identify any material misstatement of the management commentary.</arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements>
+   <arr:SignatureOfAuditorsPlace contextRef="ctx-1" id="f1__s9__7__39" xml:lang="en">Copenhagen</arr:SignatureOfAuditorsPlace>
+   <cmn:NameOfAuditFirm contextRef="ctx-26" id="f1__s9__7__43" xml:lang="en">Deloitte Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+   <cmn:NameOfAuditFirm contextRef="ctx-25" id="f1__s9__7__41" xml:lang="en">Deloitte Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="ctx-25" id="f1__s9__7__42">33963556</cmn:IdentificationNumberCvrOfAuditFirm>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="ctx-26" id="f1__s9__7__44">33963556</cmn:IdentificationNumberCvrOfAuditFirm>
+   <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="ctx-1" id="f1__s9__7__45">33963556</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+   <cmn:NameAndSurnameOfAuditor contextRef="ctx-25" id="f1__s9__7__46" xml:lang="en">Bill Haudal Pedersen</cmn:NameAndSurnameOfAuditor>
+   <cmn:DescriptionOfAuditor contextRef="ctx-25" id="f1__s9__7__47" xml:lang="en">State Authorised Public Accountant</cmn:DescriptionOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="ctx-25" id="f1__s9__7__48">mne30131</cmn:IdentificationNumberOfAuditor>
+   <cmn:NameAndSurnameOfAuditor contextRef="ctx-26" id="f1__s9__7__49" xml:lang="en">Mads Sode Heldbo</cmn:NameAndSurnameOfAuditor>
+   <cmn:DescriptionOfAuditor contextRef="ctx-26" id="f1__s9__7__50" xml:lang="en">State Authorised Public Accountant</cmn:DescriptionOfAuditor>
+   <cmn:IdentificationNumberOfAuditor contextRef="ctx-26" id="f1__s9__7__51">mne52611</cmn:IdentificationNumberOfAuditor>
+   <gsd:InformationOnTypeOfSubmittedReport contextRef="ctx-1" id="f1__s2__72__15">Annual report</gsd:InformationOnTypeOfSubmittedReport>
+   <cmn:TypeOfAuditorAssistance contextRef="ctx-1" id="f1__s2__72__16">Auditor's report on audited financial statements</cmn:TypeOfAuditorAssistance>
+   <gsd:ToolForPreparingTheXBRLInstanceDocument contextRef="ctx-1" id="f1__s2__72__17" xml:lang="en">ParsePort XBRL Converter</gsd:ToolForPreparingTheXBRLInstanceDocument>
+   <gsd:ReportingPeriodStartDate contextRef="ctx-1" id="f1__s2__72__20">2025-01-01</gsd:ReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="ctx-1" id="f1__s2__72__21">2025-12-31</gsd:ReportingPeriodEndDate>
+   <gsd:PrecedingReportingPeriodStartDate contextRef="ctx-1" id="f1__s2__72__22">2024-01-01</gsd:PrecedingReportingPeriodStartDate>
+   <gsd:PredingReportingPeriodEndDate contextRef="ctx-1" id="f1__s2__72__23">2024-12-31</gsd:PredingReportingPeriodEndDate>
+   <fsa:ClassOfReportingEntity contextRef="ctx-1" id="f1__s2__72__43">Reporting class C, large enterprise</fsa:ClassOfReportingEntity>
+   <arr:TypeOfModifiedOpinionOnAuditedFinancialStatements contextRef="ctx-1" id="f1__s2__72__47">Opinion</arr:TypeOfModifiedOpinionOnAuditedFinancialStatements>
+   <arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements contextRef="ctx-1" id="f1__s2__72__48">Basis for Opinion</arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements>
+   <gsd:DateOfGeneralMeeting contextRef="ctx-1" id="f1__s9__7__5">2026-02-20</gsd:DateOfGeneralMeeting>
+   <sob:DateOfApprovalOfAnnualReport contextRef="ctx-1" id="f1__s9__7__24">2026-02-06</sob:DateOfApprovalOfAnnualReport>
+   <arr:SignatureOfAuditorsDate contextRef="ctx-1" id="f1__s9__7__40">2026-02-06</arr:SignatureOfAuditorsDate>
+</xbrli:xbrl>

@@ -1,0 +1,714 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/2008/inlineXBRL/transformation"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:entry="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:xlink="http://www.w3.org/1999/xlink">
+   <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20241001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20241001.xsd"
+                   xlink:type="simple"/>
+   <xbrli:context id="REVISOR1">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-07-01</xbrli:startDate>
+         <xbrli:endDate>2026-06-30</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+            <cmn:auditorIdentifier>1</cmn:auditorIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="AP">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-07-01</xbrli:startDate>
+         <xbrli:endDate>2026-06-30</xbrli:endDate>
+      </xbrli:period>
+  </xbrli:context>
+   <xbrli:context id="Direktion1">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-07-01</xbrli:startDate>
+         <xbrli:endDate>2026-06-30</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+            <cmn:memberOfBoardIdentifier>1</cmn:memberOfBoardIdentifier>
+         </xbrldi:typedMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="PASSIVERPRIORITETFORRIGEULTIMO">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-06-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:LongtermMortgageLoansMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="PASSIVERPRIORITETULTIMO">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2026-06-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfLongTermLiabilitiesDimension">fsa:LongtermMortgageLoansMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="FP">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2025-06-30</xbrli:endDate>
+      </xbrli:period>
+  </xbrli:context>
+   <xbrli:context id="RESNETOPSINDREVAERDIIAARET">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-07-01</xbrli:startDate>
+         <xbrli:endDate>2026-06-30</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ReserveForNetRevaluationAccordingToEquityMethodMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="OVERFORTRESULTATIAARET">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-07-01</xbrli:startDate>
+         <xbrli:endDate>2026-06-30</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="EGKUDBYTTEIAARET">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-07-01</xbrli:startDate>
+         <xbrli:endDate>2026-06-30</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="AKTIEKAPPRIMO">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-07-01</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="RESNETOPSINDREVAERDIPRIMO">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-07-01</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ReserveForNetRevaluationAccordingToEquityMethodMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="OVERFORTRESULTATPRIMO">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-07-01</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="EGKUDBYTTEPRIMO">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-07-01</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+  </xbrli:context>
+   <xbrli:context id="APultimo">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2026-06-30</xbrli:instant>
+      </xbrli:period>
+  </xbrli:context>
+   <xbrli:context id="FPultimo">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://www.dcca.dk/cvr">34887497</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-06-30</xbrli:instant>
+      </xbrli:period>
+  </xbrli:context>
+   <xbrli:unit id="valuta">
+      <xbrli:measure>iso4217:DKK</xbrli:measure>
+  </xbrli:unit>
+   <xbrli:unit id="antal">
+      <xbrli:measure>xbrli:pure</xbrli:measure>
+  </xbrli:unit>
+   <cmn:IdentificationNumberCvrOfAuditFirm contextRef="REVISOR1" id="factDJh9iDvWRGO0JWoJeUpJ2w">26993695</cmn:IdentificationNumberCvrOfAuditFirm>
+   <cmn:NameOfAuditFirm contextRef="REVISOR1" id="factR83tQeeRT1yijZKztvL9Kw">DANSK REVISION ESBJERG GODKENDT REVISIONSAKTIESELSKAB</cmn:NameOfAuditFirm>
+   <gsd:AddressOfAuditorStreetName contextRef="REVISOR1" id="factLlHO88abQ22aNBKV6T9z_A">Smedevej</gsd:AddressOfAuditorStreetName>
+   <gsd:AddressOfAuditorStreetBuildingIdentifier contextRef="REVISOR1" id="factMjbOzUxDRYGt1JgFs7gesw">33</gsd:AddressOfAuditorStreetBuildingIdentifier>
+   <gsd:AddressOfAuditorPostCodeIdentifier contextRef="REVISOR1" id="factv_h15pWDRQaHAAe7k5IyCw">6710</gsd:AddressOfAuditorPostCodeIdentifier>
+   <gsd:AddressOfAuditorDistrictName contextRef="REVISOR1" id="fact1d792NJPR0ySEp43oWYQJg">Esbjerg V</gsd:AddressOfAuditorDistrictName>
+   <gsd:IdentificationNumberCvrOfReportingEntity contextRef="AP" id="factqWsEJrvdR32bwsiRyRytgA">34887497</gsd:IdentificationNumberCvrOfReportingEntity>
+   <gsd:NameOfReportingEntity contextRef="AP" id="factWEg_Vt6vQvKsBlrAymwABw">JUHL HOLDING ESBJERG ApS</gsd:NameOfReportingEntity>
+   <gsd:AddressOfReportingEntityStreetName contextRef="AP" id="factV-wO2OySRoO9QO0l9Q-BXA">Søndergård Alle</gsd:AddressOfReportingEntityStreetName>
+   <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="AP" id="factrjci8GqUQ8eJ6KIDVvfKHA">7</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+   <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="AP" id="factu0sazaZbSTCP9NJEP6Y8NQ">6700</gsd:AddressOfReportingEntityPostCodeIdentifier>
+   <gsd:AddressOfReportingEntityDistrictName contextRef="AP" id="fact-DfFYidsQ8i7kVEWsXQNMA">Esbjerg</gsd:AddressOfReportingEntityDistrictName>
+   <gsd:AddressOfReportingEntityCountryIdentificationCode contextRef="AP" id="fact8t1O1eWnQWeRboucg5QUag">DK</gsd:AddressOfReportingEntityCountryIdentificationCode>
+   <gsd:AddressOfReportingEntityCountry contextRef="AP" id="fact0q_eFAOFRvesPGl3Zkhzlw">Denmark</gsd:AddressOfReportingEntityCountry>
+   <gsd:DateOfFoundationOfReportingEntity contextRef="AP" id="factK3xvWrPqTNG7ApzZBBKxpQ">2012-12-17</gsd:DateOfFoundationOfReportingEntity>
+   <gsd:RegisteredOfficeOfReportingEntity contextRef="AP" id="facthHz5bPatR3yyAATtqQpa6g">Esbjerg</gsd:RegisteredOfficeOfReportingEntity>
+   <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="AP" id="factQcnz18n5ScmBD8TiIzAyqA">26993695</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+   <gsd:NameOfSubmittingEnterprise contextRef="AP" id="fact2vAaFN1pQLqwySJFQ3kezA">DANSK REVISION ESBJERG GODKENDT REVISIONSAKTIESELSKAB</gsd:NameOfSubmittingEnterprise>
+   <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="AP" id="factW3Xog4axTcWWDwuXEw82hg">Smedevej 33</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+   <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="AP" id="factf8EPdbp9QciHiPaA0wot7g">6710 Esbjerg V</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+   <gsd:InformationOnTypeOfSubmittedReport contextRef="AP" id="factwvWaNCNSQe2IfhGyx08rrA">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+   <gsd:ReportingPeriodStartDate contextRef="AP" id="factVF5pOroeQrOymV0CFnHZow">2025-07-01</gsd:ReportingPeriodStartDate>
+   <gsd:ReportingPeriodEndDate contextRef="AP" id="factS7NWcKVzQS-MRkeUBjqfyQ">2026-06-30</gsd:ReportingPeriodEndDate>
+   <gsd:PrecedingReportingPeriodStartDate contextRef="AP" id="factw5QqXM2jTxGhdBq4mNWkeQ">2024-07-01</gsd:PrecedingReportingPeriodStartDate>
+   <gsd:PredingReportingPeriodEndDate contextRef="AP" id="factM2uZQjSHQYiQ84p5xtsLsQ">2025-06-30</gsd:PredingReportingPeriodEndDate>
+   <arr:SignatureOfAuditorsDate contextRef="AP" id="factVaPaxjVUTPyJxBZj8JbgZw">2026-10-23</arr:SignatureOfAuditorsDate>
+   <sob:DateOfApprovalOfAnnualReport contextRef="AP" id="factQLGf7COgQ9eyuuXe57gbQQ">2026-10-23</sob:DateOfApprovalOfAnnualReport>
+   <gsd:DateOfGeneralMeeting contextRef="AP" id="facthZycOIj7SYWGki05xLSJJA">2026-11-04</gsd:DateOfGeneralMeeting>
+   <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="Direktion1" id="factGLxZkTEfRuCQBV_rG-p74w">Rene Graungaard Juhl</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+   <cmn:TitleOfMemberOfExecutiveBoard contextRef="Direktion1" id="fact2qEDwciyThCHiaMANiuUpw">Direktør</cmn:TitleOfMemberOfExecutiveBoard>
+   <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="AP" id="fact1rMEkL_pR6KMqw9PKpEA1Q">Rene Graungaard Juhl</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+   <arr:SignatureOfAuditorsPlace contextRef="AP" id="fact1ymI6zUwTg20mHlSTaJ5SQ">Esbjerg V</arr:SignatureOfAuditorsPlace>
+   <sob:PlaceOfSignatureOfStatement contextRef="AP" id="factfQ-CeV2PRyCpHzMj3mt8Qw">Esbjerg</sob:PlaceOfSignatureOfStatement>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="AP" id="factjMYmGdIVQA-wCjYyNSgJXQ">Gældsforpligtelser Prioritetsgæld er målt til amortiseret kostpris, der for kontantlån svarer til lånets restgæld. For obligationslån svarer amortiseret kostpris til en restgæld beregnet som lånets underliggende kontantværdi på låneoptagelsestidspunktet reguleret med en over afdragstiden foretaget amortisering af lånets kursregulering på optagelsestidspunktet. Øvrige gældsforpligtelser, som omfatter gæld til leverandører, tilknyttede virksomheder samt anden gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+   <fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities contextRef="AP" id="fact17v8wgQaT4GS3UieqQBY_A">Virksomheden hæfter som administrationsselskab for dattervirksomhedernes selskabsskatter over for skattemyndighederne. 
+Selskabet er sambeskattet med koncernforbundne danske selskaber. Den aktuelle selskabsskat fordeles mellem de sambeskattede selskaber i forhold til disses skattepligtige indkomster og med fuld fordeling med refusion vedrørende skattemæssige underskud. De sambeskattede selskaber indgår i acontoskatteordningen. 
+Skyldige og tilgodehavende sambeskatningsbidrag indregnes i balancen som "Tilgodehavende sambeskatningsbidrag" eller "Skyldigt sambeskatningsbidrag".</fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax contextRef="AP" id="facteQjJDQ6lTIOId-RygVXn4w">Selskabsskat og udskudt skatAktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.\n Udskudt skat måles efter den balanceorienterede gældsmetode af midlertidige forskelle mellem regnskabsmæssig og skattemæssig værdi af aktiver og forpligtelser opgjort på grundlag af den planlagte anvendelse af aktivet henholdsvis afvikling af forpligtelsen. Udskudt skat måles til nettorealisationsværdi.Udskudt skat måles på grundlag af de skatteregler og skattesatser, der med balancedagens lovgivning vil være gældende, når den udskudte skat forventes udløst som aktuel skat. Ændring i udskudt skat som følge af ændringer i skattesatser indregnes i resultatopgørelsen bortset fra poster, der føres direkte på egenkapitalen.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxPayablesAndDeferredTax>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets contextRef="AP" id="facte58Y-fcnTdaUgpnQbtuDpA">PeriodeafgrænsningsposterPeriodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørende efterfølgende regnskabsår.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="AP" id="factsV7i5Y3eROimgd8thcFofg">TilgodehavenderTilgodehavender måles til amortiseret kostpris, der sædvanligvis svarer til nominel værdi.\nVærdien reduceres med nedskrivning til imødegåelse af forventede tab.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+   <fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets contextRef="AP" id="factminfixx3R32Ec-2OQFs1vw">Værdiforringelse af anlægsaktiverDen regnskabsmæssige værdi af immaterielle og materielle anlægsaktiver samt kapitalandele der er anlægsaktiver vurderes årligt for indikationer på værdiforringelse ud over det, som udtrykkes ved afskrivning.\n Foreligger der indikationer på værdiforringelse, foretages nedskrivningstest af hvert enkelt aktiv eller gruppe af aktiver. Der foretages nedskrivning til genindvindingsværdien, hvis denne er lavere end den regnskabsmæssige værdi.\n Genindvindingsværdi er den højeste værdi af kapitalværdi og salgsværdi fratrukket forventede omkostninger ved salg. Kapitalværdien opgøres som nutidsværdien af de forventede nettopengestrømme fra anvendelsen af aktivet eller aktivgruppen og forventede nettopengestrømme ved salg af aktivet eller aktivgruppen efter endt brugstid.</fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates contextRef="AP" id="factAq_57rSQQkirJMitWAAPjQ">Kapitalandele i dattervirksomheder måles efter indre værdis metode. Den indre værdis metode anses som en målemetode.Kapitalandele i dattervirksomheder måles til den forholdsmæssige andel af virksomhedernes indre værdi opgjort efter ejervirksomhedens regnskabspraksis med fradrag eller tillæg af urealiserede interne avancer og tab og med tillæg af resterende merværdier og positiv goodwill opgjort efter overtagelsesmetoden. Negativ goodwill indregnes i resultatopgørelsen ved købet af kapitalandelen. Vedrører den negative goodwill overtagne eventualforpligtelser, indtægtsføres negativ goodwill først, når eventualforpligtelserne er afviklet eller bortfaldet.Kapitalandele i dattervirksomheder med regnskabsmæssig negativ indre værdi måles til 0 kr. Et eventuelt tilgodehavende hos disse virksomheder nedskrives, i det omfang tilgodehavendet er uerholdeligt ud fra et konkret vurderet nedskrivningsbehov. I det omfang ejervirksomheden har en retlig eller faktisk forpligtelse til at dække en underbalance, der overstiger tilgodehavendet, indregnes det resterende beløb under hensatte forpligtelser.Nettoopskrivning af dattervirksomheder bindes som reserve for nettoopskrivning efter den indre værdis metode under egenkapitalen, i det omfang den regnskabsmæssige værdi overstiger kostprisen.\n</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="AP" id="factqtLNLvl7SGG3B406oM99sQ">Materielle anlægsaktiver måles til kostpris med fradrag af akkumulerede af- og nedskrivninger.\n \nAfskrivningsgrundlaget er kostpris med fradrag af forventet restværdi efter afsluttet brugstid. Der afskrives ikke på grunde.\n Kostprisen omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klart til brug.Kostprisen på et samlet aktiv opdeles i separate bestanddele, der afskrives hver for sig, hvis brugstiden på de enkelte bestanddele er forskellig, og den enkelte bestanddel udgør en væsentlig del af den samlede kostpris.Der foretages lineære afskrivninger baseret på følgende vurdering af aktivernes forventede brugstider og restværdier:BrugstidRestværdiBygninger60 år40 %    Fortjeneste og tab ved salg af materielle anlægsaktiver opgøres som forskellen mellem salgsprisen med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet. Fortjeneste eller tab ved salg af materielle anlægsaktiver indregnes i resultatopgørelsen under andre driftsindtægter henholdsvis andre driftsomkostninger.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="AP" id="factXSpcq1aZSOyvntABb7TTcg">Skat af årets resultatÅrets skat, som består af årets aktuelle selskabsskat og ændring i udskudt skat, indregnes i resultatopgørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del, der kan henføres til posteringer direkte på egenkapitalen. Virksomheden indgår i en dansk sambeskatning af koncernens danske dattervirksomheder. Dattervirksomheder indgår i sambeskatningen fra det tidspunkt, hvor de indgår i konsolideringen i koncernregnskabet og frem til det tidspunkt, hvor de udgår fra konsolideringen. Virksomheden er administrationsselskab for sambeskatningen og afregner som følge heraf alle betalinger af selskabsskat med skattemyndighederne. Den aktuelle danske selskabsskat fordeles ved afregning af sambeskatningsbidrag mellem de sambeskattede virksomheder i forhold til disses skattepligtige indkomster. I tilknytning hertil modtager virksomheder med skattemæssigt underskud sambeskatningsbidrag fra virksomheder, der har kunnet anvende dette underskud til nedsættelse af eget skattemæssigt overskud.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="AP" id="factOx5HLbjEQX6NIW9jwbjjtQ">Finansielle indtægter og omkostningerFinansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger samt tillæg og godtgørelse under acontoskatteordningen mv.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates contextRef="AP" id="factkUTy17qkTeOdf3bl6jMcdQ">I resultatopgørelsen indregnes den forholdsmæssige andel af de enkelte dattervirksomheders resultat efter skat efter fuld eliminering af intern avance/tab og fradrag af afskrivninger på merværdier og goodwill opstået ved købsprisallokering på overtagelsestidspunktet.\n</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates>
+   <fsa:DescriptionOfIncomeFromOtherInvestmentsAndReceivablesThatAreFixedAssets contextRef="AP" id="factmkXkxnFUQCCFlMypGrIP6A">Indtægter af værdipapirer, der er anlægsaktiver</fsa:DescriptionOfIncomeFromOtherInvestmentsAndReceivablesThatAreFixedAssets>
+   <fsa:DescriptionOfMethodsOfImpairmentLossesAndDepreciation contextRef="AP" id="fact9DnMN9JqQQKysD1GUegK5g">Af- og nedskrivninger af materielle og immaterielle anlægsaktiverAf- og nedskrivninger af materielle og immaterielle aktiver indeholder regnskabsårets af- og nedskrivninger.</fsa:DescriptionOfMethodsOfImpairmentLossesAndDepreciation>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="AP" id="fact8hQQZqfDRrWty0fl5wELZg">Andre eksterne omkostningerAndre eksterne omkostninger omfatter omkostninger til salg, reklame, administration, lokaler mv.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="AP" id="factfIsdIf1FRUe3tZ-s2SLDdg">NettoomsætningNettoomsætningen består af lejeindtægter. Lejeindtægterne indregnes i resultatopgørelsen i takt med, at retten hertil optjenes.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+   <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss contextRef="AP" id="factBLh1iTZfTWa4cjncQz_HqQ">Bruttofortjeneste eller -tabBruttofortjeneste eller -tab omfatter nettoomsætning og andre eksterne omkostninger.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfGrossProfitLoss>
+   <fsa:InformationOnOmissionOfConsolidatedFinancialStatement contextRef="AP" id="factGx2df6CRTRC-9Z_LwNf9rQ">KoncernregnskabMed henvisning til årsregnskabslovens § 110, er der ikke udarbejdet koncernregnskab.</fsa:InformationOnOmissionOfConsolidatedFinancialStatement>
+   <fsa:InformationOnReportingClassOfEntity contextRef="AP" id="factmTA-EVQ7SCer2CbgfKA1SA">Årsrapporten for JUHL HOLDING ESBJERG ApS for 2025/26 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for klasse B-virksomheder med tilvalg af regler fra regnskabsklasse C. Årsregnskabet er aflagt efter samme regnskabspraksis som sidste år.</fsa:InformationOnReportingClassOfEntity>
+   <fsa:DisclosureOfMortgagesAndCollaterals contextRef="AP" id="factVLBjDN4NRfeBtG6YKtGadw">Til sikkerhed for gæld til realkreditinstitutter, TDKK 1.240, er der givet pant i grunde og bygninger, hvis regnskabsmæssige værdi pr. 30. juni 2026 udgør TDKK 2.262.
+
+Til sikkerhed for bankgæld har selskabet deponeret ejerpantebreve på i alt TDKK 1.000, der giver pant i grunde og bygninger samt, hvor den regnskabsmæssige værdi pr. 30. juni 2026 udgør TDKK 2.262.</fsa:DisclosureOfMortgagesAndCollaterals>
+   <fsa:DisclosureOfContingentLiabilities contextRef="AP" id="facts95OsmLtQXOSkyCNJhZ8gg">SambeskatningKoncernens danske selskaber hæfter solidarisk for skat af koncernens sambeskattede indkomst og for visse eventuelle kildeskatter som udbytteskat og royaltyskat.</fsa:DisclosureOfContingentLiabilities>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="PASSIVERPRIORITETFORRIGEULTIMO"
+                                               decimals="0"
+                                               id="factXBRPVReaQZq5DKBVAFcnuA"
+                                               unitRef="valuta">1243111</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="PASSIVERPRIORITETULTIMO"
+                                               decimals="0"
+                                               id="factQCb_egmfQyGYEPbvDvN4UA"
+                                               unitRef="valuta">1135787</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="PASSIVERPRIORITETULTIMO"
+                                                           decimals="0"
+                                                           id="factfNZhQmq0SGyQIi0tlE83_w"
+                                                           unitRef="valuta">105000</fsa:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears contextRef="PASSIVERPRIORITETULTIMO"
+                                                                        decimals="0"
+                                                                        id="factMcKChGFNQWKYCpvDPMCyKA"
+                                                                        unitRef="valuta">350787</fsa:LongtermLiabilitiesOtherThanProvisionsDueBetweenOneAndFiveYears>
+   <fsa:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore contextRef="PASSIVERPRIORITETULTIMO"
+                                                                       decimals="0"
+                                                                       id="factx60VG1ZJTbOEk36fAPUZdQ"
+                                                                       unitRef="valuta">785000</fsa:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore>
+   <fsa:OtherFinanceExpenses contextRef="AP"
+                             decimals="0"
+                             id="fact6w-_weLOSge8ENd2Sd4oqw"
+                             unitRef="valuta">117296</fsa:OtherFinanceExpenses>
+   <fsa:OtherFinanceExpenses contextRef="FP"
+                             decimals="0"
+                             id="facthQekcJs-QHSpHC1V1dhSWA"
+                             unitRef="valuta">112740</fsa:OtherFinanceExpenses>
+   <fsa:OtherInterestExpenses contextRef="AP"
+                              decimals="0"
+                              id="factvZqODCYgSpedEfqT9G-FuA"
+                              unitRef="valuta">116364</fsa:OtherInterestExpenses>
+   <fsa:OtherInterestExpenses contextRef="FP"
+                              decimals="0"
+                              id="factF2QcMGZiQB-HPNT-693fPA"
+                              unitRef="valuta">112338</fsa:OtherInterestExpenses>
+   <fsa:FinanceExpensesArisingFromGroupEnterprises contextRef="AP"
+                                                   decimals="0"
+                                                   id="factPYllHBG9SxGvY1v4lLhlFQ"
+                                                   unitRef="valuta">932</fsa:FinanceExpensesArisingFromGroupEnterprises>
+   <fsa:FinanceExpensesArisingFromGroupEnterprises contextRef="FP"
+                                                   decimals="0"
+                                                   id="factw_OJePBlR06OSdThlngd7A"
+                                                   unitRef="valuta">402</fsa:FinanceExpensesArisingFromGroupEnterprises>
+   <fsa:ProfitLoss contextRef="RESNETOPSINDREVAERDIIAARET"
+                   decimals="0"
+                   id="factio7Wm2JqSdmcIZqyrd2pjQ"
+                   unitRef="valuta">-1594</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="OVERFORTRESULTATIAARET"
+                   decimals="0"
+                   id="factXrrTPG5CToGMVEY6dtWvhg"
+                   unitRef="valuta">4875</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="EGKUDBYTTEIAARET"
+                   decimals="0"
+                   id="factbUWduIgTR1G36DZPlO5XRA"
+                   unitRef="valuta">0</fsa:ProfitLoss>
+   <fsa:DividendPaid contextRef="OVERFORTRESULTATIAARET"
+                     decimals="0"
+                     id="factkgPEBG68TC6Jx7LICheKYg"
+                     unitRef="valuta">0</fsa:DividendPaid>
+   <fsa:DividendPaid contextRef="EGKUDBYTTEIAARET"
+                     decimals="0"
+                     id="factsOGIZXLMQF6S_gNkUGMfcw"
+                     unitRef="valuta">135000</fsa:DividendPaid>
+   <fsa:Equity contextRef="AKTIEKAPPRIMO"
+               decimals="0"
+               id="factsmbJMVDLQ5KaxGZzdxh9Xw"
+               unitRef="valuta">80000</fsa:Equity>
+   <fsa:Equity contextRef="RESNETOPSINDREVAERDIPRIMO"
+               decimals="0"
+               id="factiKV1sBt7TgmnIQAMBhZlvw"
+               unitRef="valuta">178499</fsa:Equity>
+   <fsa:Equity contextRef="OVERFORTRESULTATPRIMO"
+               decimals="0"
+               id="fact2h8Jy8IRSS-BhTrd3q8xkw"
+               unitRef="valuta">1153653</fsa:Equity>
+   <fsa:Equity contextRef="EGKUDBYTTEPRIMO"
+               decimals="0"
+               id="factJWi1EMQVQlGdpjWpUu-G3Q"
+               unitRef="valuta">135000</fsa:Equity>
+   <fsa:LiabilitiesAndEquity contextRef="APultimo"
+                             decimals="0"
+                             id="factQsSndc8WTe-GFOSZ120l7A"
+                             unitRef="valuta">3527172</fsa:LiabilitiesAndEquity>
+   <fsa:LiabilitiesAndEquity contextRef="FPultimo"
+                             decimals="0"
+                             id="factMbWA4BxdRESy6dtPMVJOjQ"
+                             unitRef="valuta">3636797</fsa:LiabilitiesAndEquity>
+   <fsa:LiabilitiesOtherThanProvisions contextRef="APultimo"
+                                       decimals="0"
+                                       id="factfVnJ4x95Q4WDAraor_88_g"
+                                       unitRef="valuta">2016739</fsa:LiabilitiesOtherThanProvisions>
+   <fsa:LiabilitiesOtherThanProvisions contextRef="FPultimo"
+                                       decimals="0"
+                                       id="fact3HmE8ZyNSvmLWzeKJrKREw"
+                                       unitRef="valuta">1995645</fsa:LiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="APultimo"
+                                                decimals="0"
+                                                id="factBDkK4TymT-yQS9O86d_hTg"
+                                                unitRef="valuta">880952</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="FPultimo"
+                                                decimals="0"
+                                                id="fact5cbeizbLTl-cTuDC85fHyg"
+                                                unitRef="valuta">735484</fsa:ShorttermLiabilitiesOtherThanProvisions>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="APultimo"
+                                                                                 decimals="0"
+                                                                                 id="factabYTiUzoQdW3KuDbT4QB5A"
+                                                                                 unitRef="valuta">28328</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="FPultimo"
+                                                                                 decimals="0"
+                                                                                 id="factLFUENO6HQp-zyjJd6P_r4g"
+                                                                                 unitRef="valuta">36003</fsa:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+   <fsa:ShorttermTaxPayables contextRef="APultimo"
+                             decimals="0"
+                             id="factKCZUJNBMSMGfAeTTpopJkw"
+                             unitRef="valuta">50</fsa:ShorttermTaxPayables>
+   <fsa:ShorttermTaxPayables contextRef="FPultimo"
+                             decimals="0"
+                             id="factjxCA75rCTsO-7NrfvFeJrQ"
+                             unitRef="valuta">0</fsa:ShorttermTaxPayables>
+   <fsa:DepositsShorttermLiabilitiesOtherThanProvisions contextRef="APultimo"
+                                                        decimals="0"
+                                                        id="fact0vbtzLXPQayzUtaN5qZzaA"
+                                                        unitRef="valuta">63810</fsa:DepositsShorttermLiabilitiesOtherThanProvisions>
+   <fsa:DepositsShorttermLiabilitiesOtherThanProvisions contextRef="FPultimo"
+                                                        decimals="0"
+                                                        id="factJXogJ62sQNCKRhq-oobMcQ"
+                                                        unitRef="valuta">52560</fsa:DepositsShorttermLiabilitiesOtherThanProvisions>
+   <fsa:ShorttermPayablesToShareholdersAndManagement contextRef="APultimo"
+                                                     decimals="0"
+                                                     id="factX_4IOQklTE2mXmSeMZJDWw"
+                                                     unitRef="valuta">262731</fsa:ShorttermPayablesToShareholdersAndManagement>
+   <fsa:ShorttermPayablesToShareholdersAndManagement contextRef="FPultimo"
+                                                     decimals="0"
+                                                     id="facta2KJQY9fRzyhjQFsKbswOA"
+                                                     unitRef="valuta">233929</fsa:ShorttermPayablesToShareholdersAndManagement>
+   <fsa:ShorttermPayablesToGroupEnterprises contextRef="APultimo"
+                                            decimals="0"
+                                            id="factHu5pfSS2T-ih7f6ehOMT9A"
+                                            unitRef="valuta">78119</fsa:ShorttermPayablesToGroupEnterprises>
+   <fsa:ShorttermPayablesToGroupEnterprises contextRef="FPultimo"
+                                            decimals="0"
+                                            id="factl3yrEnoeSgGmaB2f8fQZjw"
+                                            unitRef="valuta">16539</fsa:ShorttermPayablesToGroupEnterprises>
+   <fsa:ShorttermTradePayables contextRef="APultimo"
+                               decimals="0"
+                               id="fact0YcXNSEOThyF3A6zWcXKzg"
+                               unitRef="valuta">22000</fsa:ShorttermTradePayables>
+   <fsa:ShorttermTradePayables contextRef="FPultimo"
+                               decimals="0"
+                               id="factOnxlhzuzQE-PApRxcxJYLA"
+                               unitRef="valuta">20000</fsa:ShorttermTradePayables>
+   <fsa:ShorttermPrepaymentsReceivedFromCustomers contextRef="APultimo"
+                                                  decimals="0"
+                                                  id="factQpwstlITTgij6a-EUwgy3Q"
+                                                  unitRef="valuta">0</fsa:ShorttermPrepaymentsReceivedFromCustomers>
+   <fsa:ShorttermPrepaymentsReceivedFromCustomers contextRef="FPultimo"
+                                                  decimals="0"
+                                                  id="factuYM9WKOrTJuDvfPJByc-FQ"
+                                                  unitRef="valuta">8938</fsa:ShorttermPrepaymentsReceivedFromCustomers>
+   <fsa:ShorttermDebtToBanks contextRef="APultimo"
+                             decimals="0"
+                             id="factUpR69UQ9S82Kc9Y6pkpItA"
+                             unitRef="valuta">320914</fsa:ShorttermDebtToBanks>
+   <fsa:ShorttermDebtToBanks contextRef="FPultimo"
+                             decimals="0"
+                             id="factA68eqZR_TbOd6U32X_8Mtw"
+                             unitRef="valuta">266515</fsa:ShorttermDebtToBanks>
+   <fsa:ShorttermMortgageDebt contextRef="APultimo"
+                              decimals="0"
+                              id="factmcevU9zYRr6nyzPpBxQ4JQ"
+                              unitRef="valuta">105000</fsa:ShorttermMortgageDebt>
+   <fsa:ShorttermMortgageDebt contextRef="FPultimo"
+                              decimals="0"
+                              id="factEPFl7-xlRfKp8tZEEiqHLg"
+                              unitRef="valuta">101000</fsa:ShorttermMortgageDebt>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="APultimo"
+                                               decimals="0"
+                                               id="facteIJx_y6aTu6Qc7hP81yALw"
+                                               unitRef="valuta">1135787</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermLiabilitiesOtherThanProvisions contextRef="FPultimo"
+                                               decimals="0"
+                                               id="factIegndAOfRHKLk6uFdHSUSQ"
+                                               unitRef="valuta">1260161</fsa:LongtermLiabilitiesOtherThanProvisions>
+   <fsa:LongtermTaxPayables contextRef="APultimo"
+                            decimals="0"
+                            id="factxjZSvpCnRX6oxT160GDL4w"
+                            unitRef="valuta">0</fsa:LongtermTaxPayables>
+   <fsa:LongtermTaxPayables contextRef="FPultimo"
+                            decimals="0"
+                            id="factc5dxiROjSS2FHAJLOkfvYw"
+                            unitRef="valuta">17050</fsa:LongtermTaxPayables>
+   <fsa:MortgageDebt contextRef="APultimo"
+                     decimals="0"
+                     id="factIuH02XYYQmqfQNSrmyZBfA"
+                     unitRef="valuta">1135787</fsa:MortgageDebt>
+   <fsa:MortgageDebt contextRef="FPultimo"
+                     decimals="0"
+                     id="factHSNz4zkzQPybL1xKl6RtLg"
+                     unitRef="valuta">1243111</fsa:MortgageDebt>
+   <fsa:Provisions contextRef="APultimo"
+                   decimals="0"
+                   id="factBVTps-1VRYqTGpWyOq4uIQ"
+                   unitRef="valuta">95000</fsa:Provisions>
+   <fsa:Provisions contextRef="FPultimo"
+                   decimals="0"
+                   id="factYxnlz3i5SUW7_O0Cu1S9Qg"
+                   unitRef="valuta">94000</fsa:Provisions>
+   <fsa:ProvisionsForDeferredTax contextRef="APultimo"
+                                 decimals="0"
+                                 id="factv9PijTJyRlKj9k_VYEpYhQ"
+                                 unitRef="valuta">95000</fsa:ProvisionsForDeferredTax>
+   <fsa:ProvisionsForDeferredTax contextRef="FPultimo"
+                                 decimals="0"
+                                 id="fact84amvSQ-RfWvVVLqsnmlag"
+                                 unitRef="valuta">94000</fsa:ProvisionsForDeferredTax>
+   <fsa:Equity contextRef="APultimo"
+               decimals="0"
+               id="factmkUZ4TOqRge9hfWnnKR6eA"
+               unitRef="valuta">1415433</fsa:Equity>
+   <fsa:Equity contextRef="FPultimo"
+               decimals="0"
+               id="factl4_lNCrPTOKuR0rQJX7FzQ"
+               unitRef="valuta">1547152</fsa:Equity>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="APultimo"
+                                           decimals="0"
+                                           id="factPUuNhlZDT9iWjbmDS8nodw"
+                                           unitRef="valuta">0</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:ProposedDividendRecognisedInEquity contextRef="FPultimo"
+                                           decimals="0"
+                                           id="fact-MOi18vqTBesngAIYmB5Aw"
+                                           unitRef="valuta">135000</fsa:ProposedDividendRecognisedInEquity>
+   <fsa:RetainedEarnings contextRef="APultimo"
+                         decimals="0"
+                         id="factjC0zkipBQcq7iwDLkCLJaw"
+                         unitRef="valuta">1158528</fsa:RetainedEarnings>
+   <fsa:RetainedEarnings contextRef="FPultimo"
+                         decimals="0"
+                         id="factCR7KH86tTdyZw3k_dDxW6w"
+                         unitRef="valuta">1153654</fsa:RetainedEarnings>
+   <fsa:ReserveForNetRevaluationAccordingToEquityMethod contextRef="APultimo"
+                                                        decimals="0"
+                                                        id="factW2OB_VOxRpCP0kKj8kE5JQ"
+                                                        unitRef="valuta">176905</fsa:ReserveForNetRevaluationAccordingToEquityMethod>
+   <fsa:ReserveForNetRevaluationAccordingToEquityMethod contextRef="FPultimo"
+                                                        decimals="0"
+                                                        id="factVhIy2120TS2y29M9rFM2SQ"
+                                                        unitRef="valuta">178498</fsa:ReserveForNetRevaluationAccordingToEquityMethod>
+   <fsa:ContributedCapital contextRef="APultimo"
+                           decimals="0"
+                           id="factV4aKsFxZStaHasWbZhcM8g"
+                           unitRef="valuta">80000</fsa:ContributedCapital>
+   <fsa:ContributedCapital contextRef="FPultimo"
+                           decimals="0"
+                           id="factZ0kIpHadRceZ8d0Ay_v-WA"
+                           unitRef="valuta">80000</fsa:ContributedCapital>
+   <fsa:Assets contextRef="APultimo"
+               decimals="0"
+               id="factdR7Qyh7ORgG1w5O9Aojzhw"
+               unitRef="valuta">3527172</fsa:Assets>
+   <fsa:Assets contextRef="FPultimo"
+               decimals="0"
+               id="factrrz0JPkUTfCUyvKMfbK1CQ"
+               unitRef="valuta">3636797</fsa:Assets>
+   <fsa:CurrentAssets contextRef="APultimo"
+                      decimals="0"
+                      id="factl_srrp5WSBmnttEq4dZcYA"
+                      unitRef="valuta">30438</fsa:CurrentAssets>
+   <fsa:CurrentAssets contextRef="FPultimo"
+                      decimals="0"
+                      id="factAeYdQhmTRpSlOG8upiVjoA"
+                      unitRef="valuta">109394</fsa:CurrentAssets>
+   <fsa:ShorttermReceivables contextRef="APultimo"
+                             decimals="0"
+                             id="fact2T5dtjOxS6uUkgw92LTRdQ"
+                             unitRef="valuta">30438</fsa:ShorttermReceivables>
+   <fsa:ShorttermReceivables contextRef="FPultimo"
+                             decimals="0"
+                             id="factaNvz5lz0SxGLoKKTpL_1eg"
+                             unitRef="valuta">109394</fsa:ShorttermReceivables>
+   <fsa:DeferredIncomeAssets contextRef="APultimo"
+                             decimals="0"
+                             id="factT0uWnoEKT5yKEghaep3RYA"
+                             unitRef="valuta">14500</fsa:DeferredIncomeAssets>
+   <fsa:DeferredIncomeAssets contextRef="FPultimo"
+                             decimals="0"
+                             id="fact_AdJP9ZaQTCvlPIB5sKTqA"
+                             unitRef="valuta">10100</fsa:DeferredIncomeAssets>
+   <fsa:OtherShorttermReceivables contextRef="APultimo"
+                                  decimals="0"
+                                  id="fact4EddTvRxTT6VZAM4z6MBDQ"
+                                  unitRef="valuta">8938</fsa:OtherShorttermReceivables>
+   <fsa:OtherShorttermReceivables contextRef="FPultimo"
+                                  decimals="0"
+                                  id="factiF2i-4RATACkMCHZft2jEA"
+                                  unitRef="valuta">0</fsa:OtherShorttermReceivables>
+   <fsa:ShorttermTaxReceivablesFromGroupEnterprises contextRef="APultimo"
+                                                    decimals="0"
+                                                    id="factGxmnfGDSR1mNdtWmQ-5uog"
+                                                    unitRef="valuta">0</fsa:ShorttermTaxReceivablesFromGroupEnterprises>
+   <fsa:ShorttermTaxReceivablesFromGroupEnterprises contextRef="FPultimo"
+                                                    decimals="0"
+                                                    id="factTzKWsowPQOufKataTziUKg"
+                                                    unitRef="valuta">41316</fsa:ShorttermTaxReceivablesFromGroupEnterprises>
+   <fsa:ShorttermTaxReceivables contextRef="APultimo"
+                                decimals="0"
+                                id="factwFaqkRZAREOiB3ov8ndXRg"
+                                unitRef="valuta">7000</fsa:ShorttermTaxReceivables>
+   <fsa:ShorttermTaxReceivables contextRef="FPultimo"
+                                decimals="0"
+                                id="factc8Jnmj_yTQCP8cZNLc90Lw"
+                                unitRef="valuta">57978</fsa:ShorttermTaxReceivables>
+   <fsa:Inventories contextRef="APultimo"
+                    decimals="0"
+                    id="factVC8gFpDBSNCYMP3Q0TMY5A"
+                    unitRef="valuta">0</fsa:Inventories>
+   <fsa:Inventories contextRef="FPultimo"
+                    decimals="0"
+                    id="facta7MNdkquTw-0IPv_6pgSFg"
+                    unitRef="valuta">0</fsa:Inventories>
+   <fsa:NoncurrentAssets contextRef="APultimo"
+                         decimals="0"
+                         id="factp3cwQc5ETtqJNdlgP69c5Q"
+                         unitRef="valuta">3496734</fsa:NoncurrentAssets>
+   <fsa:NoncurrentAssets contextRef="FPultimo"
+                         decimals="0"
+                         id="factjxY9psEEQbWyjM_k405oQQ"
+                         unitRef="valuta">3527403</fsa:NoncurrentAssets>
+   <fsa:LongtermInvestmentsAndReceivables contextRef="APultimo"
+                                          decimals="0"
+                                          id="factYOjhNkScQ0qNN9vOqDhqBw"
+                                          unitRef="valuta">352859</fsa:LongtermInvestmentsAndReceivables>
+   <fsa:LongtermInvestmentsAndReceivables contextRef="FPultimo"
+                                          decimals="0"
+                                          id="factaW-k48MMT-6t9ZKVDHdBdw"
+                                          unitRef="valuta">354453</fsa:LongtermInvestmentsAndReceivables>
+   <fsa:LongtermInvestmentsInGroupEnterprises contextRef="APultimo"
+                                              decimals="0"
+                                              id="factNywaQFdzTM6T9kJa7SinlA"
+                                              unitRef="valuta">352859</fsa:LongtermInvestmentsInGroupEnterprises>
+   <fsa:LongtermInvestmentsInGroupEnterprises contextRef="FPultimo"
+                                              decimals="0"
+                                              id="factxXvYMK0qRCCbZjmIxl2CKQ"
+                                              unitRef="valuta">354453</fsa:LongtermInvestmentsInGroupEnterprises>
+   <fsa:PropertyPlantAndEquipment contextRef="APultimo"
+                                  decimals="0"
+                                  id="factVsvHpSuvRlGs4zDj_vVesg"
+                                  unitRef="valuta">3143875</fsa:PropertyPlantAndEquipment>
+   <fsa:PropertyPlantAndEquipment contextRef="FPultimo"
+                                  decimals="0"
+                                  id="factNDX5ETtdQiWl72kSpQRwvg"
+                                  unitRef="valuta">3172950</fsa:PropertyPlantAndEquipment>
+   <fsa:LandAndBuildings contextRef="APultimo"
+                         decimals="0"
+                         id="factPKgxm1oLR6ej_eQM6GgiIg"
+                         unitRef="valuta">3143875</fsa:LandAndBuildings>
+   <fsa:LandAndBuildings contextRef="FPultimo"
+                         decimals="0"
+                         id="factHG9FBdaDRvy4DxNZenkfqw"
+                         unitRef="valuta">3172950</fsa:LandAndBuildings>
+   <fsa:IntangibleAssets contextRef="APultimo"
+                         decimals="0"
+                         id="factDwJKMXZQTt25ZQKvjF8WZQ"
+                         unitRef="valuta">0</fsa:IntangibleAssets>
+   <fsa:IntangibleAssets contextRef="FPultimo"
+                         decimals="0"
+                         id="factUpKzpQOqTDG7ufoiDYELxg"
+                         unitRef="valuta">0</fsa:IntangibleAssets>
+   <fsa:ProfitLoss contextRef="AP"
+                   decimals="0"
+                   id="factbOA0dH0IRN-0nkvrN2H1ew"
+                   unitRef="valuta">3281</fsa:ProfitLoss>
+   <fsa:ProfitLoss contextRef="FP"
+                   decimals="0"
+                   id="factHaW9yFsgRNOT4LPwFLoRzg"
+                   unitRef="valuta">84828</fsa:ProfitLoss>
+   <fsa:TaxExpense contextRef="AP"
+                   decimals="0"
+                   id="fact9BVHe9e8QfWGsOt09EVQ_Q"
+                   unitRef="valuta">1000</fsa:TaxExpense>
+   <fsa:TaxExpense contextRef="FP"
+                   decimals="0"
+                   id="fact1Lcsb35AQySeg44mflsxIA"
+                   unitRef="valuta">-2266</fsa:TaxExpense>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="AP"
+                                                  decimals="0"
+                                                  id="factdvLwU8BGQTyOGXPfXOuusw"
+                                                  unitRef="valuta">4281</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="FP"
+                                                  decimals="0"
+                                                  id="factZZvkL-asTmqtmolrN5O1kg"
+                                                  unitRef="valuta">82562</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+   <fsa:OtherFinanceIncome contextRef="AP"
+                           decimals="0"
+                           id="factIz8Eks_ES0GwNLHJ-NqHyA"
+                           unitRef="valuta">2551</fsa:OtherFinanceIncome>
+   <fsa:OtherFinanceIncome contextRef="FP"
+                           decimals="0"
+                           id="factwQ9QrJpxTlqnL5p54b_OsQ"
+                           unitRef="valuta">4643</fsa:OtherFinanceIncome>
+   <fsa:IncomeFromInvestmentsInGroupEnterprises contextRef="AP"
+                                                decimals="0"
+                                                id="factkilgSJGqQd63OQIm4laTUA"
+                                                unitRef="valuta">-1594</fsa:IncomeFromInvestmentsInGroupEnterprises>
+   <fsa:IncomeFromInvestmentsInGroupEnterprises contextRef="FP"
+                                                decimals="0"
+                                                id="factkHeCjyDlToel5TFKavijRg"
+                                                unitRef="valuta">91041</fsa:IncomeFromInvestmentsInGroupEnterprises>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="AP"
+                                                  decimals="0"
+                                                  id="fact7ZkgHxnmRFC_bz66G8VaLg"
+                                                  unitRef="valuta">120620</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="FP"
+                                                  decimals="0"
+                                                  id="factEL2MusD3R3WTEMc3usfWKg"
+                                                  unitRef="valuta">99618</fsa:ProfitLossFromOrdinaryOperatingActivities>
+   <fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments contextRef="AP"
+                                                                                           decimals="0"
+                                                                                           id="factntyhVnPPQtOuwI3HjOewEA"
+                                                                                           unitRef="valuta">120620</fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments>
+   <fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments contextRef="FP"
+                                                                                           decimals="0"
+                                                                                           id="facta7H4UtBUR-6DsvD68gnYKw"
+                                                                                           unitRef="valuta">99618</fsa:ProfitLossFromOrdinaryOperatingActivitiesBeforeGainsLossesFromFairValueAdjustments>
+   <fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="AP"
+                                                                                                                                 decimals="0"
+                                                                                                                                 id="fact3GtSxutEQkOaZQi24CWj4g"
+                                                                                                                                 unitRef="valuta">29077</fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="FP"
+                                                                                                                                 decimals="0"
+                                                                                                                                 id="factVChubxCgQ_utKFV8ZjyDgw"
+                                                                                                                                 unitRef="valuta">28864</fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss>
+   <fsa:GrossProfitLoss contextRef="AP"
+                        decimals="0"
+                        id="factQ_2_SbPXS5qcuaeHJeIYxw"
+                        unitRef="valuta">149697</fsa:GrossProfitLoss>
+   <fsa:GrossProfitLoss contextRef="FP"
+                        decimals="0"
+                        id="factZ70BUx_cSQGAfeUfl4YFtQ"
+                        unitRef="valuta">128482</fsa:GrossProfitLoss>
+   <mrv:DescriptionOfPrimaryActivitiesOfEntity contextRef="AP" id="factwhs7gmdZSny_wJi237cfdQ">Virksomhedens væsentligste aktiviteterVirksomhedens væsentligste aktiviteter har i lighed med
+tidligere år været at varetage formueforvaltning og anden
+investeringsvirksomhed.</mrv:DescriptionOfPrimaryActivitiesOfEntity>
+   <mrv:ManagementsReview contextRef="AP" id="factz1_UjophQoi6ZY8FX99LmQ">Ledelsesberetning</mrv:ManagementsReview>
+   <arr:InformationOnSignatureOfAuditors contextRef="AP" id="fact1J3h_zyDToG7z1I7SMVeYQ">Esbjerg V, den 23. oktober 2026DANSK REVISION ESBJERG GODKENDT REVISIONSAKTIESELSKABCVR-nr. 26993695Ole PedersenRegistreret revisormne15281</arr:InformationOnSignatureOfAuditors>
+   <arr:DescriptionOfOtherEngagement contextRef="AP" id="fact5DFbhmpbT5mjzqUsuLNb-A">Vi har opstillet årsregnskabet for JUHL HOLDING ESBJERG ApS for regnskabsåret 1. juli 2025- 30. juni 2026 på grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.Årsregnskabet omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder anvendt regnskabspraksis.Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysninger.Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og International Ethics Standards Board for Accountants' internationale retningslinjer for revisorers etiske adfærd (IESBA Code) herunder principper om integritet, objektivitet, professionel kompetence og fornøden omhu.Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillingen af årsregnskabet, er Deres ansvar.Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.</arr:DescriptionOfOtherEngagement>
+   <arr:AddresseeOfAuditorsReportOnOtherReport contextRef="AP" id="factg6jAOQNaR7CG2So7k7lc9w">Til den daglige ledelse i JUHL HOLDING ESBJERG ApS</arr:AddresseeOfAuditorsReportOnOtherReport>
+   <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="AP" id="factBCZZBUlbQG-dpv0ifRb9iA">Årsrapporten indstilles til generalforsamlingens godkendelse.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+   <sob:StatementOnOptingOutOfAuditingFinancialStatementsInNextReportingPeriodDueToExemption contextRef="AP" id="factvrz8XkTFRBWi6QFDWKqHIA">Ledelsen anser betingelserne for at undlade revision af årsregnskabet for regnskabsperioden 1. juli 2025- 30. juni 2026 for opfyldt.</sob:StatementOnOptingOutOfAuditingFinancialStatementsInNextReportingPeriodDueToExemption>
+   <sob:ManagementsStatementAboutManagementsReview contextRef="AP" id="factPkayOz9iR3C81yhCHSTPfg">Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.</sob:ManagementsStatementAboutManagementsReview>
+   <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="AP" id="factzZBfDB7vRA-X-gnh_M0IwA">Det er ledelsens opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr.30. juni 2026 og resultatet af selskabets aktiviteter for regnskabsåret1. juli 2025-30. juni 2026.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+   <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="AP" id="factEdqH-MBsQMu_DCpKrufQ8w">Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+   <sob:IdentificationOfApprovedAnnualReport contextRef="AP" id="factdb70NQ5tSGGLnxBL-9lWgw">Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. juli 2025- 30. juni 2026 for JUHL HOLDING ESBJERG ApS.</sob:IdentificationOfApprovedAnnualReport>
+   <fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="AP" id="factHVc6qjKTSz2O26EY8ZSQCA">true</fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod>
+   <fsa:AverageNumberOfEmployees contextRef="AP"
+                                 decimals="0"
+                                 id="factnP6WgAoqQoC21eMLCJ7EjQ"
+                                 unitRef="antal">1</fsa:AverageNumberOfEmployees>
+   <fsa:AverageNumberOfEmployees contextRef="FP"
+                                 decimals="0"
+                                 id="factzF0ouv_HSz2xv2_wKdWz2A"
+                                 unitRef="antal">1</fsa:AverageNumberOfEmployees>
+   <fsa:SelectedElementsFromReportingClassC contextRef="AP" id="factzeYuVgFCSJS1EfcL_rYvXg">true</fsa:SelectedElementsFromReportingClassC>
+   <fsa:ClassOfReportingEntity contextRef="AP" id="factN9kSDNIYT9im_WTfb-BwEA">Regnskabsklasse B</fsa:ClassOfReportingEntity>
+   <cmn:TypeOfAuditorAssistance contextRef="AP" id="factXizszQiwR_2a2kczEmppwg">Andre erklæringer uden sikkerhed</cmn:TypeOfAuditorAssistance>
+   <cmn:IdentificationNumberOfAuditor contextRef="REVISOR1" id="factWuI4O4lhQuyf5UYe_p9ugw">mne15281</cmn:IdentificationNumberOfAuditor>
+   <cmn:NameAndSurnameOfAuditor contextRef="REVISOR1" id="factV3EdKmy_Sy6WxjggixqTSg">Ole Pedersen</cmn:NameAndSurnameOfAuditor>
+</xbrli:xbrl>

@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl xmlns="http://www.xbrl.org/2003/instance" xmlns:arr="http://xbrl.dcca.dk/arr" xmlns:cmn="http://xbrl.dcca.dk/cmn" xmlns:fsa="http://xbrl.dcca.dk/fsa" xmlns:gsd="http://xbrl.dcca.dk/gsd" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:sob="http://xbrl.dcca.dk/sob" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <link:schemaRef xlink:href="http://archprod.service.eogs.dk/taxonomy/20201001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20201001.xsd" xlink:type="simple" />
+  <context id="I0">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+  </context>
+  <context id="I1">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2020-12-31</instant>
+    </period>
+  </context>
+  <context id="I2">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I3">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I4">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I5">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I6">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInAssociatesMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I7">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2020-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInAssociatesMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I8">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInAssociatesMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I9">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2020-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfInvestmentsDimension">fsa:InvestmentsInAssociatesMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I10">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="fsa:IdentificationOfRelatedEntityDimension">
+        <fsa:relatedEntityIdentifier>1</fsa:relatedEntityIdentifier>
+      </xbrldi:typedMember>
+      <xbrldi:explicitMember dimension="fsa:TypeOfRelatedEntityDimension">fsa:AssociateMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I11">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="fsa:IdentificationOfRelatedEntityDimension">
+        <fsa:relatedEntityIdentifier>2</fsa:relatedEntityIdentifier>
+      </xbrldi:typedMember>
+      <xbrldi:explicitMember dimension="fsa:TypeOfRelatedEntityDimension">fsa:AssociateMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I12">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="fsa:IdentificationOfRelatedEntityDimension">
+        <fsa:relatedEntityIdentifier>3</fsa:relatedEntityIdentifier>
+      </xbrldi:typedMember>
+      <xbrldi:explicitMember dimension="fsa:TypeOfRelatedEntityDimension">fsa:AssociateMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I13">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:LandAndBuildingsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="I14">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <instant>2021-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfPropertyPlantAndEquipmentDimension">fsa:LandAndBuildingsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D0">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+  </context>
+  <context id="D1">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension">
+        <cmn:auditorIdentifier>1</cmn:auditorIdentifier>
+      </xbrldi:typedMember>
+    </scenario>
+  </context>
+  <context id="D2">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension">
+        <cmn:memberOfBoardIdentifier>memberOfBoardIdentifier_executive_board_1</cmn:memberOfBoardIdentifier>
+      </xbrldi:typedMember>
+    </scenario>
+  </context>
+  <context id="D3">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2020-01-01</startDate>
+      <endDate>2020-12-31</endDate>
+    </period>
+  </context>
+  <context id="D4">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ResultDistributionDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D5">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2020-01-01</startDate>
+      <endDate>2020-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ResultDistributionDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D6">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D7">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D8">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="fsa:IdentificationOfRelatedEntityDimension">
+        <fsa:relatedEntityIdentifier>1</fsa:relatedEntityIdentifier>
+      </xbrldi:typedMember>
+      <xbrldi:explicitMember dimension="fsa:TypeOfRelatedEntityDimension">fsa:AssociateMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D9">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="fsa:IdentificationOfRelatedEntityDimension">
+        <fsa:relatedEntityIdentifier>2</fsa:relatedEntityIdentifier>
+      </xbrldi:typedMember>
+      <xbrldi:explicitMember dimension="fsa:TypeOfRelatedEntityDimension">fsa:AssociateMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <context id="D10">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">35417044</identifier>
+    </entity>
+    <period>
+      <startDate>2021-01-01</startDate>
+      <endDate>2021-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="fsa:IdentificationOfRelatedEntityDimension">
+        <fsa:relatedEntityIdentifier>3</fsa:relatedEntityIdentifier>
+      </xbrldi:typedMember>
+      <xbrldi:explicitMember dimension="fsa:TypeOfRelatedEntityDimension">fsa:AssociateMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <unit id="U-DKK">
+    <measure>iso4217:DKK</measure>
+  </unit>
+  <unit id="U-pure">
+    <measure>pure</measure>
+  </unit>
+  <gsd:InformationOnTypeOfSubmittedReport contextRef="D0">Årsrapport</gsd:InformationOnTypeOfSubmittedReport>
+  <gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="D0">33771231</gsd:IdentificationNumberCvrOfSubmittingEnterprise>
+  <gsd:NameOfSubmittingEnterprise contextRef="D0">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</gsd:NameOfSubmittingEnterprise>
+  <gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="D0">Strandvejen 44</gsd:AddressOfSubmittingEnterpriseStreetAndNumber>
+  <gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="D0">2900 Hellerup</gsd:AddressOfSubmittingEnterprisePostcodeAndTown>
+  <gsd:ReportingPeriodStartDate contextRef="D0">2021-01-01</gsd:ReportingPeriodStartDate>
+  <gsd:PrecedingReportingPeriodStartDate contextRef="D0">2020-01-01</gsd:PrecedingReportingPeriodStartDate>
+  <gsd:ReportingPeriodEndDate contextRef="D0">2021-12-31</gsd:ReportingPeriodEndDate>
+  <gsd:PredingReportingPeriodEndDate contextRef="D0">2020-12-31</gsd:PredingReportingPeriodEndDate>
+  <gsd:IdentificationNumberCvrOfReportingEntity contextRef="D0">35417044</gsd:IdentificationNumberCvrOfReportingEntity>
+  <gsd:NameOfReportingEntity contextRef="D0">Lestin ApS</gsd:NameOfReportingEntity>
+  <gsd:AddressOfReportingEntityStreetName contextRef="D0">Havnegade</gsd:AddressOfReportingEntityStreetName>
+  <gsd:AddressOfReportingEntityStreetBuildingIdentifier contextRef="D0">4</gsd:AddressOfReportingEntityStreetBuildingIdentifier>
+  <gsd:AddressOfReportingEntityPostCodeIdentifier contextRef="D0">8000</gsd:AddressOfReportingEntityPostCodeIdentifier>
+  <gsd:AddressOfReportingEntityDistrictName contextRef="D0">Aarhus</gsd:AddressOfReportingEntityDistrictName>
+  <gsd:RegisteredOfficeOfReportingEntity contextRef="D0">Aarhus</gsd:RegisteredOfficeOfReportingEntity>
+  <cmn:NameOfAuditFirm contextRef="D1">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+  <cmn:IdentificationNumberCvrOfAuditFirm contextRef="D1">33771231</cmn:IdentificationNumberCvrOfAuditFirm>
+  <gsd:AddressOfAuditorStreetName contextRef="D1">Jens Chr. Skous Vej</gsd:AddressOfAuditorStreetName>
+  <gsd:AddressOfAuditorStreetBuildingIdentifier contextRef="D1">1</gsd:AddressOfAuditorStreetBuildingIdentifier>
+  <gsd:AddressOfAuditorPostCodeIdentifier contextRef="D1">8000</gsd:AddressOfAuditorPostCodeIdentifier>
+  <gsd:AddressOfAuditorDistrictName contextRef="D1">Aarhus C</gsd:AddressOfAuditorDistrictName>
+  <gsd:AddressOfAuditorCountry contextRef="D0">Danmark</gsd:AddressOfAuditorCountry>
+  <gsd:DateOfGeneralMeeting contextRef="D0">2022-06-09</gsd:DateOfGeneralMeeting>
+  <gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="D0">Leif Steffen</gsd:NameAndSurnameOfChairmanOfGeneralMeeting>
+  <fsa:ClassOfReportingEntity contextRef="D0">Regnskabsklasse B</fsa:ClassOfReportingEntity>
+  <cmn:TypeOfAuditorAssistance contextRef="D0">Revisionspåtegning</cmn:TypeOfAuditorAssistance>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="D0" xml:lang="da">Tilgodehavender måles i balancen til amortiseret kostpris eller en lavere nettorealisationsværdi, hvilket normalt udgør nominel værdi med fradrag af nedskrivning til imødegåelse af tab.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables>
+  <fsa:DescriptionOfMethodsOfForeignCurrencies contextRef="D0" xml:lang="da"> Transaktioner i fremmed valuta omregnes til transaktionsdagens kurs. Valutakursdifferencer, der opstår mellem transaktionsdagens kurs og kursen på betalingsdagen, indregnes i resultatopgørelsen som en finansiel post. Hvis valutapositioner anses for sikring af fremtidige pengestrømme, indregnes værdireguleringerne direkte på egenkapitalen. Tilgodehavender, gæld og andre monetære poster i fremmed valuta, som ikke er afregnet på balancedagen, måles til balancedagens valutakurs. Forskellen mellem balancedagens kurs og kursen på tidspunktet for tilgodehavendets eller gældens opståen indregnes i resultatopgørelsen under finansielle indtægter og omkostninger.   </fsa:DescriptionOfMethodsOfForeignCurrencies>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="D0" xml:lang="da">Finansielle indtægter og omkostninger omfatter renter, realiserede og urealiserede valutakursreguleringer mv.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates contextRef="D0" xml:lang="da">Kapitalandele i associerede virksomheder måles til kostpris. I tilfælde, hvor kostprisen overstiger genindvindingsværdien, nedskrives til denne lavere værdi.       </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="D0" xml:lang="da">           Materielle anlægsaktiver måles til kostpris med fradrag af akkumulerede af- og nedskrivninger. Der afskrives ikke på grunde. Kostpris omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klar til at blive taget i brug.               Restværdierne for anlægsaktiverne er fastsat til nul.            Afskrivningsperiode og restværdi revurderes årligt. </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment>
+  <fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets contextRef="D0" xml:lang="da">Den regnskabsmæssige værdi af materielle anlægsaktiver gennemgås årligt for at afgøre, om der er indikation af værdiforringelse ud over det, som udtrykkes ved afskrivning. Hvis dette er tilfældet, foretages nedskrivning til den lavere genindvindingsværdi.   </fsa:DescriptionOfMethodsOfAmortisationOfNoncurrentAssets>
+  <fsa:InformationOnReportingClassOfEntity contextRef="D0" xml:lang="da">Årsrapporten for Lestin ApS for 2021 er udarbejdet i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B med tilvalg af enkelte regler i klasse C.  Den anvendte regnskabspraksis er uændret i forhold til sidste år. Årsregnskabet for 2021 er aflagt i DKK.</fsa:InformationOnReportingClassOfEntity>
+  <fsa:SelectedElementsFromReportingClassC contextRef="D0">1</fsa:SelectedElementsFromReportingClassC>
+  <fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="D0" xml:lang="da"> Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes. Herudover indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt. Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor.  </fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates contextRef="D0" xml:lang="da">Udbytte fra associerede virksomheder indtægtsføres i resultatopgørelsen, når de vedtages på generalforsamlingen i den associerede virksomhed. Dog modregnes udbytte som vedrører indtjening i den associerede virksomhed før modervirksomheden overtog denne i kostprisen for den associerede virksomhed.     </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="D0" xml:lang="da">  Gældsforpligtelser måles til amortiseret kostpris, der i al væsentlighed svarer til nominel værdi.</fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="D0" xml:lang="da">Andre eksterne omkostninger indeholder administrationsomkostninger mv. </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+  <fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="D0" xml:lang="da">Skat af årets resultat, som består af årets aktuelle skat og årets udskudte skat, indregnes i resultatopgørelsen med den del, der kan henføres til årets resultat, og direkte på egenkapitalen med den del, der kan henføres til egenkapitaltransaktioner.  </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+  <fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities contextRef="D0" xml:lang="da">Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets skattepligtige indkomst reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter. Tillæg og godtgørelse under acontoskatteordningen indregnes i resultatopgørelsen under finansielle poster.</fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities>
+  <sob:IdentificationOfApprovedAnnualReport contextRef="D0" xml:lang="da">Direktionen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 1. januar - 31. december 2021 for Lestin ApS.</sob:IdentificationOfApprovedAnnualReport>
+  <sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="D0" xml:lang="da">Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven.</sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+  <sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="D0" xml:lang="da">Årsregnskabet giver efter min opfattelse et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2021 samt af resultatet af selskabets aktiviteter for 2021.</sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+  <sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="D0" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.</sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+  <sob:DateOfApprovalOfAnnualReport contextRef="D0">2022-06-09</sob:DateOfApprovalOfAnnualReport>
+  <sob:PlaceOfSignatureOfStatement contextRef="D0">Aarhus</sob:PlaceOfSignatureOfStatement>
+  <cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="D2">Leif Steffen</cmn:NameAndSurnameOfMemberOfExecutiveBoard>
+  <cmn:TitleOfMemberOfExecutiveBoard contextRef="D2" xml:lang="da">Direktør</cmn:TitleOfMemberOfExecutiveBoard>
+  <arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements contextRef="D0" xml:lang="da">Til kapitalejeren i Lestin ApS</arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements>
+  <arr:TypeOfModifiedOpinionOnAuditedFinancialStatements contextRef="D0" xml:lang="da">Konklusion</arr:TypeOfModifiedOpinionOnAuditedFinancialStatements>
+  <arr:OpinionOnAuditedFinancialStatements contextRef="D0" xml:lang="da">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2021 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2021 i overensstemmelse med årsregnskabsloven.</arr:OpinionOnAuditedFinancialStatements>
+  <arr:IdentificationOfAuditedFinancialStatements contextRef="D0" xml:lang="da">Vi har revideret årsregnskabet for Lestin ApS for regnskabsåret 1. januar - 31. december 2021, der omfatter resultatopgørelse, balance, egenkapitalopgørelse og noter, herunder anvendt regnskabspraksis (”regnskabet”).</arr:IdentificationOfAuditedFinancialStatements>
+  <arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements contextRef="D0" xml:lang="da">Grundlag for konklusion</arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements>
+  <arr:DescriptionOfQualificationsOfAuditedFinancialStatements contextRef="D0" xml:lang="da">  Vi har udført vores revision i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark. Vores ansvar ifølge disse standarder og krav er nærmere beskrevet i revisionspåtegningens afsnit ”Revisors ansvar for revisionen af regnskabet”. Vi er uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i henhold til disse krav og IESBA Code. Det er vores opfattelse, at det opnåede revisionsbevis er tilstrækkeligt og egnet som grundlag for vores konklusion.</arr:DescriptionOfQualificationsOfAuditedFinancialStatements>
+  <arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements contextRef="D0" xml:lang="da">Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overensstemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som ledelsen anser for nødvendig for at udarbejde et regnskab uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl. Ved udarbejdelsen af regnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt at udarbejde regnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre dette.</arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements>
+  <arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed contextRef="D0" xml:lang="da">Vores mål er at opnå høj grad af sikkerhed for, om regnskabet som helhed er uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl, og at afgive en revisionspåtegning med en konklusion. Høj grad af sikkerhed er et højt niveau af sikkerhed, men er ikke en garanti for, at en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, altid vil afdække væsentlig fejlinformation, når sådan findes. Fejlinformationer kan opstå som følge af besvigelser eller fejl og kan betragtes som væsentlige, hvis det med rimelighed kan forventes, at de enkeltvis eller samlet har indflydelse på de økonomiske beslutninger, som brugerne træffer på grundlag af regnskabet. Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, foretager vi faglige vurderinger og opretholder professionel skepsis under revisionen. Herudover: Identificerer og vurderer vi risikoen for væsentlig fejlinformation i regnskabet, uanset om denne skyldes besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på disse risici samt opnår revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for vores konklusion. Risikoen for ikke at opdage væsentlig fejlinformation forårsaget af besvigelser er højere end ved væsentlig fejlinformation forårsaget af fejl, idet besvigelser kan omfatte sammensværgelser, dokumentfalsk, bevidste udeladelser, vildledning eller tilsidesættelse af intern kontrol. Opnår vi forståelse af den interne kontrol med relevans for revisionen for at kunne udforme revisionshandlinger, der er passende efter omstændighederne, men ikke for at kunne udtrykke en konklusion om effektiviteten af selskabets interne kontrol. Tager vi stilling til, om den regnskabspraksis, som er anvendt af ledelsen, er passende, samt om de regnskabsmæssige skøn og tilknyttede oplysninger, som ledelsen har udarbejdet, er rimelige. Konkluderer vi, om ledelsens udarbejdelse af regnskabet på grundlag af regnskabsprincippet om fortsat drift er passende, samt om der på grundlag af det opnåede revisionsbevis er væsentlig usikkerhed forbundet med begivenheder eller forhold, der kan skabe betydelig tvivl om selskabets evne til at fortsætte driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal vi i vores revisionspåtegning gøre opmærksom på oplysninger herom i regnskabet eller, hvis sådanne oplysninger ikke er tilstrækkelige, modificere vores konklusion. Vores konklusioner er baseret på det revisionsbevis, der er opnået frem til datoen for vores revisionspåtegning. Fremtidige begivenheder eller forhold kan dog medføre, at selskabet ikke længere kan fortsætte driften. Tager vi stilling til den samlede præsentation, struktur og indhold af regnskabet, herunder noteoplysningerne, samt om regnskabet afspejler de underliggende transaktioner og begivenheder på en sådan måde, at der gives et retvisende billede heraf. Vi kommunikerer med den øverste ledelse om blandt andet det planlagte omfang og den tidsmæssige placering af revisionen samt betydelige revisionsmæssige observationer, herunder eventuelle betydelige mangler i intern kontrol, som vi identificerer under revisionen. </arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed>
+  <arr:SignatureOfAuditorsPlace contextRef="D0">Aarhus</arr:SignatureOfAuditorsPlace>
+  <arr:SignatureOfAuditorsDate contextRef="D0"> 2022-06-09</arr:SignatureOfAuditorsDate>
+  <cmn:NameOfAuditFirm contextRef="D1">PricewaterhouseCoopers Statsautoriseret Revisionspartnerselskab</cmn:NameOfAuditFirm>
+  <cmn:NameAndSurnameOfAuditor contextRef="D1">Kasper Elkjær Nielsen</cmn:NameAndSurnameOfAuditor>
+  <cmn:DescriptionOfAuditor contextRef="D1">statsautoriseret revisor </cmn:DescriptionOfAuditor>
+  <cmn:IdentificationNumberOfAuditor contextRef="D1">mne34366</cmn:IdentificationNumberOfAuditor>
+  <fsa:IncomeFromInvestmentsInAssociates contextRef="D0" decimals="0" unitRef="U-DKK">150000</fsa:IncomeFromInvestmentsInAssociates>
+  <fsa:IncomeFromInvestmentsInAssociates contextRef="D3" decimals="0" unitRef="U-DKK"> 0</fsa:IncomeFromInvestmentsInAssociates>
+  <fsa:TaxExpense contextRef="D0" decimals="0" unitRef="U-DKK">0</fsa:TaxExpense>
+  <fsa:TaxExpense contextRef="D3" decimals="0" unitRef="U-DKK"> 21472</fsa:TaxExpense>
+  <fsa:OtherExternalExpenses contextRef="D0" decimals="0" unitRef="U-DKK">15993</fsa:OtherExternalExpenses>
+  <fsa:OtherExternalExpenses contextRef="D3" decimals="0" unitRef="U-DKK"> 13075</fsa:OtherExternalExpenses>
+  <fsa:GrossResult contextRef="D0" decimals="0" unitRef="U-DKK">-15993</fsa:GrossResult>
+  <fsa:GrossResult contextRef="D3" decimals="0" unitRef="U-DKK"> -13075</fsa:GrossResult>
+  <fsa:OtherFinanceIncome contextRef="D0" decimals="0" unitRef="U-DKK">11420</fsa:OtherFinanceIncome>
+  <fsa:OtherFinanceIncome contextRef="D3" decimals="0" unitRef="U-DKK"> 273000</fsa:OtherFinanceIncome>
+  <fsa:OtherFinanceExpenses contextRef="D0" decimals="0" unitRef="U-DKK">9404</fsa:OtherFinanceExpenses>
+  <fsa:OtherFinanceExpenses contextRef="D3" decimals="0" unitRef="U-DKK"> 12764</fsa:OtherFinanceExpenses>
+  <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="D0" decimals="0" unitRef="U-DKK">136023</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+  <fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="D3" decimals="0" unitRef="U-DKK"> 247161</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax>
+  <fsa:ProfitLoss contextRef="D0" decimals="0" unitRef="U-DKK">136023</fsa:ProfitLoss>
+  <fsa:ProfitLoss contextRef="D3" decimals="0" unitRef="U-DKK"> 225689</fsa:ProfitLoss>
+  <fsa:ProfitLoss contextRef="D4" decimals="0" unitRef="U-DKK">136023</fsa:ProfitLoss>
+  <fsa:ProfitLoss contextRef="D5" decimals="0" unitRef="U-DKK">225689</fsa:ProfitLoss>
+  <fsa:LandAndBuildings contextRef="I0" decimals="0" unitRef="U-DKK">229400</fsa:LandAndBuildings>
+  <fsa:LandAndBuildings contextRef="I1" decimals="0" unitRef="U-DKK"> 229400</fsa:LandAndBuildings>
+  <fsa:PropertyPlantAndEquipment contextRef="I0" decimals="0" unitRef="U-DKK">229400</fsa:PropertyPlantAndEquipment>
+  <fsa:PropertyPlantAndEquipment contextRef="I1" decimals="0" unitRef="U-DKK"> 229400</fsa:PropertyPlantAndEquipment>
+  <fsa:CurrentAssets contextRef="I0" decimals="0" unitRef="U-DKK">180695</fsa:CurrentAssets>
+  <fsa:CurrentAssets contextRef="I1" decimals="0" unitRef="U-DKK"> 44673</fsa:CurrentAssets>
+  <fsa:Assets contextRef="I0" decimals="0" unitRef="U-DKK">551665</fsa:Assets>
+  <fsa:Assets contextRef="I1" decimals="0" unitRef="U-DKK"> 415643</fsa:Assets>
+  <fsa:LongtermInvestmentsInAssociates contextRef="I0" decimals="0" unitRef="U-DKK">141570</fsa:LongtermInvestmentsInAssociates>
+  <fsa:LongtermInvestmentsInAssociates contextRef="I1" decimals="0" unitRef="U-DKK"> 141570</fsa:LongtermInvestmentsInAssociates>
+  <fsa:LongtermInvestmentsAndReceivables contextRef="I0" decimals="0" unitRef="U-DKK">141570</fsa:LongtermInvestmentsAndReceivables>
+  <fsa:LongtermInvestmentsAndReceivables contextRef="I1" decimals="0" unitRef="U-DKK"> 141570</fsa:LongtermInvestmentsAndReceivables>
+  <fsa:NoncurrentAssets contextRef="I0" decimals="0" unitRef="U-DKK">370970</fsa:NoncurrentAssets>
+  <fsa:NoncurrentAssets contextRef="I1" decimals="0" unitRef="U-DKK"> 370970</fsa:NoncurrentAssets>
+  <fsa:ShorttermTaxReceivables contextRef="I0" decimals="0" unitRef="U-DKK">1756</fsa:ShorttermTaxReceivables>
+  <fsa:ShorttermTaxReceivables contextRef="I1" decimals="0" unitRef="U-DKK"> 20570</fsa:ShorttermTaxReceivables>
+  <fsa:ShorttermReceivables contextRef="I0" decimals="0" unitRef="U-DKK">1756</fsa:ShorttermReceivables>
+  <fsa:ShorttermReceivables contextRef="I1" decimals="0" unitRef="U-DKK"> 20570</fsa:ShorttermReceivables>
+  <fsa:CashAndCashEquivalents contextRef="I0" decimals="0" unitRef="U-DKK">178939</fsa:CashAndCashEquivalents>
+  <fsa:CashAndCashEquivalents contextRef="I1" decimals="0" unitRef="U-DKK"> 24103</fsa:CashAndCashEquivalents>
+  <fsa:ContributedCapital contextRef="I0" decimals="0" unitRef="U-DKK">80000</fsa:ContributedCapital>
+  <fsa:ContributedCapital contextRef="I1" decimals="0" unitRef="U-DKK"> 80000</fsa:ContributedCapital>
+  <fsa:PaidContributedCapital contextRef="I0" decimals="0" unitRef="U-DKK">80000</fsa:PaidContributedCapital>
+  <fsa:PaidContributedCapital contextRef="I1" decimals="0" unitRef="U-DKK"> 80000</fsa:PaidContributedCapital>
+  <fsa:LiabilitiesAndEquity contextRef="I0" decimals="0" unitRef="U-DKK">551665</fsa:LiabilitiesAndEquity>
+  <fsa:LiabilitiesAndEquity contextRef="I1" decimals="0" unitRef="U-DKK"> 415643</fsa:LiabilitiesAndEquity>
+  <fsa:Equity contextRef="I0" decimals="0" unitRef="U-DKK">379519</fsa:Equity>
+  <fsa:Equity contextRef="I1" decimals="0" unitRef="U-DKK"> 243496</fsa:Equity>
+  <fsa:RetainedEarnings contextRef="I0" decimals="0" unitRef="U-DKK">299519</fsa:RetainedEarnings>
+  <fsa:RetainedEarnings contextRef="I1" decimals="0" unitRef="U-DKK"> 163496</fsa:RetainedEarnings>
+  <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I0" decimals="0" unitRef="U-DKK">172146</fsa:ShorttermLiabilitiesOtherThanProvisions>
+  <fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="I1" decimals="0" unitRef="U-DKK"> 172147</fsa:ShorttermLiabilitiesOtherThanProvisions>
+  <fsa:LiabilitiesOtherThanProvisions contextRef="I0" decimals="0" unitRef="U-DKK">172146</fsa:LiabilitiesOtherThanProvisions>
+  <fsa:LiabilitiesOtherThanProvisions contextRef="I1" decimals="0" unitRef="U-DKK"> 172147</fsa:LiabilitiesOtherThanProvisions>
+  <fsa:DisclosureOfSignificantEventsOccurringAfterEndOfReportingPeriod contextRef="D0" xml:lang="da">Efter regnskabsårets udløb er alle direkte og indirekte ejede kapitalandele i udenlandske selskaber solgt med fortjeneste. I forlængelse heraf er SiTREA Holding ApS fusioneret med SiTREA Hamburg ApS med sidstnævnte som det fortsættende selskab, og Lestin ApS har modtaget et udbytte svarende til størstedelen af andelen af salgsprovenuet fra de udenlandske selskaber.  </fsa:DisclosureOfSignificantEventsOccurringAfterEndOfReportingPeriod>
+  <fsa:Equity contextRef="I2" decimals="0" unitRef="U-DKK">80000</fsa:Equity>
+  <fsa:Equity contextRef="I3" decimals="0" unitRef="U-DKK">163496</fsa:Equity>
+  <fsa:ProfitLoss contextRef="D6" decimals="0" unitRef="U-DKK">0</fsa:ProfitLoss>
+  <fsa:ProfitLoss contextRef="D7" decimals="0" unitRef="U-DKK">136023</fsa:ProfitLoss>
+  <fsa:Equity contextRef="I4" decimals="0" unitRef="U-DKK">80000</fsa:Equity>
+  <fsa:Equity contextRef="I5" decimals="0" unitRef="U-DKK">299519</fsa:Equity>
+  <fsa:InvestmentsGross contextRef="I6" decimals="0" unitRef="U-DKK">141570</fsa:InvestmentsGross>
+  <fsa:InvestmentsGross contextRef="I7" decimals="0" unitRef="U-DKK"> 141570</fsa:InvestmentsGross>
+  <fsa:InvestmentsGross contextRef="I8" decimals="0" unitRef="U-DKK">141570 </fsa:InvestmentsGross>
+  <fsa:InvestmentsGross contextRef="I9" decimals="0" unitRef="U-DKK"> 141570</fsa:InvestmentsGross>
+  <fsa:RelatedEntityName contextRef="D8">Sitrea Holding ApS</fsa:RelatedEntityName>
+  <fsa:RelatedEntityRegisteredOffice contextRef="D8">Aarhus</fsa:RelatedEntityRegisteredOffice>
+  <fsa:ShareHeldByEntityOrConsolidatedEnterprisesInRelatedEntity contextRef="I10" decimals="0" unitRef="U-pure">20</fsa:ShareHeldByEntityOrConsolidatedEnterprisesInRelatedEntity>
+  <fsa:RelatedEntityName contextRef="D9">Sitrea Hamburg ApS</fsa:RelatedEntityName>
+  <fsa:RelatedEntityRegisteredOffice contextRef="D9">Aarhus</fsa:RelatedEntityRegisteredOffice>
+  <fsa:ShareHeldByEntityOrConsolidatedEnterprisesInRelatedEntity contextRef="I11" decimals="0" unitRef="U-pure">1.2</fsa:ShareHeldByEntityOrConsolidatedEnterprisesInRelatedEntity>
+  <fsa:RelatedEntityName contextRef="D10">Sitrea Hamburg II GmbH</fsa:RelatedEntityName>
+  <fsa:RelatedEntityRegisteredOffice contextRef="D10">Hamborg</fsa:RelatedEntityRegisteredOffice>
+  <fsa:ShareHeldByEntityOrConsolidatedEnterprisesInRelatedEntity contextRef="I12" decimals="0" unitRef="U-pure">1.2</fsa:ShareHeldByEntityOrConsolidatedEnterprisesInRelatedEntity>
+  <fsa:PropertyPlantAndEquipmentGross contextRef="I13" decimals="0" unitRef="U-DKK">229400</fsa:PropertyPlantAndEquipmentGross>
+  <fsa:PropertyPlantAndEquipmentGross contextRef="I14" decimals="0" unitRef="U-DKK">229400</fsa:PropertyPlantAndEquipmentGross>
+  <fsa:PropertyPlantAndEquipment contextRef="I14" decimals="0" unitRef="U-DKK">229400</fsa:PropertyPlantAndEquipment>
+  <fsa:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters contextRef="D0" xml:lang="da">Selskabets formål er at eje kapitalandele i andre virksomheder samt anden, efter direktionens vurdering, hermed beslægtet virksomhed.Selskabet har ikke haft selvstændig aktivitet i regnskabsåret.Selskabet har ikke været væsentligt påvirket af Covid-19-pandemien og forventes heller ikke at blive det.  </fsa:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters>
+  <fsa:CurrentTaxExpense contextRef="D0" decimals="0" unitRef="U-DKK">0</fsa:CurrentTaxExpense>
+  <fsa:CurrentTaxExpense contextRef="D3" decimals="0" unitRef="U-DKK"> 21472</fsa:CurrentTaxExpense>
+  <fsa:TaxExpenseOnOrdinaryActivities contextRef="D0" decimals="0" unitRef="U-DKK">0</fsa:TaxExpenseOnOrdinaryActivities>
+  <fsa:TaxExpenseOnOrdinaryActivities contextRef="D3" decimals="0" unitRef="U-DKK"> 21472</fsa:TaxExpenseOnOrdinaryActivities>
+</xbrl>

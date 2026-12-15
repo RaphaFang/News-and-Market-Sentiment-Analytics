@@ -1,0 +1,479 @@
+<xbrl xmlns="http://www.xbrl.org/2003/instance" xmlns:g="http://xbrl.dcca.dk/sob" xmlns:b="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature" xmlns:f="http://xbrl.dcca.dk/arr" xmlns:d="http://xbrl.dcca.dk/cmn" xmlns:e="http://xbrl.dcca.dk/fsa" xmlns:c="http://xbrl.dcca.dk/gsd" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature http://archprod.service.eogs.dk/taxonomy/20231001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20231001.xsd">
+  <link:schemaRef xlink:type="simple" xlink:href="http://archprod.service.eogs.dk/taxonomy/20231001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20231001.xsd" />
+  <c:InformationOnTypeOfSubmittedReport contextRef="c1">Årsrapport</c:InformationOnTypeOfSubmittedReport>
+  <c:IdentificationNumberCvrOfSubmittingEnterprise contextRef="c1">32285201</c:IdentificationNumberCvrOfSubmittingEnterprise>
+  <c:NameOfSubmittingEnterprise contextRef="c1">Martinsen, Statsautoriseret Revisionspartnerselskab</c:NameOfSubmittingEnterprise>
+  <c:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="c1">Banegårdsgade, 2</c:AddressOfSubmittingEnterpriseStreetAndNumber>
+  <c:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="c1">8300, Odder</c:AddressOfSubmittingEnterprisePostcodeAndTown>
+  <c:PrecedingReportingPeriodStartDate contextRef="c1">2023-01-01</c:PrecedingReportingPeriodStartDate>
+  <c:PredingReportingPeriodEndDate contextRef="c1">2023-12-31</c:PredingReportingPeriodEndDate>
+  <c:ReportingPeriodStartDate contextRef="c1">2024-01-01</c:ReportingPeriodStartDate>
+  <c:ReportingPeriodEndDate contextRef="c1">2024-12-31</c:ReportingPeriodEndDate>
+  <c:IdentificationNumberCvrOfReportingEntity contextRef="c1">40175288</c:IdentificationNumberCvrOfReportingEntity>
+  <c:NameOfReportingEntity contextRef="c1">TJDK Holding ApS</c:NameOfReportingEntity>
+  <c:AddressOfReportingEntityStreetName contextRef="c1">Valnøddevænget</c:AddressOfReportingEntityStreetName>
+  <c:AddressOfReportingEntityStreetBuildingIdentifier contextRef="c1">18</c:AddressOfReportingEntityStreetBuildingIdentifier>
+  <c:AddressOfReportingEntityPostCodeIdentifier contextRef="c1">8300</c:AddressOfReportingEntityPostCodeIdentifier>
+  <c:AddressOfReportingEntityDistrictName contextRef="c1">Odder</c:AddressOfReportingEntityDistrictName>
+  <c:DateOfFoundationOfReportingEntity contextRef="c1">2018-12-29</c:DateOfFoundationOfReportingEntity>
+  <c:RegisteredOfficeOfReportingEntity contextRef="c1">Odder</c:RegisteredOfficeOfReportingEntity>
+  <d:NameOfAuditFirm contextRef="c37">Martinsen, Statsautoriseret Revisionspartnerselskab</d:NameOfAuditFirm>
+  <d:IdentificationNumberCvrOfAuditFirm contextRef="c37">32285201</d:IdentificationNumberCvrOfAuditFirm>
+  <d:NameAndSurnameOfAuditor contextRef="c37">Erling Kirk Brødbæk</d:NameAndSurnameOfAuditor>
+  <d:DescriptionOfAuditor contextRef="c37">statsautoriseret revisor</d:DescriptionOfAuditor>
+  <d:IdentificationNumberOfAuditor contextRef="c37">mne11645</d:IdentificationNumberOfAuditor>
+  <c:AddressOfAuditorStreetName contextRef="c37">Banegårdsgade</c:AddressOfAuditorStreetName>
+  <c:AddressOfAuditorStreetBuildingIdentifier contextRef="c37">2</c:AddressOfAuditorStreetBuildingIdentifier>
+  <c:AddressOfAuditorPostCodeIdentifier contextRef="c37">8300</c:AddressOfAuditorPostCodeIdentifier>
+  <c:AddressOfAuditorDistrictName contextRef="c37">Odder</c:AddressOfAuditorDistrictName>
+  <c:AddressOfAuditorCountry contextRef="c37">Danmark</c:AddressOfAuditorCountry>
+  <c:TelephoneNumberOfAuditor contextRef="c37">86 55 16 00</c:TelephoneNumberOfAuditor>
+  <c:DateOfGeneralMeeting contextRef="c1">2025-05-28</c:DateOfGeneralMeeting>
+  <c:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="c1">Thomas Callesen Jensen</c:NameAndSurnameOfChairmanOfGeneralMeeting>
+  <e:ClassOfReportingEntity contextRef="c1">Regnskabsklasse B</e:ClassOfReportingEntity>
+  <d:TypeOfAuditorAssistance contextRef="c1">Andre erklæringer uden sikkerhed</d:TypeOfAuditorAssistance>
+  <c:ToolForPreparingTheXBRLInstanceDocument contextRef="c1">CaseWare fra Revisorgruppen Danmark</c:ToolForPreparingTheXBRLInstanceDocument>
+  <f:AddresseeOfAuditorsReportOnOtherReport contextRef="c1">kapitalejeren</f:AddresseeOfAuditorsReportOnOtherReport>
+  <f:SignatureOfAuditorsPlace contextRef="c1">Odder</f:SignatureOfAuditorsPlace>
+  <f:SignatureOfAuditorsDate contextRef="c1">2025-05-26</f:SignatureOfAuditorsDate>
+  <g:PlaceOfSignatureOfStatement contextRef="c1">Odder</g:PlaceOfSignatureOfStatement>
+  <g:DateOfApprovalOfAnnualReport contextRef="c1">2025-05-26</g:DateOfApprovalOfAnnualReport>
+  <e:GrossProfitLoss contextRef="c1" unitRef="u5" decimals="0">-8250</e:GrossProfitLoss>
+  <e:GrossProfitLoss contextRef="c2" unitRef="u5" decimals="0">-8075</e:GrossProfitLoss>
+  <e:ProfitLossFromOrdinaryOperatingActivities contextRef="c1" unitRef="u5" decimals="0">-8250</e:ProfitLossFromOrdinaryOperatingActivities>
+  <e:ProfitLossFromOrdinaryOperatingActivities contextRef="c2" unitRef="u5" decimals="0">-8075</e:ProfitLossFromOrdinaryOperatingActivities>
+  <e:IncomeFromInvestmentsInParticipatingInterests contextRef="c1" unitRef="u5" decimals="0">160000</e:IncomeFromInvestmentsInParticipatingInterests>
+  <e:IncomeFromInvestmentsInParticipatingInterests contextRef="c2" unitRef="u5" decimals="0">110000</e:IncomeFromInvestmentsInParticipatingInterests>
+  <e:OtherFinanceExpenses contextRef="c1" unitRef="u5" decimals="0">10333</e:OtherFinanceExpenses>
+  <e:OtherFinanceExpenses contextRef="c2" unitRef="u5" decimals="0">11321</e:OtherFinanceExpenses>
+  <e:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c1" unitRef="u5" decimals="0">141417</e:ProfitLossFromOrdinaryActivitiesBeforeTax>
+  <e:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="c2" unitRef="u5" decimals="0">90604</e:ProfitLossFromOrdinaryActivitiesBeforeTax>
+  <e:ProfitLoss contextRef="c1" unitRef="u5" decimals="0">141417</e:ProfitLoss>
+  <e:ProfitLoss contextRef="c2" unitRef="u5" decimals="0">90604</e:ProfitLoss>
+  <e:ProposedDividendRecognisedInEquity contextRef="c4" unitRef="u5" decimals="0">150000</e:ProposedDividendRecognisedInEquity>
+  <e:ProposedDividendRecognisedInEquity contextRef="c3" unitRef="u5" decimals="0">100000</e:ProposedDividendRecognisedInEquity>
+  <e:TransferredToFromRetainedEarnings contextRef="c1" unitRef="u5" decimals="0">-8583</e:TransferredToFromRetainedEarnings>
+  <e:TransferredToFromRetainedEarnings contextRef="c2" unitRef="u5" decimals="0">-9396</e:TransferredToFromRetainedEarnings>
+  <e:LongtermParticipatingInterests contextRef="c4" unitRef="u5" decimals="0">633400</e:LongtermParticipatingInterests>
+  <e:LongtermParticipatingInterests contextRef="c3" unitRef="u5" decimals="0">633400</e:LongtermParticipatingInterests>
+  <e:LongtermInvestmentsAndReceivables contextRef="c4" unitRef="u5" decimals="0">633400</e:LongtermInvestmentsAndReceivables>
+  <e:LongtermInvestmentsAndReceivables contextRef="c3" unitRef="u5" decimals="0">633400</e:LongtermInvestmentsAndReceivables>
+  <e:NoncurrentAssets contextRef="c4" unitRef="u5" decimals="0">633400</e:NoncurrentAssets>
+  <e:NoncurrentAssets contextRef="c3" unitRef="u5" decimals="0">633400</e:NoncurrentAssets>
+  <e:CashAndCashEquivalents contextRef="c4" unitRef="u5" decimals="0">412</e:CashAndCashEquivalents>
+  <e:CashAndCashEquivalents contextRef="c3" unitRef="u5" decimals="0">3</e:CashAndCashEquivalents>
+  <e:CurrentAssets contextRef="c4" unitRef="u5" decimals="0">412</e:CurrentAssets>
+  <e:CurrentAssets contextRef="c3" unitRef="u5" decimals="0">3</e:CurrentAssets>
+  <e:Assets contextRef="c4" unitRef="u5" decimals="0">633812</e:Assets>
+  <e:Assets contextRef="c3" unitRef="u5" decimals="0">633403</e:Assets>
+  <e:RecognisedButNotOwnedAssets contextRef="c1" unitRef="u5" decimals="0">0</e:RecognisedButNotOwnedAssets>
+  <e:ContributedCapital contextRef="c4" unitRef="u5" decimals="0">50000</e:ContributedCapital>
+  <e:ContributedCapital contextRef="c3" unitRef="u5" decimals="0">50000</e:ContributedCapital>
+  <e:RetainedEarnings contextRef="c4" unitRef="u5" decimals="0">85534</e:RetainedEarnings>
+  <e:RetainedEarnings contextRef="c3" unitRef="u5" decimals="0">94117</e:RetainedEarnings>
+  <e:ProposedDividendRecognisedInEquity contextRef="c4" unitRef="u5" decimals="0">150000</e:ProposedDividendRecognisedInEquity>
+  <e:ProposedDividendRecognisedInEquity contextRef="c3" unitRef="u5" decimals="0">100000</e:ProposedDividendRecognisedInEquity>
+  <e:Equity contextRef="c4" unitRef="u5" decimals="0">285534</e:Equity>
+  <e:Equity contextRef="c3" unitRef="u5" decimals="0">244117</e:Equity>
+  <e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsLongterm contextRef="c4" unitRef="u5" decimals="0">283853</e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsLongterm>
+  <e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsLongterm contextRef="c3" unitRef="u5" decimals="0">373765</e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsLongterm>
+  <e:LongtermLiabilitiesOtherThanProvisions contextRef="c4" unitRef="u5" decimals="0">283853</e:LongtermLiabilitiesOtherThanProvisions>
+  <e:LongtermLiabilitiesOtherThanProvisions contextRef="c3" unitRef="u5" decimals="0">373765</e:LongtermLiabilitiesOtherThanProvisions>
+  <e:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions contextRef="c4" unitRef="u5" decimals="0">50000</e:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions>
+  <e:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions contextRef="c3" unitRef="u5" decimals="0">0</e:ShorttermPartOfLongtermLiabilitiesOtherThanProvisions>
+  <e:ShorttermTradePayables contextRef="c4" unitRef="u5" decimals="0">6000</e:ShorttermTradePayables>
+  <e:ShorttermTradePayables contextRef="c3" unitRef="u5" decimals="0">6000</e:ShorttermTradePayables>
+  <e:ShorttermPayablesToShareholdersAndManagement contextRef="c4" unitRef="u5" decimals="0">0</e:ShorttermPayablesToShareholdersAndManagement>
+  <e:ShorttermPayablesToShareholdersAndManagement contextRef="c3" unitRef="u5" decimals="0">1341</e:ShorttermPayablesToShareholdersAndManagement>
+  <e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="c4" unitRef="u5" decimals="0">8425</e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+  <e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm contextRef="c3" unitRef="u5" decimals="0">8180</e:OtherPayablesIncludingTaxPayablesLiabilitiesOtherThanProvisionsShortterm>
+  <e:ShorttermLiabilitiesOtherThanProvisions contextRef="c4" unitRef="u5" decimals="0">64425</e:ShorttermLiabilitiesOtherThanProvisions>
+  <e:ShorttermLiabilitiesOtherThanProvisions contextRef="c3" unitRef="u5" decimals="0">15521</e:ShorttermLiabilitiesOtherThanProvisions>
+  <e:LiabilitiesOtherThanProvisions contextRef="c4" unitRef="u5" decimals="0">348278</e:LiabilitiesOtherThanProvisions>
+  <e:LiabilitiesOtherThanProvisions contextRef="c3" unitRef="u5" decimals="0">389286</e:LiabilitiesOtherThanProvisions>
+  <e:LiabilitiesAndEquity contextRef="c4" unitRef="u5" decimals="0">633812</e:LiabilitiesAndEquity>
+  <e:LiabilitiesAndEquity contextRef="c3" unitRef="u5" decimals="0">633403</e:LiabilitiesAndEquity>
+  <e:LongtermLiabilitiesOtherThanProvisionsDueInOneYear contextRef="c279" unitRef="u5" decimals="0">50000</e:LongtermLiabilitiesOtherThanProvisionsDueInOneYear>
+  <e:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore contextRef="c279" unitRef="u5" decimals="0">0</e:LongtermLiabilitiesOtherThanProvisionsDueAfterFiveYearsAndMore>
+  <e:Equity contextRef="c119" unitRef="u5" decimals="0">50000</e:Equity>
+  <e:Equity contextRef="c478" unitRef="u5" decimals="0">50000</e:Equity>
+  <e:Equity contextRef="c121" unitRef="u5" decimals="0">50000</e:Equity>
+  <e:Equity contextRef="c480" unitRef="u5" decimals="0">50000</e:Equity>
+  <e:Equity contextRef="c137" unitRef="u5" decimals="0">94117</e:Equity>
+  <e:Equity contextRef="c498" unitRef="u5" decimals="0">103513</e:Equity>
+  <e:ProfitLoss contextRef="c138" unitRef="u5" decimals="0">-8583</e:ProfitLoss>
+  <e:ProfitLoss contextRef="c499" unitRef="u5" decimals="0">-9396</e:ProfitLoss>
+  <e:Equity contextRef="c139" unitRef="u5" decimals="0">85534</e:Equity>
+  <e:Equity contextRef="c500" unitRef="u5" decimals="0">94117</e:Equity>
+  <e:Equity contextRef="c140" unitRef="u5" decimals="0">100000</e:Equity>
+  <e:Equity contextRef="c501" unitRef="u5" decimals="0">80000</e:Equity>
+  <e:DividendPaid contextRef="c141" unitRef="u5" decimals="0">100000</e:DividendPaid>
+  <e:DividendPaid contextRef="c502" unitRef="u5" decimals="0">80000</e:DividendPaid>
+  <e:Dividend contextRef="c141" unitRef="u5" decimals="0">150000</e:Dividend>
+  <e:Dividend contextRef="c502" unitRef="u5" decimals="0">100000</e:Dividend>
+  <e:Equity contextRef="c142" unitRef="u5" decimals="0">150000</e:Equity>
+  <e:Equity contextRef="c503" unitRef="u5" decimals="0">100000</e:Equity>
+  <g:IdentificationOfApprovedAnnualReport contextRef="c1" xml:lang="da">Direktionen har dags dato aflagt årsrapporten for 2024 for TJDK Holding ApS.
+</g:IdentificationOfApprovedAnnualReport>
+  <g:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="c1" xml:lang="da">Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven.
+</g:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement>
+  <g:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="c1" xml:lang="da">Jeg anser den valgte regnskabspraksis for hensigtsmæssig, og efter min opfattelse giver årsregnskabet et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2024 samt af resultatet af selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2024.
+</g:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults>
+  <g:ConfirmationThatFinancialStatementsAreExemptedFromAuditing contextRef="c1" xml:lang="da">Direktionen anser betingelserne for at undlade revision af årsregnskabet for 2024 for opfyldt.
+</g:ConfirmationThatFinancialStatementsAreExemptedFromAuditing>
+  <g:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="c1" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.
+</g:RecommendationForApprovalOfAnnualReportByGeneralMeeting>
+  <d:NameAndSurnameOfMemberOfExecutiveBoard contextRef="c29">Thomas Callesen Jensen</d:NameAndSurnameOfMemberOfExecutiveBoard>
+  <d:TitleOfMemberOfExecutiveBoard contextRef="c29">
+  </d:TitleOfMemberOfExecutiveBoard>
+  <f:DescriptionOfOtherEngagement contextRef="c1" xml:lang="da">Vi har opstillet årsregnskabet for TJDK Holding ApS for regnskabsåret 1. januar - 31. december 2024 på grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.
+
+Årsregnskabet omfatter resultatopgørelse, balance, egenkapitalopgørelse, noter og anvendt regnskabspraksis.
+
+Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysninger.
+
+Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregnskabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorloven og International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers etiske adfærd (IESBA Code), herunder principper om integritet, objektivitet, professionel kompetence og fornøden omhu.
+
+Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillingen af årsregnskabet, er Deres ansvar.
+
+Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om, hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+</f:DescriptionOfOtherEngagement>
+  <e:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters contextRef="c1" xml:lang="da">1.
+Virksomhedens væsentligste aktiviteter
+
+Selskabets aktivitet har i lighed med tidligere år bestået af at eje kapitalandele i andre selskaber.
+
+
+
+
+</e:DisclosureOfMainActivitiesAndAccountingAndFinancialMatters>
+  <e:DisclosureOfContingentLiabilities contextRef="c1" xml:lang="da">3. Eventualposter
+Eventualaktiver
+Selskabet har et ikke indregnet skatteaktiv på 20 t.kr. 
+
+</e:DisclosureOfContingentLiabilities>
+  <e:InformationOnReportingClassOfEntity contextRef="c1" xml:lang="da">Årsrapporten for TJDK Holding ApS er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for en klasse B-virksomhed. Herudover har virksomheden valgt at følge enkelte regler for klasse C-virksomheder.
+
+Årsrapporten er aflagt efter samme regnskabspraksis som sidste år og aflægges i danske kroner.
+</e:InformationOnReportingClassOfEntity>
+  <e:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="c1" xml:lang="da">Generelt om indregning og måling
+I resultatopgørelsen indregnes indtægter i takt med, at de indtjenes. Herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser. I resultatopgørelsen indregnes ligeledes alle omkostninger, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen.
+
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt.
+
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet nedenfor for hver enkelt regnskabspost.
+
+Ved indregning og måling tages hensyn til forudsigelige tab og risici, der fremkommer inden årsrapporten aflægges, og som vedrører forhold, der eksisterede på balancedagen.
+</e:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="c1" xml:lang="da">Bruttotab
+Bruttotab indeholder eksterne omkostninger.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="c1" xml:lang="da">Andre eksterne omkostninger omfatter omkostninger til administration.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="c1" xml:lang="da">Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates contextRef="c1" xml:lang="da">Indtægter af kapitalinteresse
+Udbytte fra kapitalinteresse indtægtsføres i det regnskabsår, hvor udbyttet deklareres.
+
+Overstiger det modtagne udbytte den forholdsmæssige andel af årets resultat anses dette som indikation på værdiforringelse, der medfører krav om at udarbejde nedskrivningstest.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeAndExpensesFromInvestmentsInGroupEnterprisesAndAssociates>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="c1" xml:lang="da">Skat af årets resultat
+Årets skat, der består af årets aktuelle selskabsskat og ændring i udskudt skat, indregnes i resultatopgørelsen med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der kan henføres til posteringer direkte i egenkapitalen. 
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates contextRef="c1" xml:lang="da">Kapitalinteresse
+Kapitalinteresse indregnes og måles til kostpris. Er genindvindingsværdien lavere end kostprisen, nedskrives til denne lavere værdi.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisForInvestmentsInSubsidiariesAndAssociates>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="c1" xml:lang="da">Likvide beholdninger
+Likvide beholdninger omfatter indeståender i pengeinstitutter.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity contextRef="c1" xml:lang="da">Egenkapital</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity>
+  <e:DescriptionOfMethodsOfDividends contextRef="c1" xml:lang="da">Udbytte
+Udbytte, som forventes udbetalt for året, vises som en særskilt post under egenkapitalen.
+</e:DescriptionOfMethodsOfDividends>
+  <e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="c1" xml:lang="da">Gældsforpligtelser
+Øvrige gældsforpligtelser, som omfatter gæld til leverandører, tilknyttede virksomheder samt anden gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+</e:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions>
+  <!--Aktuelle periode enkelt selskab-->
+  <context id="c1">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2024-01-01</startDate>
+      <endDate>2024-12-31</endDate>
+    </period>
+  </context>
+  <!--Forrige periode enkelt selskab-->
+  <context id="c2">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2023-01-01</startDate>
+      <endDate>2023-12-31</endDate>
+    </period>
+  </context>
+  <!--Slutdato forrige periode enkelt selskab-->
+  <context id="c3">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-12-31</instant>
+    </period>
+  </context>
+  <!--Slutdato aktuelle periode enkelt selskab-->
+  <context id="c4">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-12-31</instant>
+    </period>
+  </context>
+  <!--CEO1-->
+  <context id="c29">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2024-01-01</startDate>
+      <endDate>2024-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="d:IdentificationOfMemberOfExecutiveBoardDimension">
+        <d:memberOfBoardIdentifier>1</d:memberOfBoardIdentifier>
+      </xbrldi:typedMember>
+    </scenario>
+  </context>
+  <!--REVISOR1-->
+  <context id="c37">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2024-01-01</startDate>
+      <endDate>2024-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:typedMember dimension="d:IdentificationOfAuditorDimension">
+        <d:auditorIdentifier>1</d:auditorIdentifier>
+      </xbrldi:typedMember>
+    </scenario>
+  </context>
+  <!--Virksomhedskapital aktuel primo-->
+  <context id="c119">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Virksomhedskapital aktuel ultimo-->
+  <context id="c121">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Overfort res aktuel primo-->
+  <context id="c137">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Overfort res aktuel i aaret-->
+  <context id="c138">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2024-01-01</startDate>
+      <endDate>2024-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Overfort res aktuel ultimo-->
+  <context id="c139">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Udbytte aktuel primo-->
+  <context id="c140">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Udbytte aktuel i aaret-->
+  <context id="c141">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2024-01-01</startDate>
+      <endDate>2024-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Udbytte aktuel ultimo-->
+  <context id="c142">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Anden gald aktuel ultimo-->
+  <context id="c279">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2024-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfLongTermLiabilitiesDimension">e:OtherLongtermPayablesMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Virksomhedskapital forrige EKprimo-->
+  <context id="c478">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Virksomhedskapital forrige EKultimo-->
+  <context id="c480">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ContributedCapitalMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Overfort res forrige EKprimo-->
+  <context id="c498">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Overfort res forrige EKi aaret-->
+  <context id="c499">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2023-01-01</startDate>
+      <endDate>2023-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Overfort res forrige EKultimo-->
+  <context id="c500">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:RetainedEarningsMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Udbytte forrige EKprimo-->
+  <context id="c501">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-01-01</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Udbytte forrige EKi aaret-->
+  <context id="c502">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <startDate>2023-01-01</startDate>
+      <endDate>2023-12-31</endDate>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--Udbytte forrige EKultimo-->
+  <context id="c503">
+    <entity>
+      <identifier scheme="http://www.dcca.dk/cvr">40175288</identifier>
+    </entity>
+    <period>
+      <instant>2023-12-31</instant>
+    </period>
+    <scenario>
+      <xbrldi:explicitMember dimension="e:ClassesOfEquityDimension">e:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember>
+    </scenario>
+  </context>
+  <!--DKK enere-->
+  <unit id="u5">
+    <measure>iso4217:DKK</measure>
+  </unit>
+</xbrl>

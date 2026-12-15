@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Created by Årsafslutning fra Wolters Kluwer 2022.4-->
+<xbrli:xbrl xmlns:arr="http://xbrl.dcca.dk/arr" xmlns:cmn="http://xbrl.dcca.dk/cmn" xmlns:dst="http://xbrl.dcca.dk/dst" xmlns:entry="http://xbrl.dcca.dk/entryBalanceSheetAccountFormIncomeStatementByNature" xmlns:esg="http://xbrl.dcca.dk/esg" xmlns:fsa="http://xbrl.dcca.dk/fsa" xmlns:gsd="http://xbrl.dcca.dk/gsd" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2010-04-20" xmlns:ixt3="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:mrv="http://xbrl.dcca.dk/mrv" xmlns:sob="http://xbrl.dcca.dk/sob" xmlns:tar="http://xbrl.dcca.dk/tar" xmlns:tax="http://xbrl.dcca.dk/tax" xmlns:tch="http://xbrl.dcca.dk/tch" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xlink="http://www.w3.org/1999/xlink"><link:schemaRef xlink:type="simple" xlink:href="http://archprod.service.eogs.dk/taxonomy/20221001/entryDanishGAAPBalanceSheetAccountFormIncomeStatementByNatureIncludingManagementsReviewStatisticsAndTax20221001.xsd"/><xbrli:context id="ID_0"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="ID_3"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension"><cmn:memberOfBoardIdentifier>2</cmn:memberOfBoardIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_4"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension"><cmn:memberOfBoardIdentifier>3</cmn:memberOfBoardIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_5"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfSupervisoryBoardDimension"><cmn:memberOfBoardIdentifier>4</cmn:memberOfBoardIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_2"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfMemberOfExecutiveBoardDimension"><cmn:memberOfBoardIdentifier>2</cmn:memberOfBoardIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_1"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:typedMember dimension="cmn:IdentificationOfAuditorDimension"><cmn:auditorIdentifier>RevPers1</cmn:auditorIdentifier></xbrldi:typedMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_11"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_10"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_9"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2023-01-01</xbrli:startDate><xbrli:endDate>2023-12-31</xbrli:endDate></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_8"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:startDate>2022-01-01</xbrli:startDate><xbrli:endDate>2022-12-31</xbrli:endDate></xbrli:period></xbrli:context><xbrli:context id="ID_6"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2023-12-31</xbrli:instant></xbrli:period></xbrli:context><xbrli:context id="ID_12"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2023-01-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ContributedCapitalMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_14"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2023-01-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:ProposedDividendRecognisedInEquityMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_13"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2023-01-01</xbrli:instant></xbrli:period><xbrli:scenario><xbrldi:explicitMember dimension="fsa:ClassesOfEquityDimension">fsa:RetainedEarningsMember</xbrldi:explicitMember></xbrli:scenario></xbrli:context><xbrli:context id="ID_7"><xbrli:entity><xbrli:identifier scheme="http://www.dcca.dk/cvr">56768718</xbrli:identifier></xbrli:entity><xbrli:period><xbrli:instant>2022-12-31</xbrli:instant></xbrli:period></xbrli:context><xbrli:unit id="percent"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit><xbrli:unit id="decimal"><xbrli:measure>xbrli:pure</xbrli:measure></xbrli:unit><xbrli:unit id="DKK"><xbrli:measure>iso4217:DKK</xbrli:measure></xbrli:unit><xbrli:unit id="Share"><xbrli:measure>xbrli:shares</xbrli:measure></xbrli:unit><arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements contextRef="ID_0" xml:lang="da">Til kapitalejerne i A. C. ØRSSLEFF CHARTERING A/S
+ </arr:AddresseeOfAuditorsReportOnAuditedFinancialStatements><arr:DescriptionOfQualificationsOfAuditedFinancialStatements contextRef="ID_0" xml:lang="da">Grundlag for konklusion
+Vi har udført vores revision i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark. Vores ansvar ifølge disse standarder og krav er nærmere beskrevet i revisionspåtegningens afsnit "Revisors ansvar for revisionen af årsregnskabet". Vi er uafhængige af selskabet i overensstemmelse med International Ethics Standards Board for Accountants' internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere etiske krav, der er gældende i Danmark, ligesom vi har opfyldt vores øvrige etiske forpligtelser i henhold til disse krav og IESBA Code. Det er vores opfattelse, at det opnåede revisionsbevis er tilstrækkeligt og egnet som grundlag for vores konklusion.
+ </arr:DescriptionOfQualificationsOfAuditedFinancialStatements><arr:OpinionOnAuditedFinancialStatements contextRef="ID_0" xml:lang="da">Konklusion
+Vi har revideret årsregnskabet for A. C. ØRSSLEFF CHARTERING A/S for regnskabsåret 01-01-2023 - 31-12-2023, der omfatter anvendt regnskabspraksis, resultatopgørelse, balance, egenkapitalopgørelse og noter. Årsregnskabet udarbejdes efter årsregnskabsloven.
+ 
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31-12-2023, samt af resultatet af selskabets aktiviteter for regnskabsåret 01-01-2023 - 31-12-2023 i overensstemmelse med årsregnskabsloven. 
+ </arr:OpinionOnAuditedFinancialStatements><arr:SignatureOfAuditorsDate contextRef="ID_0" xml:lang="da">2024-01-22</arr:SignatureOfAuditorsDate><arr:SignatureOfAuditorsPlace contextRef="ID_0" xml:lang="da">Hørsholm</arr:SignatureOfAuditorsPlace><arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed contextRef="ID_0" xml:lang="da">Revisors ansvar for revisionen af årsregnskabet
+Vores mål er at opnå høj grad af sikkerhed for, om årsregnskabet som helhed er uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl, og at afgive en revisionspåtegning med en konklusion. Høj grad af sikkerhed er et højt niveau af sikkerhed, men er ikke en garanti for, at en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, altid vil afdække væsentlig fejlinformation, når sådan findes. Fejlinformationer kan opstå som følge af besvigelser eller fejl og kan betragtes som væsentlige, hvis det med rimelighed kan forventes, at de enkeltvis eller samlet har indflydelse på de økonomiske beslutninger, som regnskabsbrugerne træffer på grundlag af årsregnskabet.
+ 
+Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, foretager vi faglige vurderinger og opretholder professionel skepsis under revisionen. Herudover:
+ 
+*	Identificerer og vurderer vi risikoen for væsentlig fejlinformation i årsregnskabet, uanset om denne skyldes besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på disse risici samt opnår revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for vores konklusion. Risikoen for ikke at opdage væsentlig fejlinformation forårsaget af besvigelser er højere end ved væsentlig fejlinformation forårsaget af fejl, idet besvigelser kan omfatte sammensværgelser, dokumentfalsk, bevidste udeladelser, vildledning eller tilsidesættelse af intern kontrol.
+ 
+*	Opnår vi forståelse af den interne kontrol med relevans for revisionen for at kunne udforme revisionshandlinger, der er passende efter omstændighederne, men ikke for at kunne udtrykke en konklusion om effektiviteten af selskabets interne kontrol.
+ 
+*	Tager vi stilling til, om den regnskabspraksis, som er anvendt af ledelsen, er passende, samt om de regnskabsmæssige skøn og tilknyttede oplysninger, som ledelsen har udarbejdet, er rimelige.
+ 
+*	Konkluderer vi, om ledelsens udarbejdelse af årsregnskabet på grundlag af regnskabsprincippet om fortsat drift er passende, samt om der på grundlag af det opnåede revisionsbevis er væsentlig usikkerhed forbundet med begivenheder eller forhold, der kan skabe betydelig tvivl om selskabets evne til at fortsætte driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal vi i vores revisionspåtegning gøre opmærksom på oplysninger herom i årsregnskabet eller, hvis sådanne oplysninger ikke er tilstrækkelige, modificere vores konklusion. Vores konklusioner er baseret på det revisionsbevis, der er opnået frem til datoen for vores revisionspåtegning. Fremtidige begivenheder eller forhold kan dog medføre, at selskabet ikke længere kan fortsætte driften.
+ 
+*	Tager vi stilling til den samlede præsentation, struktur og indhold af årsregnskabet, herunder noteoplysningerne, samt om årsregnskabet afspejler de underliggende transaktioner og begivenheder på en sådan måde, at der gives et retvisende billede heraf.
+ 
+Vi kommunikerer med den øverste ledelse om blandt andet det planlagte omfang og den tidsmæssige placering af revisionen samt betydelige revisionsmæssige observationer, herunder eventuelle betydelige mangler i intern kontrol, som vi identificerer under revisionen.
+ , Vores mål er at opnå høj grad af sikkerhed for, om årsregnskabet som helhed er uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl, og at afgive en revisionspåtegning med en konklusion. Høj grad af sikkerhed er et højt niveau af sikkerhed, men er ikke en garanti for, at en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, altid vil afdække væsentlig fejlinformation, når sådan findes. Fejlinformationer kan opstå som følge af besvigelser eller fejl og kan betragtes som væsentlige, hvis det med rimelighed kan forventes, at de enkeltvis eller samlet har indflydelse på de økonomiske beslutninger, som regnskabsbrugerne træffer på grundlag af årsregnskabet.
+ 
+Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav, der er gældende i Danmark, foretager vi faglige vurderinger og opretholder professionel skepsis under revisionen. Herudover:
+ 
+*	Identificerer og vurderer vi risikoen for væsentlig fejlinformation i årsregnskabet, uanset om denne skyldes besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på disse risici samt opnår revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for vores konklusion. Risikoen for ikke at opdage væsentlig fejlinformation forårsaget af besvigelser er højere end ved væsentlig fejlinformation forårsaget af fejl, idet besvigelser kan omfatte sammensværgelser, dokumentfalsk, bevidste udeladelser, vildledning eller tilsidesættelse af intern kontrol.
+ 
+*	Opnår vi forståelse af den interne kontrol med relevans for revisionen for at kunne udforme revisionshandlinger, der er passende efter omstændighederne, men ikke for at kunne udtrykke en konklusion om effektiviteten af selskabets interne kontrol.
+ 
+*	Tager vi stilling til, om den regnskabspraksis, som er anvendt af ledelsen, er passende, samt om de regnskabsmæssige skøn og tilknyttede oplysninger, som ledelsen har udarbejdet, er rimelige.
+ 
+*	Konkluderer vi, om ledelsens udarbejdelse af årsregnskabet på grundlag af regnskabsprincippet om fortsat drift er passende, samt om der på grundlag af det opnåede revisionsbevis er væsentlig usikkerhed forbundet med begivenheder eller forhold, der kan skabe betydelig tvivl om selskabets evne til at fortsætte driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal vi i vores revisionspåtegning gøre opmærksom på oplysninger herom i årsregnskabet eller, hvis sådanne oplysninger ikke er tilstrækkelige, modificere vores konklusion. Vores konklusioner er baseret på det revisionsbevis, der er opnået frem til datoen for vores revisionspåtegning. Fremtidige begivenheder eller forhold kan dog medføre, at selskabet ikke længere kan fortsætte driften.
+ 
+*	Tager vi stilling til den samlede præsentation, struktur og indhold af årsregnskabet, herunder noteoplysningerne, samt om årsregnskabet afspejler de underliggende transaktioner og begivenheder på en sådan måde, at der gives et retvisende billede heraf.
+ 
+Vi kommunikerer med den øverste ledelse om blandt andet det planlagte omfang og den tidsmæssige placering af revisionen samt betydelige revisionsmæssige observationer, herunder eventuelle betydelige mangler i intern kontrol, som vi identificerer under revisionen.
+ </arr:StatementOfAuditorsResponsibilityForAuditAndAuditPerformed><arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements contextRef="ID_0" xml:lang="da">Ledelsens ansvar for årsregnskabet
+Ledelsen har ansvaret for udarbejdelsen af et årsregnskab, der giver et retvisende billede i overensstemmelse med årsregnskabsloven. Ledelsen har endvidere ansvaret for den interne kontrol, som ledelsen anser for nødvendig for at udarbejde et årsregnskab uden væsentlig fejlinformation, uanset om denne skyldes besvigelser eller fejl. 
+ 
+Ved udarbejdelsen af årsregnskabet er ledelsen ansvarlig for at vurdere selskabets evne til at fortsætte driften; at oplyse om forhold vedrørende fortsat drift, hvor dette er relevant; samt at udarbejde årsregnskabet på grundlag af regnskabsprincippet om fortsat drift, medmindre ledelsen enten har til hensigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre dette.
+ </arr:StatementOfExecutiveAndSupervisoryBoardsResponsibilityForFinancialStatements><arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements contextRef="ID_0" xml:lang="da">Udtalelse om ledelsesberetningen
+Ledelsen er ansvarlig for ledelsesberetningen.
+ 
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for konklusion med sikkerhed om ledelsesberetningen.
+ 
+I tilknytning til vores revision af årsregnskabet er det vores ansvar at læse ledelsesberetningen og i den forbindelse overveje, om ledelsesberetningen er væsentligt inkonsistent med årsregnskabet eller vores viden opnået ved revisionen eller på anden måde synes at indeholde væsentlig fejlinformation.
+ 
+Vores ansvar er derudover at overveje, om ledelsesberetningen indeholder krævede oplysninger i henhold til årsregnskabsloven.
+ 
+Baseret på det udførte arbejde er det vores opfattelse, at ledelsesberetningen er i overensstemmelse med årsregnskabet og er udarbejdet i overensstemmelse med årsregnskabslovens krav. Vi har ikke fundet væsentlig fejlinformation i ledelsesberetningen.
+ , Ledelsen er ansvarlig for ledelsesberetningen.
+ 
+Vores konklusion om årsregnskabet omfatter ikke ledelsesberetningen, og vi udtrykker ingen form for konklusion med sikkerhed om ledelsesberetningen.
+ 
+I tilknytning til vores revision af årsregnskabet er det vores ansvar at læse ledelsesberetningen og i den forbindelse overveje, om ledelsesberetningen er væsentligt inkonsistent med årsregnskabet eller vores viden opnået ved revisionen eller på anden måde synes at indeholde væsentlig fejlinformation.
+ 
+Vores ansvar er derudover at overveje, om ledelsesberetningen indeholder krævede oplysninger i henhold til årsregnskabsloven.
+ 
+Baseret på det udførte arbejde er det vores opfattelse, at ledelsesberetningen er i overensstemmelse med årsregnskabet og er udarbejdet i overensstemmelse med årsregnskabslovens krav. Vi har ikke fundet væsentlig fejlinformation i ledelsesberetningen.
+ </arr:StatementOnManagementsReviewAuditorsReportOnAuditedFinancialStatements><arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements contextRef="ID_0" xml:lang="da">Grundlag for konklusion</arr:TypeOfBasisForModifiedOpinionOnAuditedFinancialStatements><arr:TypeOfModifiedOpinionOnAuditedFinancialStatements contextRef="ID_0" xml:lang="da">Konklusion</arr:TypeOfModifiedOpinionOnAuditedFinancialStatements><cmn:IdentificationNumberCvrOfAuditFirm contextRef="ID_1" xml:lang="da">28108303</cmn:IdentificationNumberCvrOfAuditFirm><cmn:IdentificationNumberOfAuditor contextRef="ID_1" xml:lang="da">mne2738</cmn:IdentificationNumberOfAuditor><cmn:NameAndSurnameOfAuditor contextRef="ID_1" xml:lang="da">Steen Gilfelt</cmn:NameAndSurnameOfAuditor><cmn:NameAndSurnameOfMemberOfExecutiveBoard contextRef="ID_2" xml:lang="da">Lars Knudsen</cmn:NameAndSurnameOfMemberOfExecutiveBoard><cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ID_3" xml:lang="da">Lars Knudsen</cmn:NameAndSurnameOfMemberOfSupervisoryBoard><cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ID_4" xml:lang="da">Maria Kold Knudsen</cmn:NameAndSurnameOfMemberOfSupervisoryBoard><cmn:NameAndSurnameOfMemberOfSupervisoryBoard contextRef="ID_5" xml:lang="da">Karsten Kold</cmn:NameAndSurnameOfMemberOfSupervisoryBoard><cmn:NameOfAuditFirm contextRef="ID_1" xml:lang="da">Gilfelt Revision ApS</cmn:NameOfAuditFirm><cmn:TitleOfMemberOfExecutiveBoard contextRef="ID_2" xml:lang="da">Bestyrelsesmedlem/Direktør</cmn:TitleOfMemberOfExecutiveBoard><cmn:TitleOfMemberOfSupervisoryBoard contextRef="ID_3" xml:lang="da">Bestyrelsesmedlem/Direktør</cmn:TitleOfMemberOfSupervisoryBoard><cmn:TitleOfMemberOfSupervisoryBoard contextRef="ID_4" xml:lang="da">Bestyrelsesmedlem</cmn:TitleOfMemberOfSupervisoryBoard><cmn:TitleOfMemberOfSupervisoryBoard contextRef="ID_5" xml:lang="da">Bestyrelsesmedlem</cmn:TitleOfMemberOfSupervisoryBoard><cmn:TypeOfAuditorAssistance contextRef="ID_0" xml:lang="da">Revisionspåtegning</cmn:TypeOfAuditorAssistance><fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod contextRef="ID_0" xml:lang="da">true</fsa:AccountingPoliciesAreUnchangedFromPreviousPeriod><fsa:Assets contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">10448543</fsa:Assets><fsa:Assets contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">8065957</fsa:Assets><fsa:AverageNumberOfEmployees contextRef="ID_0" xml:lang="da" unitRef="decimal" decimals="0">4</fsa:AverageNumberOfEmployees><fsa:CashAndCashEquivalents contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">9680874</fsa:CashAndCashEquivalents><fsa:CashAndCashEquivalents contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">3795218</fsa:CashAndCashEquivalents><fsa:ClassOfReportingEntity contextRef="ID_0" xml:lang="da">Regnskabsklasse B</fsa:ClassOfReportingEntity><fsa:ContributedCapital contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">600000</fsa:ContributedCapital><fsa:ContributedCapital contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">600000</fsa:ContributedCapital><fsa:CurrentAssets contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">9788376</fsa:CurrentAssets><fsa:CurrentAssets contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">6964675</fsa:CurrentAssets><fsa:DeferredIncomeAssets contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">9814</fsa:DeferredIncomeAssets><fsa:DeferredIncomeAssets contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">51822</fsa:DeferredIncomeAssets><fsa:DepositsLongtermInvestmentsAndReceivables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">40500</fsa:DepositsLongtermInvestmentsAndReceivables><fsa:DepositsLongtermInvestmentsAndReceivables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">40500</fsa:DepositsLongtermInvestmentsAndReceivables><fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">77797</fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss><fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">70371</fsa:DepreciationAmortisationExpenseAndImpairmentLossesOfPropertyPlantAndEquipmentAndIntangibleAssetsRecognisedInProfitOrLoss><fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies contextRef="ID_0" xml:lang="da">Regnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.
+ 
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. 
+ 
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+ 
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. 
+ 
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. 
+ 
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. 
+ 
+Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+ , Generelt om indregning og måling
+Regnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.
+ 
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. 
+ 
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+ 
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. 
+ 
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. 
+ 
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. 
+ 
+Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+ </fsa:DescriptionOfGeneralMattersRelatedToRecognitionMeasurementAndChangesInAccountingPolicies><fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities contextRef="ID_0" xml:lang="da">Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ , Aktuelle skatteforpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ </fsa:DescriptionOfMethodsOfCurrentTaxReceivablesAndLiabilities><fsa:DescriptionOfMethodsOfImpairmentLossesAndDepreciation contextRef="ID_0" xml:lang="da"> 
+Der afskrives ikke på grunde.
+ 
+, Bygninger	20-50 år	0%
+, Andre anlæg, driftsmateriel og inventar	3-10 år	0%
+, Indretning af lejede lokaler	5 år	0%
+, Af- og nedskrivninger på immaterielle og materielle anlægsaktiver er foretaget ud fra en løbende vurdering af aktivernes brugstid i virksomheden. Anlægsaktiverne afskrives lineært på grundlag af kostprisen, baseret på følgende vurdering af brugstider og restværdier:
+	, Af- og nedskrivninger på immaterielle og materielle anlægsaktiver
+Af- og nedskrivninger på immaterielle og materielle anlægsaktiver er foretaget ud fra en løbende vurdering af aktivernes brugstid i virksomheden. Anlægsaktiverne afskrives lineært på grundlag af kostprisen, baseret på følgende vurdering af brugstider og restværdier:
+	
+ 	Brugstid	Restværdi
+Bygninger	20-50 år	0%
+Andre anlæg, driftsmateriel og inventar	3-10 år	0%
+Indretning af lejede lokaler	5 år	0%
+ 
+Der afskrives ikke på grunde.
+ 
+Fortjeneste eller tab ved afhændelse af immaterielle og materielle anlægsaktiver opgøres som forskellen mellem salgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet, og indregnes i resultatopgørelsen under andre driftsindtægter eller -omkostninger.
+ ,  	Brugstid	Restværdi
+Bygninger	20-50 år	0%
+Andre anlæg, driftsmateriel og inventar	3-10 år	0%
+Indretning af lejede lokaler	5 år	0%
+ 
+Der afskrives ikke på grunde.
+ 
+, Fortjeneste eller tab ved afhændelse af immaterielle og materielle anlægsaktiver opgøres som forskellen mellem salgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet, og indregnes i resultatopgørelsen under andre driftsindtægter eller -omkostninger.
+ </fsa:DescriptionOfMethodsOfImpairmentLossesAndDepreciation><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities contextRef="ID_0" xml:lang="da">Balancen
+ 
+Materielle anlægsaktiver
+Materielle anlægsaktiver måles ved første indregning til kostpris og efterfølgende til kostpris med fradrag af akkumulerede af- og nedskrivninger.
+ 
+Afskrivningsgrundlaget opgøres under hensyntagen til aktivets restværdi efter afsluttet brugstid og reduceres med eventuelle nedskrivninger. Afskrivningsperioden og restværdien fastsættes på anskaffelsestidspunktet. Overstiger restværdien aktivets regnskabsmæssige værdi, ophører afskrivning.
+ 
+Ved ændring i afskrivningsperioden eller restværdien indregnes virkningen for afskrivninger fremadrettet som en ændring i regnskabsmæssigt skøn.
+ 
+Kostpris omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klart til at blive taget i brug. For egenfremstillede aktiver omfatter kostprisen omkostninger til materialer, komponenter, underleverandører, direkte lønforbrug samt indirekte produktionsomkostninger.
+ 
+Kostprisen på et samlet aktiv opdeles i separate bestanddele, der afskrives hver for sig, hvis brugstiden på de enkelte bestanddele er forskellig.
+ 
+Den regnskabsmæssige værdi af materielle anlægsaktiver gennemgås årligt for at afgøre, om der er indikation af værdiforringelse ud over det, som udtrykkes ved afskrivning. Er dette tilfældet, gennemføres en nedskrivningstest til afgørelse af, om genindvindingsværdien er lavere end den regnskabsmæssige værdi, og der nedskrives til den lavere genindvindingsværdi. Denne nedskrivningstest gennemføres årligt på igangværende udviklingsprojekter, uanset om der er indikationer for værdifald.
+ 
+Genindvindingsværdien for aktiviet opgøres som den højeste værdi af nettosalgsprisen og kapitalværdien. Er det ikke muligt at fastsætte en genindvindingsværdi for det enkelte aktiv, vurderes aktiverne samlet i den mindste gruppe af aktiver, hvor der ved en samlet vurdering kan fastsættes en pålidelig genindvindingsværdi.
+ 
+
+Varebeholdninger
+Aktiver bestemt for salg indregnes som omsætningsaktiver under varebeholdninger, når anvendelsen af aktivet er ophørt. Der afskrives ikke på aktiver bestemt for salg. Aktiver bestemt for salg testes løbende for nedskrivningsbehov til en eventuelt lavere nettorealisationsværdi.
+ 
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ 
+Nedskrivninger til tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender.
+ 
+Periodeafgrænsningsposter, aktiver
+Periodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørende efterfølgende regnskabsår.
+ 
+Andre tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ 
+Likvider
+Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.
+ 
+ 
+Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ 
+Aktuelle skatteforpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ 
+Gældsforpligtelser
+Finansielle gældsforpligtelser indregnes ved lånoptagelse til det modtagne provenu med fradrag af afholdte transaktionsomkostninger. I efterfølgende perioder måles de finansielle forpligtelser til amortiseret kostpris svarende til den kapitaliserede værdi ved anvendelse af den effektive rente, således at forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen over låneperioden.
+ 
+Prioritetsgæld er således målt til amortiseret kostpris, der for kontantlån svarer til lånets restgæld. For obligationslån svarer amortiseret kostpris til en restgæld beregnet som lånets underliggende kontantværdi på lånoptagelsestidspunktet reguleret med en over afdragstiden foretaget afskrivning af lånets kursregulering på optagelsestidspunktet.
+ 
+I finansielle forpligtelser indregnes tillige den kapitaliserede leasingforpligtelse på finansielle leasingkontrakter.
+ 
+Andre gældsforpligtelser, som omfatter deposita, gæld til leverandører samt anden gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ 
+Anden gæld
+Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ 
+Eventualaktiver og -forpligtelser
+Eventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfAssetsAndLiabilities><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents contextRef="ID_0" xml:lang="da">Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.
+ , Likvider
+Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfCashAndCashEquivalents><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets contextRef="ID_0" xml:lang="da">Periodeafgrænsningsposter, aktiver
+Periodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørende efterfølgende regnskabsår.
+ , Periodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørende efterfølgende regnskabsår.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfDeferredIncomeAssets><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense contextRef="ID_0" xml:lang="da">Personaleomkostninger
+Personaleomkostninger omfatter lønninger og øvrige lønrelaterede omkostninger, herunder feriepenge og pensioner samt andre omkostninger til social sikring mv. til selskabets medarbejdere. I personaleomkostninger er fratrukket modtagne godtgørelser fra offentlige myndigheder.
+ , Personaleomkostninger omfatter lønninger og øvrige lønrelaterede omkostninger, herunder feriepenge og pensioner samt andre omkostninger til social sikring mv. til selskabets medarbejdere. I personaleomkostninger er fratrukket modtagne godtgørelser fra offentlige myndigheder.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEmployeeBenefitExpense><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity contextRef="ID_0" xml:lang="da">Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ ,  
+Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfEquity><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses contextRef="ID_0" xml:lang="da">Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til produktion, distribution, salg, reklame, administration, lokaler, tab på debitorer, operationelle leasingomkostninger mv.
+ , Andre eksterne omkostninger omfatter omkostninger til produktion, distribution, salg, reklame, administration, lokaler, tab på debitorer, operationelle leasingomkostninger mv.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfExternalExpenses><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses contextRef="ID_0" xml:lang="da">Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger, finansielle omkostninger ved finansiel leasing, realiserede og urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta, amortisering af realkreditlån samt tillæg og godtgørelser under acontoskatteordningen mv.
+ 
+Udbytte fra andre kapitalandele indtægtsføres i det regnskabsår, hvor udbyttet deklareres.
+ , Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger, finansielle omkostninger ved finansiel leasing, realiserede og urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta, amortisering af realkreditlån samt tillæg og godtgørelser under acontoskatteordningen mv.
+ 
+Udbytte fra andre kapitalandele indtægtsføres i det regnskabsår, hvor udbyttet deklareres.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfFinanceIncomeAndExpenses><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems contextRef="ID_0" xml:lang="da">Resultatopgørelsen
+ 
+Nettoomsætning
+Nettoomsætning indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet sted inden årets udgang, og såfremt indtægten kan opgøres pålideligt og forventes modtaget. Nettoomsætningen indregnes eksklusive moms, afgifter og med fradrag af rabatter i forbindelse med salget.
+ 
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til produktion, distribution, salg, reklame, administration, lokaler, tab på debitorer, operationelle leasingomkostninger mv.
+ 
+Personaleomkostninger
+Personaleomkostninger omfatter lønninger og øvrige lønrelaterede omkostninger, herunder feriepenge og pensioner samt andre omkostninger til social sikring mv. til selskabets medarbejdere. I personaleomkostninger er fratrukket modtagne godtgørelser fra offentlige myndigheder.
+ 
+Af- og nedskrivninger på immaterielle og materielle anlægsaktiver
+Af- og nedskrivninger på immaterielle og materielle anlægsaktiver er foretaget ud fra en løbende vurdering af aktivernes brugstid i virksomheden. Anlægsaktiverne afskrives lineært på grundlag af kostprisen, baseret på følgende vurdering af brugstider og restværdier:
+	
+ 	Brugstid	Restværdi
+Bygninger	20-50 år	0%
+Andre anlæg, driftsmateriel og inventar	3-10 år	0%
+Indretning af lejede lokaler	5 år	0%
+ 
+Der afskrives ikke på grunde.
+ 
+Fortjeneste eller tab ved afhændelse af immaterielle og materielle anlægsaktiver opgøres som forskellen mellem salgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet, og indregnes i resultatopgørelsen under andre driftsindtægter eller -omkostninger.
+ 
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger, finansielle omkostninger ved finansiel leasing, realiserede og urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta, amortisering af realkreditlån samt tillæg og godtgørelser under acontoskatteordningen mv.
+ 
+Udbytte fra andre kapitalandele indtægtsføres i det regnskabsår, hvor udbyttet deklareres.
+ 
+Skat af årets resultat
+Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfIncomeStatementItems><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories contextRef="ID_0" xml:lang="da">Varebeholdninger
+Aktiver bestemt for salg indregnes som omsætningsaktiver under varebeholdninger, når anvendelsen af aktivet er ophørt. Der afskrives ikke på aktiver bestemt for salg. Aktiver bestemt for salg testes løbende for nedskrivningsbehov til en eventuelt lavere nettorealisationsværdi.
+ , Aktiver bestemt for salg indregnes som omsætningsaktiver under varebeholdninger, når anvendelsen af aktivet er ophørt. Der afskrives ikke på aktiver bestemt for salg. Aktiver bestemt for salg testes løbende for nedskrivningsbehov til en eventuelt lavere nettorealisationsværdi.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfInventories><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions contextRef="ID_0" xml:lang="da">Eventualaktiver og -forpligtelser
+Eventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.
+ , Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ , Anden gæld
+Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ , Finansielle gældsforpligtelser indregnes ved lånoptagelse til det modtagne provenu med fradrag af afholdte transaktionsomkostninger. I efterfølgende perioder måles de finansielle forpligtelser til amortiseret kostpris svarende til den kapitaliserede værdi ved anvendelse af den effektive rente, således at forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen over låneperioden.
+ 
+Prioritetsgæld er således målt til amortiseret kostpris, der for kontantlån svarer til lånets restgæld. For obligationslån svarer amortiseret kostpris til en restgæld beregnet som lånets underliggende kontantværdi på lånoptagelsestidspunktet reguleret med en over afdragstiden foretaget afskrivning af lånets kursregulering på optagelsestidspunktet.
+ 
+I finansielle forpligtelser indregnes tillige den kapitaliserede leasingforpligtelse på finansielle leasingkontrakter.
+ 
+Andre gældsforpligtelser, som omfatter deposita, gæld til leverandører samt anden gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ , Gældsforpligtelser
+Finansielle gældsforpligtelser indregnes ved lånoptagelse til det modtagne provenu med fradrag af afholdte transaktionsomkostninger. I efterfølgende perioder måles de finansielle forpligtelser til amortiseret kostpris svarende til den kapitaliserede værdi ved anvendelse af den effektive rente, således at forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen over låneperioden.
+ 
+Prioritetsgæld er således målt til amortiseret kostpris, der for kontantlån svarer til lånets restgæld. For obligationslån svarer amortiseret kostpris til en restgæld beregnet som lånets underliggende kontantværdi på lånoptagelsestidspunktet reguleret med en over afdragstiden foretaget afskrivning af lånets kursregulering på optagelsestidspunktet.
+ 
+I finansielle forpligtelser indregnes tillige den kapitaliserede leasingforpligtelse på finansielle leasingkontrakter.
+ 
+Andre gældsforpligtelser, som omfatter deposita, gæld til leverandører samt anden gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfLiabilitiesOtherThanProvisions><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment contextRef="ID_0" xml:lang="da">Materielle anlægsaktiver
+Materielle anlægsaktiver måles ved første indregning til kostpris og efterfølgende til kostpris med fradrag af akkumulerede af- og nedskrivninger.
+ 
+Afskrivningsgrundlaget opgøres under hensyntagen til aktivets restværdi efter afsluttet brugstid og reduceres med eventuelle nedskrivninger. Afskrivningsperioden og restværdien fastsættes på anskaffelsestidspunktet. Overstiger restværdien aktivets regnskabsmæssige værdi, ophører afskrivning.
+ 
+Ved ændring i afskrivningsperioden eller restværdien indregnes virkningen for afskrivninger fremadrettet som en ændring i regnskabsmæssigt skøn.
+ 
+Kostpris omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klart til at blive taget i brug. For egenfremstillede aktiver omfatter kostprisen omkostninger til materialer, komponenter, underleverandører, direkte lønforbrug samt indirekte produktionsomkostninger.
+ 
+Kostprisen på et samlet aktiv opdeles i separate bestanddele, der afskrives hver for sig, hvis brugstiden på de enkelte bestanddele er forskellig.
+ 
+Den regnskabsmæssige værdi af materielle anlægsaktiver gennemgås årligt for at afgøre, om der er indikation af værdiforringelse ud over det, som udtrykkes ved afskrivning. Er dette tilfældet, gennemføres en nedskrivningstest til afgørelse af, om genindvindingsværdien er lavere end den regnskabsmæssige værdi, og der nedskrives til den lavere genindvindingsværdi. Denne nedskrivningstest gennemføres årligt på igangværende udviklingsprojekter, uanset om der er indikationer for værdifald.
+ 
+Genindvindingsværdien for aktiviet opgøres som den højeste værdi af nettosalgsprisen og kapitalværdien. Er det ikke muligt at fastsætte en genindvindingsværdi for det enkelte aktiv, vurderes aktiverne samlet i den mindste gruppe af aktiver, hvor der ved en samlet vurdering kan fastsættes en pålidelig genindvindingsværdi.
+ , Den regnskabsmæssige værdi af materielle anlægsaktiver gennemgås årligt for at afgøre, om der er indikation af værdiforringelse ud over det, som udtrykkes ved afskrivning. Er dette tilfældet, gennemføres en nedskrivningstest til afgørelse af, om genindvindingsværdien er lavere end den regnskabsmæssige værdi, og der nedskrives til den lavere genindvindingsværdi. Denne nedskrivningstest gennemføres årligt på igangværende udviklingsprojekter, uanset om der er indikationer for værdifald.
+ 
+Genindvindingsværdien for aktiviet opgøres som den højeste værdi af nettosalgsprisen og kapitalværdien. Er det ikke muligt at fastsætte en genindvindingsværdi for det enkelte aktiv, vurderes aktiverne samlet i den mindste gruppe af aktiver, hvor der ved en samlet vurdering kan fastsættes en pålidelig genindvindingsværdi.
+ , Materielle anlægsaktiver måles ved første indregning til kostpris og efterfølgende til kostpris med fradrag af akkumulerede af- og nedskrivninger.
+ 
+Afskrivningsgrundlaget opgøres under hensyntagen til aktivets restværdi efter afsluttet brugstid og reduceres med eventuelle nedskrivninger. Afskrivningsperioden og restværdien fastsættes på anskaffelsestidspunktet. Overstiger restværdien aktivets regnskabsmæssige værdi, ophører afskrivning.
+ 
+Ved ændring i afskrivningsperioden eller restværdien indregnes virkningen for afskrivninger fremadrettet som en ændring i regnskabsmæssigt skøn.
+ 
+Kostpris omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klart til at blive taget i brug. For egenfremstillede aktiver omfatter kostprisen omkostninger til materialer, komponenter, underleverandører, direkte lønforbrug samt indirekte produktionsomkostninger.
+ 
+Kostprisen på et samlet aktiv opdeles i separate bestanddele, der afskrives hver for sig, hvis brugstiden på de enkelte bestanddele er forskellig.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfPropertyPlantAndEquipment><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables contextRef="ID_0" xml:lang="da">Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ , Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ 
+Nedskrivninger til tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender.
+ , Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ , Nedskrivninger til tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender.
+ , Andre tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfReceivables><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue contextRef="ID_0" xml:lang="da">Nettoomsætning indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet sted inden årets udgang, og såfremt indtægten kan opgøres pålideligt og forventes modtaget. Nettoomsætningen indregnes eksklusive moms, afgifter og med fradrag af rabatter i forbindelse med salget.
+ , Nettoomsætning
+Nettoomsætning indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet sted inden årets udgang, og såfremt indtægten kan opgøres pålideligt og forventes modtaget. Nettoomsætningen indregnes eksklusive moms, afgifter og med fradrag af rabatter i forbindelse med salget.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfRevenue><fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses contextRef="ID_0" xml:lang="da">Skat af årets resultat
+Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ , Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ </fsa:DescriptionOfMethodsOfRecognitionAndMeasurementBasisOfTaxExpenses><fsa:DisclosureOfAccountingPolicies contextRef="ID_0" xml:lang="da">Generelt
+Årsrapporten for A. C. ØRSSLEFF CHARTERING A/S for 2023 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B.
+ 
+Den anvendte regnskabspraksis er uændret i forhold til tidligere år.
+ 
+Rapporteringsvaluta
+Årsrapporten er aflagt i danske kroner.
+ 
+Generelt
+ 
+Generelt om indregning og måling
+Regnskabet er udarbejdet med udgangspunkt i det historiske kostprisprincip.
+ 
+Indtægter indregnes i resultatopgørelsen i takt med, at de indtjenes, herunder indregnes værdireguleringer af finansielle aktiver og forpligtelser, der måles til dagsværdi eller amortiseret kostpris. Endvidere indregnes i resultatopgørelsen alle omkostninger, der er afholdt for at opnå årets indtjening, herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændrede regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen. 
+ 
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde selskabet, og aktivets værdi kan måles pålideligt.
+ 
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå selskabet, og forpligtelsens værdi kan måles pålideligt. 
+ 
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forpligtelser som beskrevet for hver enkelt regnskabspost nedenfor. 
+ 
+Visse finansielle aktiver og forpligtelser måles til amortiseret kostpris, hvorved der indregnes en konstant effektiv rente over løbetiden. Amortiseret kostpris opgøres som oprindelig kostpris med fradrag af afdrag og tillæg/fradrag af den akkumulerede amortisering af forskellen mellem kostprisen og det nominelle beløb. Herved fordeles kurstab og -gevinst over løbetiden. 
+ 
+Ved indregning og måling tages hensyn til gevinster, tab og risici, der fremkommer, inden årsrapporten aflægges, og som be- eller afkræfter forhold, der eksisterede på balancedagen.
+ 
+Resultatopgørelsen
+ 
+Nettoomsætning
+Nettoomsætning indregnes i resultatopgørelsen, såfremt levering og risikoovergang til køber har fundet sted inden årets udgang, og såfremt indtægten kan opgøres pålideligt og forventes modtaget. Nettoomsætningen indregnes eksklusive moms, afgifter og med fradrag af rabatter i forbindelse med salget.
+ 
+Andre eksterne omkostninger
+Andre eksterne omkostninger omfatter omkostninger til produktion, distribution, salg, reklame, administration, lokaler, tab på debitorer, operationelle leasingomkostninger mv.
+ 
+Personaleomkostninger
+Personaleomkostninger omfatter lønninger og øvrige lønrelaterede omkostninger, herunder feriepenge og pensioner samt andre omkostninger til social sikring mv. til selskabets medarbejdere. I personaleomkostninger er fratrukket modtagne godtgørelser fra offentlige myndigheder.
+ 
+Af- og nedskrivninger på immaterielle og materielle anlægsaktiver
+Af- og nedskrivninger på immaterielle og materielle anlægsaktiver er foretaget ud fra en løbende vurdering af aktivernes brugstid i virksomheden. Anlægsaktiverne afskrives lineært på grundlag af kostprisen, baseret på følgende vurdering af brugstider og restværdier:
+	
+ 	Brugstid	Restværdi
+Bygninger	20-50 år	0%
+Andre anlæg, driftsmateriel og inventar	3-10 år	0%
+Indretning af lejede lokaler	5 år	0%
+ 
+Der afskrives ikke på grunde.
+ 
+Fortjeneste eller tab ved afhændelse af immaterielle og materielle anlægsaktiver opgøres som forskellen mellem salgspris med fradrag af salgsomkostninger og den regnskabsmæssige værdi på salgstidspunktet, og indregnes i resultatopgørelsen under andre driftsindtægter eller -omkostninger.
+ 
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regnskabsåret. Finansielle poster omfatter renteindtægter og -omkostninger, finansielle omkostninger ved finansiel leasing, realiserede og urealiserede kursgevinster og -tab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta, amortisering af realkreditlån samt tillæg og godtgørelser under acontoskatteordningen mv.
+ 
+Udbytte fra andre kapitalandele indtægtsføres i det regnskabsår, hvor udbyttet deklareres.
+ 
+Skat af årets resultat
+Skat af årets resultat omfatter aktuel skat af årets forventede skattepligtige indkomst og årets regulering af udskudt skat med fradrag af den del af årets skat, der vedrører egenkapitalbevægelser. Aktuel og udskudt skat vedrørende egenkapitalbevægelser indregnes direkte i egenkapitalen.
+ 
+Balancen
+ 
+Materielle anlægsaktiver
+Materielle anlægsaktiver måles ved første indregning til kostpris og efterfølgende til kostpris med fradrag af akkumulerede af- og nedskrivninger.
+ 
+Afskrivningsgrundlaget opgøres under hensyntagen til aktivets restværdi efter afsluttet brugstid og reduceres med eventuelle nedskrivninger. Afskrivningsperioden og restværdien fastsættes på anskaffelsestidspunktet. Overstiger restværdien aktivets regnskabsmæssige værdi, ophører afskrivning.
+ 
+Ved ændring i afskrivningsperioden eller restværdien indregnes virkningen for afskrivninger fremadrettet som en ændring i regnskabsmæssigt skøn.
+ 
+Kostpris omfatter anskaffelsesprisen og omkostninger direkte tilknyttet anskaffelsen indtil det tidspunkt, hvor aktivet er klart til at blive taget i brug. For egenfremstillede aktiver omfatter kostprisen omkostninger til materialer, komponenter, underleverandører, direkte lønforbrug samt indirekte produktionsomkostninger.
+ 
+Kostprisen på et samlet aktiv opdeles i separate bestanddele, der afskrives hver for sig, hvis brugstiden på de enkelte bestanddele er forskellig.
+ 
+Den regnskabsmæssige værdi af materielle anlægsaktiver gennemgås årligt for at afgøre, om der er indikation af værdiforringelse ud over det, som udtrykkes ved afskrivning. Er dette tilfældet, gennemføres en nedskrivningstest til afgørelse af, om genindvindingsværdien er lavere end den regnskabsmæssige værdi, og der nedskrives til den lavere genindvindingsværdi. Denne nedskrivningstest gennemføres årligt på igangværende udviklingsprojekter, uanset om der er indikationer for værdifald.
+ 
+Genindvindingsværdien for aktiviet opgøres som den højeste værdi af nettosalgsprisen og kapitalværdien. Er det ikke muligt at fastsætte en genindvindingsværdi for det enkelte aktiv, vurderes aktiverne samlet i den mindste gruppe af aktiver, hvor der ved en samlet vurdering kan fastsættes en pålidelig genindvindingsværdi.
+ 
+
+Varebeholdninger
+Aktiver bestemt for salg indregnes som omsætningsaktiver under varebeholdninger, når anvendelsen af aktivet er ophørt. Der afskrives ikke på aktiver bestemt for salg. Aktiver bestemt for salg testes løbende for nedskrivningsbehov til en eventuelt lavere nettorealisationsværdi.
+ 
+Tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ 
+Nedskrivninger til tab opgøres på grundlag af en individuel vurdering af de enkelte tilgodehavender.
+ 
+Periodeafgrænsningsposter, aktiver
+Periodeafgrænsningsposter indregnet under aktiver omfatter afholdte omkostninger vedrørende efterfølgende regnskabsår.
+ 
+Andre tilgodehavender
+Tilgodehavender måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi. Værdien reduceres med nedskrivning til imødegåelse af forventede tab.
+ 
+Likvider
+Likvider omfatter likvide beholdninger og kortfristede værdipapirer, som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for værdiændringer.
+ 
+ 
+Egenkapital
+Egenkapitalen omfatter virksomhedskapitalen og en række øvrige egenkapitalposter, der kan være lovbestemte eller fastsat i vedtægterne.
+ 
+Aktuelle skatteforpligtelser
+Aktuelle skatteforpligtelser og tilgodehavende aktuel skat indregnes i balancen som beregnet skat af årets forventede skattepligtige indkomst, reguleret for skat af tidligere års skattepligtige indkomster samt for betalte acontoskatter.
+ 
+Gældsforpligtelser
+Finansielle gældsforpligtelser indregnes ved lånoptagelse til det modtagne provenu med fradrag af afholdte transaktionsomkostninger. I efterfølgende perioder måles de finansielle forpligtelser til amortiseret kostpris svarende til den kapitaliserede værdi ved anvendelse af den effektive rente, således at forskellen mellem provenuet og den nominelle værdi indregnes i resultatopgørelsen over låneperioden.
+ 
+Prioritetsgæld er således målt til amortiseret kostpris, der for kontantlån svarer til lånets restgæld. For obligationslån svarer amortiseret kostpris til en restgæld beregnet som lånets underliggende kontantværdi på lånoptagelsestidspunktet reguleret med en over afdragstiden foretaget afskrivning af lånets kursregulering på optagelsestidspunktet.
+ 
+I finansielle forpligtelser indregnes tillige den kapitaliserede leasingforpligtelse på finansielle leasingkontrakter.
+ 
+Andre gældsforpligtelser, som omfatter deposita, gæld til leverandører samt anden gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ 
+Anden gæld
+Andre gældsforpligtelser måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.
+ 
+Eventualaktiver og -forpligtelser
+Eventualaktiver og -forpligtelser indregnes ikke i balancen, men oplyses alene i noterne.
+ </fsa:DisclosureOfAccountingPolicies><fsa:DisclosureOfContingentLiabilities contextRef="ID_0" xml:lang="da">4. Eventualforpligtelser
+Der er ingen eventualforpligtelser pr. statusdagen.
+ 
+
+</fsa:DisclosureOfContingentLiabilities><fsa:DisclosureOfEmployeeBenefitsExpense contextRef="ID_0" xml:lang="da">7. Personaleomkostninger
+Lønninger	3.793.793	 	2.515.330
+Pensioner	264.194	 	266.433
+Andre omkostninger til social sikring	18.802	 	30.482
+ 	4.076.789	 	2.812.245
+ 	 	 	 
+Gennemsnitligt antal beskæftigede	4	 	 
+ 	 	 	 
+</fsa:DisclosureOfEmployeeBenefitsExpense><fsa:DisclosureOfEquity contextRef="ID_0" xml:lang="da">
+ 	 	 	 	 	 	Udbytte for	 	 
+ 	 	Virksomheds	 	Overført	 	regnskabs-	 	 
+ 	 	kapital	 	resultat	 	året	 	I alt
+Egenkapital 01-01-2023	 	600.000	 	1.195.837	 	5.000.000	 	6.795.837
+Foreslået udbytte	 	 	 	 	 	2.500.000	 	2.500.000
+Uddelinger	 	 	 	 	 	-5.000.000	 	-5.000.000
+Årets resultat	 	 	 	560.368	 	 	 	560.368
+Egenkapital 31-12-2023	 	600.000	 	1.756.205	 	2.500.000	 	4.856.205
+ 	 	 	 	 	 	 	 	 
+ 
+Virksomhedskapitalen har været uændret de seneste 5 år.
+</fsa:DisclosureOfEquity><fsa:DisclosureOfMortgagesAndCollaterals contextRef="ID_0" xml:lang="da">5. Sikkerhedsstillelser og pantsætninger
+Der er ingen sikkerhedsstillelser eller pantsætninger pr. statusdagen.
+ 
+</fsa:DisclosureOfMortgagesAndCollaterals><fsa:DisclosureOfOtherFinanceExpenses contextRef="ID_0" xml:lang="da">2. Finansielle omkostninger
+Andre finansielle omkostninger	7.385	 	52.187
+ 	7.385	 	52.187
+ 	 	 	 
+</fsa:DisclosureOfOtherFinanceExpenses><fsa:DisclosureOfOtherFinanceIncome contextRef="ID_0" xml:lang="da">1. Andre finansielle indtægter
+Andre finansielle indtægter	102.845	 	964.095
+ 	102.845	 	964.095
+ 	 	 	 
+</fsa:DisclosureOfOtherFinanceIncome><fsa:DisclosureOfProvisions contextRef="ID_0" xml:lang="da">3. Hensættelser til udskudt skat, specificeret
+Hensættelser til udskudt skat	8.052	 	0
+Årets ændringer i hensættelser	2.748	 	8.052
+Saldo ultimo	10.800	 	8.052
+ 	 	 	 
+</fsa:DisclosureOfProvisions><fsa:DistributionsStatementOfChangesInEquity contextRef="ID_10" xml:lang="da" unitRef="DKK" decimals="0">-5000000</fsa:DistributionsStatementOfChangesInEquity><fsa:DistributionsStatementOfChangesInEquity contextRef="ID_11" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:DistributionsStatementOfChangesInEquity><fsa:DistributionsStatementOfChangesInEquity contextRef="ID_9" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:DistributionsStatementOfChangesInEquity><fsa:Dividend contextRef="ID_10" xml:lang="da" unitRef="DKK" decimals="0">2500000</fsa:Dividend><fsa:Dividend contextRef="ID_11" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:Dividend><fsa:Dividend contextRef="ID_9" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:Dividend><fsa:EmployeeBenefitsExpense contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">4076789</fsa:EmployeeBenefitsExpense><fsa:EmployeeBenefitsExpense contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">2812245</fsa:EmployeeBenefitsExpense><fsa:Equity contextRef="ID_12" xml:lang="da" unitRef="DKK" decimals="0">-600000</fsa:Equity><fsa:Equity contextRef="ID_13" xml:lang="da" unitRef="DKK" decimals="0">-1195837</fsa:Equity><fsa:Equity contextRef="ID_14" xml:lang="da" unitRef="DKK" decimals="0">-5000000</fsa:Equity><fsa:Equity contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">4856205</fsa:Equity><fsa:Equity contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">6795836</fsa:Equity><fsa:FixturesFittingsToolsAndEquipment contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">264013</fsa:FixturesFittingsToolsAndEquipment><fsa:FixturesFittingsToolsAndEquipment contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">253055</fsa:FixturesFittingsToolsAndEquipment><fsa:GrossProfitLoss contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">7999332</fsa:GrossProfitLoss><fsa:GrossProfitLoss contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">8750482</fsa:GrossProfitLoss><fsa:InformationOnReportingClassOfEntity contextRef="ID_0" xml:lang="da">Årsrapporten for A. C. ØRSSLEFF CHARTERING A/S for 2023 er aflagt i overensstemmelse med årsregnskabslovens bestemmelser for virksomheder i regnskabsklasse B.
+ </fsa:InformationOnReportingClassOfEntity><fsa:LeaseholdImprovements contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">55964</fsa:LeaseholdImprovements><fsa:LeaseholdImprovements contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">74619</fsa:LeaseholdImprovements><fsa:LiabilitiesAndEquity contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">10448543</fsa:LiabilitiesAndEquity><fsa:LiabilitiesAndEquity contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">8065957</fsa:LiabilitiesAndEquity><fsa:LiabilitiesOtherThanProvisions contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">5581538</fsa:LiabilitiesOtherThanProvisions><fsa:LiabilitiesOtherThanProvisions contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">1262069</fsa:LiabilitiesOtherThanProvisions><fsa:LongtermInvestmentsAndReceivables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">340190</fsa:LongtermInvestmentsAndReceivables><fsa:LongtermInvestmentsAndReceivables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">773608</fsa:LongtermInvestmentsAndReceivables><fsa:NoncurrentAssets contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">660167</fsa:NoncurrentAssets><fsa:NoncurrentAssets contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">1101282</fsa:NoncurrentAssets><fsa:OtherDisclosures contextRef="ID_0" xml:lang="da">6. Særlige poster
+</fsa:OtherDisclosures><fsa:OtherFinanceExpenses contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">7385</fsa:OtherFinanceExpenses><fsa:OtherFinanceExpenses contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">52187</fsa:OtherFinanceExpenses><fsa:OtherFinanceIncome contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">102845</fsa:OtherFinanceIncome><fsa:OtherFinanceIncome contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">964095</fsa:OtherFinanceIncome><fsa:OtherFinanceIncomeFromGroupEnterprises contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">51882</fsa:OtherFinanceIncomeFromGroupEnterprises><fsa:OtherFinanceIncomeFromGroupEnterprises contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">34458</fsa:OtherFinanceIncomeFromGroupEnterprises><fsa:OtherLongtermInvestments contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">299690</fsa:OtherLongtermInvestments><fsa:OtherLongtermInvestments contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">667600</fsa:OtherLongtermInvestments><fsa:OtherLongtermReceivables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:OtherLongtermReceivables><fsa:OtherLongtermReceivables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">65508</fsa:OtherLongtermReceivables><fsa:OtherShorttermReceivables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">97688</fsa:OtherShorttermReceivables><fsa:OtherShorttermReceivables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">65196</fsa:OtherShorttermReceivables><fsa:ProfitLoss contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">3060368</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_10" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_11" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">5528245</fsa:ProfitLoss><fsa:ProfitLoss contextRef="ID_9" xml:lang="da" unitRef="DKK" decimals="0">560368</fsa:ProfitLoss><fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">3992088</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax><fsa:ProfitLossFromOrdinaryActivitiesBeforeTax contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">6814232</fsa:ProfitLossFromOrdinaryActivitiesBeforeTax><fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">3844746</fsa:ProfitLossFromOrdinaryOperatingActivities><fsa:ProfitLossFromOrdinaryOperatingActivities contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">5867866</fsa:ProfitLossFromOrdinaryOperatingActivities><fsa:PropertyPlantAndEquipment contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">319977</fsa:PropertyPlantAndEquipment><fsa:PropertyPlantAndEquipment contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">327674</fsa:PropertyPlantAndEquipment><fsa:ProposedDividendRecognisedInEquity contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">2500000</fsa:ProposedDividendRecognisedInEquity><fsa:ProposedDividendRecognisedInEquity contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">5000000</fsa:ProposedDividendRecognisedInEquity><fsa:Provisions contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">10800</fsa:Provisions><fsa:Provisions contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">8052</fsa:Provisions><fsa:ProvisionsForDeferredTax contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">10800</fsa:ProvisionsForDeferredTax><fsa:ProvisionsForDeferredTax contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">8052</fsa:ProvisionsForDeferredTax><fsa:RetainedEarnings contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">1756205</fsa:RetainedEarnings><fsa:RetainedEarnings contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">1195836</fsa:RetainedEarnings><fsa:SelectedElementsFromReportingClassC contextRef="ID_0" xml:lang="da">false</fsa:SelectedElementsFromReportingClassC><fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">5581538</fsa:ShorttermLiabilitiesOtherThanProvisions><fsa:ShorttermLiabilitiesOtherThanProvisions contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">1262069</fsa:ShorttermLiabilitiesOtherThanProvisions><fsa:ShorttermPayablesToGroupEnterprises contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">333384</fsa:ShorttermPayablesToGroupEnterprises><fsa:ShorttermPayablesToGroupEnterprises contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ShorttermPayablesToGroupEnterprises><fsa:ShorttermPrepaymentsReceivedFromCustomers contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">4232376</fsa:ShorttermPrepaymentsReceivedFromCustomers><fsa:ShorttermPrepaymentsReceivedFromCustomers contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ShorttermPrepaymentsReceivedFromCustomers><fsa:ShorttermReceivables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">107502</fsa:ShorttermReceivables><fsa:ShorttermReceivables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">3169457</fsa:ShorttermReceivables><fsa:ShorttermReceivablesDividendsFromGroupEnterprises contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ShorttermReceivablesDividendsFromGroupEnterprises><fsa:ShorttermReceivablesDividendsFromGroupEnterprises contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">2979362</fsa:ShorttermReceivablesDividendsFromGroupEnterprises><fsa:ShorttermTaxPayables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">928972</fsa:ShorttermTaxPayables><fsa:ShorttermTaxPayables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">1166770</fsa:ShorttermTaxPayables><fsa:ShorttermTradeReceivables contextRef="ID_6" xml:lang="da" unitRef="DKK" decimals="0">0</fsa:ShorttermTradeReceivables><fsa:ShorttermTradeReceivables contextRef="ID_7" xml:lang="da" unitRef="DKK" decimals="0">73077</fsa:ShorttermTradeReceivables><fsa:TaxExpense contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">931720</fsa:TaxExpense><fsa:TaxExpense contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">1285987</fsa:TaxExpense><fsa:TransferredToFromRetainedEarnings contextRef="ID_0" xml:lang="da" unitRef="DKK" decimals="0">-560368</fsa:TransferredToFromRetainedEarnings><fsa:TransferredToFromRetainedEarnings contextRef="ID_8" xml:lang="da" unitRef="DKK" decimals="0">-528245</fsa:TransferredToFromRetainedEarnings><gsd:AddressOfSubmittingEnterprisePostcodeAndTown contextRef="ID_0" xml:lang="da">Hørsholm, 2970</gsd:AddressOfSubmittingEnterprisePostcodeAndTown><gsd:AddressOfSubmittingEnterpriseStreetAndNumber contextRef="ID_0" xml:lang="da">Slotsmarken 18, 1.</gsd:AddressOfSubmittingEnterpriseStreetAndNumber><gsd:DateOfFoundationOfReportingEntity contextRef="ID_0" xml:lang="da">1967-03-22</gsd:DateOfFoundationOfReportingEntity><gsd:DateOfGeneralMeeting contextRef="ID_0" xml:lang="da">2024-01-22</gsd:DateOfGeneralMeeting><gsd:EmailOfReportingEntity contextRef="ID_0" xml:lang="da">chartering@acoe.dk</gsd:EmailOfReportingEntity><gsd:HomepageOfReportingEntity contextRef="ID_0" xml:lang="da">www.acoe.dk</gsd:HomepageOfReportingEntity><gsd:IdentificationNumberCvrOfReportingEntity contextRef="ID_0" xml:lang="da">56768718</gsd:IdentificationNumberCvrOfReportingEntity><gsd:IdentificationNumberCvrOfSubmittingEnterprise contextRef="ID_0" xml:lang="da">28108303</gsd:IdentificationNumberCvrOfSubmittingEnterprise><gsd:InformationOnTypeOfSubmittedReport contextRef="ID_0" xml:lang="da">Årsrapport</gsd:InformationOnTypeOfSubmittedReport><gsd:NameAndSurnameOfChairmanOfGeneralMeeting contextRef="ID_0" xml:lang="da">Lars Knudsen</gsd:NameAndSurnameOfChairmanOfGeneralMeeting><gsd:NameOfFinancialInstitution contextRef="ID_0" xml:lang="da">Danske Bank A/S og Jyske Bank A/S</gsd:NameOfFinancialInstitution><gsd:NameOfReportingEntity contextRef="ID_0" xml:lang="da">A. C. ØRSSLEFF CHARTERING A/S</gsd:NameOfReportingEntity><gsd:NameOfSubmittingEnterprise contextRef="ID_0" xml:lang="da">Gilfelt Revision ApS</gsd:NameOfSubmittingEnterprise><gsd:PrecedingReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2022-01-01</gsd:PrecedingReportingPeriodStartDate><gsd:PredingReportingPeriodEndDate contextRef="ID_0" xml:lang="da">2022-12-31</gsd:PredingReportingPeriodEndDate><gsd:RegisteredOfficeOfReportingEntity contextRef="ID_0" xml:lang="da">223, Hørsholm</gsd:RegisteredOfficeOfReportingEntity><gsd:ReportingPeriodEndDate contextRef="ID_0" xml:lang="da">2023-12-31</gsd:ReportingPeriodEndDate><gsd:ReportingPeriodStartDate contextRef="ID_0" xml:lang="da">2023-01-01</gsd:ReportingPeriodStartDate><gsd:TelephoneNumberOfReportingEntity contextRef="ID_0" xml:lang="da">45460000</gsd:TelephoneNumberOfReportingEntity><mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs contextRef="ID_0" xml:lang="da">Udviklingen i aktiviteter og økonomiske forhold
+Selskabets resultatopgørelse for regnskabsåret 01-01-2023 - 31-12-2023 udviser et resultat på kr. 3.060.368, og selskabets balance pr. 31-12-2023 udviser en balancesum på kr. 10.448.543, og en egenkapital på kr. 4.856.205.
+ , Selskabets resultatopgørelse for regnskabsåret 01-01-2023 - 31-12-2023 udviser et resultat på kr. 3.060.368, og selskabets balance pr. 31-12-2023 udviser en balancesum på kr. 10.448.543, og en egenkapital på kr. 4.856.205.
+ </mrv:DescriptionOfDevelopmentInActivitiesAndFinancialAffairs><mrv:DescriptionOfPrimaryActivitiesOfEntity contextRef="ID_0" xml:lang="da">Selskabets væsentligste aktiviteter
+Selskabets væsentligste aktiviteter består i ...
+ </mrv:DescriptionOfPrimaryActivitiesOfEntity><mrv:DescriptionOfSignificantChangesInBusinessAndEconomicConditions contextRef="ID_0" xml:lang="da">Væsentlige ændringer i selskabets aktiviteter og økonomiske forhold
+[Beskrivelse af væsentlige ændringer i selskabets aktiviteter og økonomiske forhold]
+ </mrv:DescriptionOfSignificantChangesInBusinessAndEconomicConditions><mrv:ManagementsReview contextRef="ID_0" xml:lang="da">Selskabets væsentligste aktiviteter
+Selskabets væsentligste aktiviteter består i ...
+ 
+Udviklingen i aktiviteter og økonomiske forhold
+Selskabets resultatopgørelse for regnskabsåret 01-01-2023 - 31-12-2023 udviser et resultat på kr. 3.060.368, og selskabets balance pr. 31-12-2023 udviser en balancesum på kr. 10.448.543, og en egenkapital på kr. 4.856.205.
+ 
+Væsentlige ændringer i selskabets aktiviteter og økonomiske forhold
+[Beskrivelse af væsentlige ændringer i selskabets aktiviteter og økonomiske forhold]
+ </mrv:ManagementsReview><sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement contextRef="ID_0" xml:lang="da">Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+ </sob:ConfirmationThatAnnualReportIsPresentedInAccordanceWithRequirementsProvidedForByLegislationAnyStandardsAndRequirementsProvidedByArticlesOfAssociationOrByAgreement><sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults contextRef="ID_0" xml:lang="da">Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31-12-2023 samt af resultatet af selskabets aktiviteter for regnskabsåret 01-01-2023 - 31-12-2023.
+ </sob:ConfirmationThatFinancialStatementGivesTrueAndFairViewOfAssetsLiabilitiesEquityFinancialPositionAndResults><sob:DateOfApprovalOfAnnualReport contextRef="ID_0" xml:lang="da">2024-01-22</sob:DateOfApprovalOfAnnualReport><sob:IdentificationOfApprovedAnnualReport contextRef="ID_0" xml:lang="da">Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 01-01-2023 - 31-12-2023 for A. C. ØRSSLEFF CHARTERING A/S.
+ </sob:IdentificationOfApprovedAnnualReport><sob:ManagementsStatementAboutManagementsReview contextRef="ID_0" xml:lang="da">Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.
+ </sob:ManagementsStatementAboutManagementsReview><sob:PlaceOfSignatureOfStatement contextRef="ID_0" xml:lang="da">Gilleleje</sob:PlaceOfSignatureOfStatement><sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting contextRef="ID_0" xml:lang="da">Årsrapporten indstilles til generalforsamlingens godkendelse.
+ </sob:RecommendationForApprovalOfAnnualReportByGeneralMeeting><sob:StatementByExecutiveAndSupervisoryBoards contextRef="ID_0" xml:lang="da">
+Ledelsen har dags dato behandlet og godkendt årsrapporten for regnskabsåret 01-01-2023 - 31-12-2023 for A. C. ØRSSLEFF CHARTERING A/S.
+ 
+Årsrapporten aflægges i overensstemmelse med årsregnskabsloven.
+ 
+Det er vores opfattelse, at årsregnskabet giver et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31-12-2023 samt af resultatet af selskabets aktiviteter for regnskabsåret 01-01-2023 - 31-12-2023.
+ 
+Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, beretningen omhandler.
+ 
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+ 
+ 
+Gilleleje, den 22-01-2024
+ 
+Direktion
+ 
+ 
+ 
+Lars Knudsen
+	 
+ 
+ 
+ 
+ 
+ 
+	 
+ 
+ 
+ 
+ 
+ 
+
+Direktør	 	 
+ 	 	 
+ 
+Bestyrelse
+ 
+ 
+ 
+Lars Knudsen
+	 
+ 
+ 
+ 
+ 
+Maria Kold Knudsen
+	 
+ 
+ 
+ 
+ 
+Karsten Kold
+
+Medlem	Medlem	Medlem
+</sob:StatementByExecutiveAndSupervisoryBoards></xbrli:xbrl>

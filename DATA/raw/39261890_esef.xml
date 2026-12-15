@@ -1,0 +1,953 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<xbrli:xbrl xmlns:xbrli="http://www.xbrl.org/2003/instance"
+            xmlns="http://www.w3.org/1999/xhtml"
+            xmlns:arr="http://xbrl.dcca.dk/arr"
+            xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2022-02-16"
+            xmlns:cmn="http://xbrl.dcca.dk/cmn"
+            xmlns:sob="http://xbrl.dcca.dk/sob"
+            xmlns:link="http://www.xbrl.org/2003/linkbase"
+            xmlns:eurowindenergi="https://eurowindenergi.com"
+            xmlns:ifrs-full="https://xbrl.ifrs.org/taxonomy/2024-03-27/ifrs-full"
+            xmlns:iso4217="http://www.xbrl.org/2003/iso4217"
+            xmlns:ix="http://www.xbrl.org/2013/inlineXBRL"
+            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns:mrv="http://xbrl.dcca.dk/mrv"
+            xmlns:fsa="http://xbrl.dcca.dk/fsa"
+            xmlns:xbrldi="http://xbrl.org/2006/xbrldi"
+            xmlns:gsd="http://xbrl.dcca.dk/gsd"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            xml:lang="en">
+   <link:schemaRef xlink:href="https://eurowindenergi.com/eurowindenergi-2025-12-31.xsd"
+                   xlink:type="simple"
+                   xml:lang="en"/>
+   <xbrli:context id="ctx11">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx12">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx13">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx14">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx19">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:IssuedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx20">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx15">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfCashFlowHedgesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx16">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfExchangeDifferencesOnTranslationMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx21">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:EquityAttributableToOwnersOfParentMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx17">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">eurowindenergi:HybridCapitalHoldersMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx18">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:NoncontrollingInterestsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx22">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx27">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:IssuedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx28">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx23">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfCashFlowHedgesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx24">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfExchangeDifferencesOnTranslationMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx29">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:EquityAttributableToOwnersOfParentMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx25">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">eurowindenergi:HybridCapitalHoldersMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx26">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2025-01-01</xbrli:startDate>
+         <xbrli:endDate>2025-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:NoncontrollingInterestsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx36">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:EquityAttributableToOwnersOfParentMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx32">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">eurowindenergi:HybridCapitalHoldersMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx33">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:NoncontrollingInterestsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx34">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:IssuedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx35">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx30">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfCashFlowHedgesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx31">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2025-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfExchangeDifferencesOnTranslationMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx41">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:IssuedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx42">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx37">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfCashFlowHedgesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx38">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfExchangeDifferencesOnTranslationMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx43">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:EquityAttributableToOwnersOfParentMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx39">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">eurowindenergi:HybridCapitalHoldersMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx40">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:NoncontrollingInterestsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx44">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-30</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:context id="ctx49">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:IssuedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx50">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx45">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfCashFlowHedgesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx46">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfExchangeDifferencesOnTranslationMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx51">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:EquityAttributableToOwnersOfParentMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx47">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">eurowindenergi:HybridCapitalHoldersMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx48">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:startDate>2024-07-01</xbrli:startDate>
+         <xbrli:endDate>2024-12-31</xbrli:endDate>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:NoncontrollingInterestsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx57">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:RetainedEarningsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx58">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:EquityAttributableToOwnersOfParentMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx55">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:NoncontrollingInterestsMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx54">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">eurowindenergi:HybridCapitalHoldersMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx56">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:IssuedCapitalMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx52">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfCashFlowHedgesMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx53">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-12-31</xbrli:instant>
+      </xbrli:period>
+      <xbrli:scenario>
+         <xbrldi:explicitMember dimension="ifrs-full:ComponentsOfEquityAxis">ifrs-full:ReserveOfExchangeDifferencesOnTranslationMember</xbrldi:explicitMember>
+      </xbrli:scenario>
+   </xbrli:context>
+   <xbrli:context id="ctx59">
+      <xbrli:entity>
+         <xbrli:identifier scheme="http://standards.iso.org/iso/17442">213800Z925PJEJVWO668</xbrli:identifier>
+      </xbrli:entity>
+      <xbrli:period>
+         <xbrli:instant>2024-06-30</xbrli:instant>
+      </xbrli:period>
+   </xbrli:context>
+   <xbrli:unit id="vEUR">
+      <xbrli:measure>iso4217:EUR</xbrli:measure>
+   </xbrli:unit>
+   <ifrs-full:Revenue contextRef="ctx11" decimals="-3" id="fact4451" unitRef="vEUR">201535000</ifrs-full:Revenue>
+   <eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesCoreBusiness contextRef="ctx11" decimals="-3" id="fact4452" unitRef="vEUR">5068000</eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesCoreBusiness>
+   <ifrs-full:Revenue contextRef="ctx12" decimals="-3" id="fact4512" unitRef="vEUR">99401000</ifrs-full:Revenue>
+   <eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesCoreBusiness contextRef="ctx12" decimals="-3" id="fact4513" unitRef="vEUR">1704000</eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesCoreBusiness>
+   <ifrs-full:OtherOperatingIncomeExpense contextRef="ctx11" decimals="-3" id="fact4453" unitRef="vEUR">22484000</ifrs-full:OtherOperatingIncomeExpense>
+   <ifrs-full:CostOfSales contextRef="ctx11" decimals="-3" id="fact4454" unitRef="vEUR">46586000</ifrs-full:CostOfSales>
+   <ifrs-full:EmployeeBenefitsExpense contextRef="ctx11" decimals="-3" id="fact4455" unitRef="vEUR">37274000</ifrs-full:EmployeeBenefitsExpense>
+   <ifrs-full:OtherExpenseByNature contextRef="ctx11" decimals="-3" id="fact4456" unitRef="vEUR">28129000</ifrs-full:OtherExpenseByNature>
+   <eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda contextRef="ctx11" decimals="-3" id="fact4457" unitRef="vEUR">117098000</eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda>
+   <ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss contextRef="ctx11" decimals="-3" id="fact4459" unitRef="vEUR">73819000</ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss>
+   <ifrs-full:ProfitLossFromOperatingActivities contextRef="ctx11" decimals="-3" id="fact4460" unitRef="vEUR">43279000</ifrs-full:ProfitLossFromOperatingActivities>
+   <eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesNonCoreBusiness contextRef="ctx11" decimals="-3" id="fact4461" unitRef="vEUR">-93000</eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesNonCoreBusiness>
+   <ifrs-full:OtherOperatingIncomeExpense contextRef="ctx12" decimals="-3" id="fact4514" unitRef="vEUR">151169000</ifrs-full:OtherOperatingIncomeExpense>
+   <ifrs-full:CostOfSales contextRef="ctx12" decimals="-3" id="fact4515" unitRef="vEUR">23771000</ifrs-full:CostOfSales>
+   <ifrs-full:EmployeeBenefitsExpense contextRef="ctx12" decimals="-3" id="fact4516" unitRef="vEUR">16738000</ifrs-full:EmployeeBenefitsExpense>
+   <ifrs-full:OtherExpenseByNature contextRef="ctx12" decimals="-3" id="fact4517" unitRef="vEUR">11181000</ifrs-full:OtherExpenseByNature>
+   <eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda contextRef="ctx12" decimals="-3" id="fact4518" unitRef="vEUR">200584000</eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda>
+   <ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss contextRef="ctx12" decimals="-3" id="fact4520" unitRef="vEUR">37566000</ifrs-full:DepreciationAmortisationAndImpairmentLossReversalOfImpairmentLossRecognisedInProfitOrLoss>
+   <ifrs-full:ProfitLossFromOperatingActivities contextRef="ctx12" decimals="-3" id="fact4521" unitRef="vEUR">163018000</ifrs-full:ProfitLossFromOperatingActivities>
+   <eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesNonCoreBusiness contextRef="ctx12" decimals="-3" id="fact4522" unitRef="vEUR">-10133000</eurowindenergi:ResultsFromInvestmentsInAssociatesAndJointVenturesNonCoreBusiness>
+   <ifrs-full:OtherFinanceIncome contextRef="ctx12" decimals="-3" id="fact4523" unitRef="vEUR">11159000</ifrs-full:OtherFinanceIncome>
+   <ifrs-full:OtherFinanceIncome contextRef="ctx11" decimals="-3" id="fact4462" unitRef="vEUR">20226000</ifrs-full:OtherFinanceIncome>
+   <ifrs-full:OtherFinanceCost contextRef="ctx11" decimals="-3" id="fact4463" unitRef="vEUR">69417000</ifrs-full:OtherFinanceCost>
+   <ifrs-full:ProfitLossBeforeTax contextRef="ctx11" decimals="-3" id="fact4464" unitRef="vEUR">-6005000</ifrs-full:ProfitLossBeforeTax>
+   <ifrs-full:IncomeTaxExpenseContinuingOperations contextRef="ctx11" decimals="-3" id="fact4465" unitRef="vEUR">-1697000</ifrs-full:IncomeTaxExpenseContinuingOperations>
+   <ifrs-full:OtherFinanceCost contextRef="ctx12" decimals="-3" id="fact4524" unitRef="vEUR">34034000</ifrs-full:OtherFinanceCost>
+   <ifrs-full:ProfitLossBeforeTax contextRef="ctx12" decimals="-3" id="fact4525" unitRef="vEUR">130010000</ifrs-full:ProfitLossBeforeTax>
+   <ifrs-full:IncomeTaxExpenseContinuingOperations contextRef="ctx12" decimals="-3" id="fact4526" unitRef="vEUR">28472000</ifrs-full:IncomeTaxExpenseContinuingOperations>
+   <ifrs-full:ProfitLoss contextRef="ctx12" decimals="-3" id="fact4527" unitRef="vEUR">101538000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx11" decimals="-3" id="fact4466" unitRef="vEUR">-4308000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLossAttributableToOwnersOfParent contextRef="ctx11" decimals="-3" id="fact4470" unitRef="vEUR">-23440000</ifrs-full:ProfitLossAttributableToOwnersOfParent>
+   <eurowindenergi:ProfitLossAttributableTpHybridCapitalHoldersInterests contextRef="ctx11" decimals="-3" id="fact4471" unitRef="vEUR">6250000</eurowindenergi:ProfitLossAttributableTpHybridCapitalHoldersInterests>
+   <ifrs-full:ProfitLossAttributableToOwnersOfParent contextRef="ctx12" decimals="-3" id="fact4531" unitRef="vEUR">95078000</ifrs-full:ProfitLossAttributableToOwnersOfParent>
+   <eurowindenergi:ProfitLossAttributableTpHybridCapitalHoldersInterests contextRef="ctx12" decimals="-3" id="fact4532" unitRef="vEUR">3151000</eurowindenergi:ProfitLossAttributableTpHybridCapitalHoldersInterests>
+   <ifrs-full:ProfitLossAttributableToNoncontrollingInterests contextRef="ctx11" decimals="-3" id="fact4472" unitRef="vEUR">12882000</ifrs-full:ProfitLossAttributableToNoncontrollingInterests>
+   <ifrs-full:ProfitLoss contextRef="ctx11" decimals="-3" id="fact4467" unitRef="vEUR">-4308000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLossAttributableToNoncontrollingInterests contextRef="ctx12" decimals="-3" id="fact4533" unitRef="vEUR">3309000</ifrs-full:ProfitLossAttributableToNoncontrollingInterests>
+   <ifrs-full:ProfitLoss contextRef="ctx12" decimals="-3" id="fact4528" unitRef="vEUR">101538000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx11" decimals="-3" id="fact4468" unitRef="vEUR">-4308000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx12" decimals="-3" id="fact4529" unitRef="vEUR">101538000</ifrs-full:ProfitLoss>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx11" decimals="-3" id="fact4473" unitRef="vEUR">-8171000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx11" decimals="-3" id="fact4475" unitRef="vEUR">4977000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx12" decimals="-3" id="fact4534" unitRef="vEUR">2622000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx12" decimals="-3" id="fact4536" unitRef="vEUR">-2925000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx12" decimals="-3" id="fact4538" unitRef="vEUR">-643000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx11" decimals="-3" id="fact4477" unitRef="vEUR">1423000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx11" decimals="-3" id="fact4479" unitRef="vEUR">-8925000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx12" decimals="-3" id="fact4540" unitRef="vEUR">101878000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncomeAttributableToOwnersOfParent contextRef="ctx11" decimals="-3" id="fact4481" unitRef="vEUR">-26567000</ifrs-full:ComprehensiveIncomeAttributableToOwnersOfParent>
+   <eurowindenergi:ComprehensiveIncomeAttributableToHybridCapitalHolders contextRef="ctx11" decimals="-3" id="fact4482" unitRef="vEUR">6250000</eurowindenergi:ComprehensiveIncomeAttributableToHybridCapitalHolders>
+   <ifrs-full:ComprehensiveIncomeAttributableToOwnersOfParent contextRef="ctx12" decimals="-3" id="fact4542" unitRef="vEUR">95418000</ifrs-full:ComprehensiveIncomeAttributableToOwnersOfParent>
+   <eurowindenergi:ComprehensiveIncomeAttributableToHybridCapitalHolders contextRef="ctx12" decimals="-3" id="fact4543" unitRef="vEUR">3151000</eurowindenergi:ComprehensiveIncomeAttributableToHybridCapitalHolders>
+   <ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests contextRef="ctx11" decimals="-3" id="fact4483" unitRef="vEUR">11392000</ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests>
+   <ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests contextRef="ctx12" decimals="-3" id="fact4544" unitRef="vEUR">3309000</ifrs-full:ComprehensiveIncomeAttributableToNoncontrollingInterests>
+   <ifrs-full:IntangibleAssetsOtherThanGoodwill contextRef="ctx13" decimals="-3" id="fact4574" unitRef="vEUR">8651000</ifrs-full:IntangibleAssetsOtherThanGoodwill>
+   <ifrs-full:IntangibleAssetsOtherThanGoodwill contextRef="ctx14" decimals="-3" id="fact4627" unitRef="vEUR">6291000</ifrs-full:IntangibleAssetsOtherThanGoodwill>
+   <ifrs-full:IntangibleAssetsOtherThanGoodwill contextRef="ctx13" decimals="-3" id="fact4575" unitRef="vEUR">8651000</ifrs-full:IntangibleAssetsOtherThanGoodwill>
+   <ifrs-full:IntangibleAssetsOtherThanGoodwill contextRef="ctx14" decimals="-3" id="fact4628" unitRef="vEUR">6291000</ifrs-full:IntangibleAssetsOtherThanGoodwill>
+   <eurowindenergi:RenewableEnergyAssetsInOperation contextRef="ctx13" decimals="-3" id="fact4576" unitRef="vEUR">1218677000</eurowindenergi:RenewableEnergyAssetsInOperation>
+   <eurowindenergi:RenewableEnergyAssetsUnderConstruction contextRef="ctx13" decimals="-3" id="fact4577" unitRef="vEUR">396467000</eurowindenergi:RenewableEnergyAssetsUnderConstruction>
+   <eurowindenergi:RenewableEnergyAssetsUnderDevelopment contextRef="ctx13" decimals="-3" id="fact4578" unitRef="vEUR">188903000</eurowindenergi:RenewableEnergyAssetsUnderDevelopment>
+   <ifrs-full:LandAndBuildings contextRef="ctx13" decimals="-3" id="fact4579" unitRef="vEUR">97541000</ifrs-full:LandAndBuildings>
+   <eurowindenergi:RenewableEnergyAssetsInOperation contextRef="ctx14" decimals="-3" id="fact4629" unitRef="vEUR">1199080000</eurowindenergi:RenewableEnergyAssetsInOperation>
+   <eurowindenergi:RenewableEnergyAssetsUnderConstruction contextRef="ctx14" decimals="-3" id="fact4630" unitRef="vEUR">239923000</eurowindenergi:RenewableEnergyAssetsUnderConstruction>
+   <eurowindenergi:RenewableEnergyAssetsUnderDevelopment contextRef="ctx14" decimals="-3" id="fact4631" unitRef="vEUR">135472000</eurowindenergi:RenewableEnergyAssetsUnderDevelopment>
+   <ifrs-full:LandAndBuildings contextRef="ctx14" decimals="-3" id="fact4632" unitRef="vEUR">94802000</ifrs-full:LandAndBuildings>
+   <ifrs-full:OtherPropertyPlantAndEquipment contextRef="ctx13" decimals="-3" id="fact4580" unitRef="vEUR">5834000</ifrs-full:OtherPropertyPlantAndEquipment>
+   <ifrs-full:OtherPropertyPlantAndEquipment contextRef="ctx14" decimals="-3" id="fact4633" unitRef="vEUR">8630000</ifrs-full:OtherPropertyPlantAndEquipment>
+   <ifrs-full:RightofuseAssets contextRef="ctx13" decimals="-3" id="fact4581" unitRef="vEUR">76037000</ifrs-full:RightofuseAssets>
+   <ifrs-full:RightofuseAssets contextRef="ctx14" decimals="-3" id="fact4634" unitRef="vEUR">67066000</ifrs-full:RightofuseAssets>
+   <ifrs-full:PropertyPlantAndEquipmentIncludingRightofuseAssets contextRef="ctx13" decimals="-3" id="fact4582" unitRef="vEUR">1983459000</ifrs-full:PropertyPlantAndEquipmentIncludingRightofuseAssets>
+   <ifrs-full:PropertyPlantAndEquipmentIncludingRightofuseAssets contextRef="ctx14" decimals="-3" id="fact4635" unitRef="vEUR">1744973000</ifrs-full:PropertyPlantAndEquipmentIncludingRightofuseAssets>
+   <ifrs-full:InvestmentsInSubsidiariesJointVenturesAndAssociates contextRef="ctx13" decimals="-3" id="fact4583" unitRef="vEUR">273869000</ifrs-full:InvestmentsInSubsidiariesJointVenturesAndAssociates>
+   <ifrs-full:InvestmentAccountedForUsingEquityMethod contextRef="ctx13" decimals="-3" id="fact4584" unitRef="vEUR">3395000</ifrs-full:InvestmentAccountedForUsingEquityMethod>
+   <ifrs-full:InvestmentsInSubsidiariesJointVenturesAndAssociates contextRef="ctx14" decimals="-3" id="fact4636" unitRef="vEUR">291425000</ifrs-full:InvestmentsInSubsidiariesJointVenturesAndAssociates>
+   <ifrs-full:InvestmentAccountedForUsingEquityMethod contextRef="ctx14" decimals="-3" id="fact4637" unitRef="vEUR">4778000</ifrs-full:InvestmentAccountedForUsingEquityMethod>
+   <ifrs-full:DeferredTaxAssets contextRef="ctx14" decimals="0" id="fact4638" unitRef="vEUR">0</ifrs-full:DeferredTaxAssets>
+   <ifrs-full:DeferredTaxAssets contextRef="ctx13" decimals="-3" id="fact4585" unitRef="vEUR">4868000</ifrs-full:DeferredTaxAssets>
+   <ifrs-full:OtherNoncurrentFinancialAssets contextRef="ctx13" decimals="-3" id="fact4586" unitRef="vEUR">9443000</ifrs-full:OtherNoncurrentFinancialAssets>
+   <ifrs-full:OtherNoncurrentFinancialAssets contextRef="ctx14" decimals="-3" id="fact4639" unitRef="vEUR">1108000</ifrs-full:OtherNoncurrentFinancialAssets>
+   <ifrs-full:NoncurrentAssets contextRef="ctx14" decimals="-3" id="fact4640" unitRef="vEUR">297311000</ifrs-full:NoncurrentAssets>
+   <ifrs-full:NoncurrentAssets contextRef="ctx13" decimals="-3" id="fact4587" unitRef="vEUR">291575000</ifrs-full:NoncurrentAssets>
+   <ifrs-full:CurrentTradeReceivables contextRef="ctx13" decimals="-3" id="fact4588" unitRef="vEUR">34133000</ifrs-full:CurrentTradeReceivables>
+   <ifrs-full:CurrentPrepayments contextRef="ctx13" decimals="-3" id="fact4589" unitRef="vEUR">11786000</ifrs-full:CurrentPrepayments>
+   <ifrs-full:CurrentTradeReceivables contextRef="ctx14" decimals="-3" id="fact4641" unitRef="vEUR">21927000</ifrs-full:CurrentTradeReceivables>
+   <ifrs-full:CurrentPrepayments contextRef="ctx14" decimals="-3" id="fact4642" unitRef="vEUR">8728000</ifrs-full:CurrentPrepayments>
+   <ifrs-full:TradeAndOtherCurrentReceivablesDueFromRelatedParties contextRef="ctx13" decimals="-3" id="fact4590" unitRef="vEUR">73698000</ifrs-full:TradeAndOtherCurrentReceivablesDueFromRelatedParties>
+   <ifrs-full:TradeAndOtherCurrentReceivablesDueFromRelatedParties contextRef="ctx14" decimals="-3" id="fact4643" unitRef="vEUR">66302000</ifrs-full:TradeAndOtherCurrentReceivablesDueFromRelatedParties>
+   <ifrs-full:OtherCurrentFinancialAssets contextRef="ctx14" decimals="-3" id="fact4644" unitRef="vEUR">73448000</ifrs-full:OtherCurrentFinancialAssets>
+   <ifrs-full:CashAndCashEquivalents contextRef="ctx14" decimals="-3" id="fact4645" unitRef="vEUR">231677000</ifrs-full:CashAndCashEquivalents>
+   <ifrs-full:CurrentAssets contextRef="ctx14" decimals="-3" id="fact4646" unitRef="vEUR">402082000</ifrs-full:CurrentAssets>
+   <ifrs-full:OtherCurrentFinancialAssets contextRef="ctx13" decimals="-3" id="fact4591" unitRef="vEUR">76899000</ifrs-full:OtherCurrentFinancialAssets>
+   <ifrs-full:CashAndCashEquivalents contextRef="ctx13" decimals="-3" id="fact4592" unitRef="vEUR">165924000</ifrs-full:CashAndCashEquivalents>
+   <ifrs-full:CurrentAssets contextRef="ctx13" decimals="-3" id="fact4593" unitRef="vEUR">362440000</ifrs-full:CurrentAssets>
+   <ifrs-full:Assets contextRef="ctx13" decimals="-3" id="fact4594" unitRef="vEUR">2646125000</ifrs-full:Assets>
+   <ifrs-full:Assets contextRef="ctx14" decimals="-3" id="fact4647" unitRef="vEUR">2450657000</ifrs-full:Assets>
+   <ifrs-full:IssuedCapital contextRef="ctx13" decimals="-3" id="fact4595" unitRef="vEUR">224000</ifrs-full:IssuedCapital>
+   <ifrs-full:IssuedCapital contextRef="ctx14" decimals="-3" id="fact4648" unitRef="vEUR">224000</ifrs-full:IssuedCapital>
+   <ifrs-full:OtherReserves contextRef="ctx13" decimals="-3" id="fact4596" unitRef="vEUR">610268000</ifrs-full:OtherReserves>
+   <ifrs-full:OtherReserves contextRef="ctx14" decimals="-3" id="fact4649" unitRef="vEUR">639520000</ifrs-full:OtherReserves>
+   <ifrs-full:EquityAttributableToOwnersOfParent contextRef="ctx14" decimals="-3" id="fact4650" unitRef="vEUR">639744000</ifrs-full:EquityAttributableToOwnersOfParent>
+   <eurowindenergi:HybridCapitalHolders contextRef="ctx14" decimals="-3" id="fact4651" unitRef="vEUR">112116000</eurowindenergi:HybridCapitalHolders>
+   <ifrs-full:EquityAttributableToOwnersOfParent contextRef="ctx13" decimals="-3" id="fact4597" unitRef="vEUR">610492000</ifrs-full:EquityAttributableToOwnersOfParent>
+   <eurowindenergi:HybridCapitalHolders contextRef="ctx13" decimals="-3" id="fact4598" unitRef="vEUR">112116000</eurowindenergi:HybridCapitalHolders>
+   <ifrs-full:NoncontrollingInterests contextRef="ctx13" decimals="-3" id="fact4599" unitRef="vEUR">44533000</ifrs-full:NoncontrollingInterests>
+   <ifrs-full:Equity contextRef="ctx13" decimals="-3" id="fact4600" unitRef="vEUR">767141000</ifrs-full:Equity>
+   <ifrs-full:NoncontrollingInterests contextRef="ctx14" decimals="-3" id="fact4652" unitRef="vEUR">40427000</ifrs-full:NoncontrollingInterests>
+   <ifrs-full:Equity contextRef="ctx14" decimals="-3" id="fact4653" unitRef="vEUR">792287000</ifrs-full:Equity>
+   <ifrs-full:SubordinatedLiabilities contextRef="ctx13" decimals="-3" id="fact4602" unitRef="vEUR">346848000</ifrs-full:SubordinatedLiabilities>
+   <ifrs-full:NoncurrentPayablesToRelatedParties contextRef="ctx13" decimals="-3" id="fact4603" unitRef="vEUR">132131000</ifrs-full:NoncurrentPayablesToRelatedParties>
+   <ifrs-full:SubordinatedLiabilities contextRef="ctx14" decimals="-3" id="fact4655" unitRef="vEUR">246914000</ifrs-full:SubordinatedLiabilities>
+   <ifrs-full:NoncurrentPayablesToRelatedParties contextRef="ctx14" decimals="-3" id="fact4656" unitRef="vEUR">101793000</ifrs-full:NoncurrentPayablesToRelatedParties>
+   <eurowindenergi:ProjectDebtNonCurrent contextRef="ctx14" decimals="-3" id="fact4657" unitRef="vEUR">806458000</eurowindenergi:ProjectDebtNonCurrent>
+   <ifrs-full:NoncurrentLeaseLiabilities contextRef="ctx14" decimals="-3" id="fact4658" unitRef="vEUR">43638000</ifrs-full:NoncurrentLeaseLiabilities>
+   <ifrs-full:OtherLongtermProvisions contextRef="ctx14" decimals="-3" id="fact4659" unitRef="vEUR">14721000</ifrs-full:OtherLongtermProvisions>
+   <eurowindenergi:ProjectDebtNonCurrent contextRef="ctx13" decimals="-3" id="fact4604" unitRef="vEUR">910448000</eurowindenergi:ProjectDebtNonCurrent>
+   <ifrs-full:NoncurrentLeaseLiabilities contextRef="ctx13" decimals="-3" id="fact4605" unitRef="vEUR">52397000</ifrs-full:NoncurrentLeaseLiabilities>
+   <ifrs-full:OtherLongtermProvisions contextRef="ctx13" decimals="-3" id="fact4606" unitRef="vEUR">14434000</ifrs-full:OtherLongtermProvisions>
+   <ifrs-full:OtherNoncurrentFinancialLiabilities contextRef="ctx13" decimals="-3" id="fact4607" unitRef="vEUR">927000</ifrs-full:OtherNoncurrentFinancialLiabilities>
+   <ifrs-full:OtherNoncurrentFinancialLiabilities contextRef="ctx14" decimals="-3" id="fact4660" unitRef="vEUR">1518000</ifrs-full:OtherNoncurrentFinancialLiabilities>
+   <ifrs-full:DeferredTaxLiabilities contextRef="ctx13" decimals="-3" id="fact4608" unitRef="vEUR">98057000</ifrs-full:DeferredTaxLiabilities>
+   <ifrs-full:NoncurrentLiabilities contextRef="ctx13" decimals="-3" id="fact4609" unitRef="vEUR">1555242000</ifrs-full:NoncurrentLiabilities>
+   <ifrs-full:DeferredTaxLiabilities contextRef="ctx14" decimals="-3" id="fact4661" unitRef="vEUR">103692000</ifrs-full:DeferredTaxLiabilities>
+   <ifrs-full:NoncurrentLiabilities contextRef="ctx14" decimals="-3" id="fact4662" unitRef="vEUR">1318734000</ifrs-full:NoncurrentLiabilities>
+   <ifrs-full:TradeAndOtherCurrentPayablesToRelatedParties contextRef="ctx13" decimals="-3" id="fact4610" unitRef="vEUR">136581000</ifrs-full:TradeAndOtherCurrentPayablesToRelatedParties>
+   <eurowindenergi:ProjectDebtCurrent contextRef="ctx13" decimals="-3" id="fact4611" unitRef="vEUR">75257000</eurowindenergi:ProjectDebtCurrent>
+   <ifrs-full:CurrentLeaseLiabilities contextRef="ctx13" decimals="-3" id="fact4612" unitRef="vEUR">7524000</ifrs-full:CurrentLeaseLiabilities>
+   <ifrs-full:TradeAndOtherCurrentPayablesToRelatedParties contextRef="ctx14" decimals="-3" id="fact4663" unitRef="vEUR">115987000</ifrs-full:TradeAndOtherCurrentPayablesToRelatedParties>
+   <eurowindenergi:ProjectDebtCurrent contextRef="ctx14" decimals="-3" id="fact4664" unitRef="vEUR">135602000</eurowindenergi:ProjectDebtCurrent>
+   <ifrs-full:CurrentLeaseLiabilities contextRef="ctx14" decimals="-3" id="fact4665" unitRef="vEUR">6136000</ifrs-full:CurrentLeaseLiabilities>
+   <ifrs-full:OtherShorttermProvisions contextRef="ctx13" decimals="-3" id="fact4613" unitRef="vEUR">427000</ifrs-full:OtherShorttermProvisions>
+   <ifrs-full:OtherShorttermProvisions contextRef="ctx14" decimals="0" id="fact4666" unitRef="vEUR">0</ifrs-full:OtherShorttermProvisions>
+   <ifrs-full:TradeAndOtherCurrentPayables contextRef="ctx13" decimals="-3" id="fact4614" unitRef="vEUR">59475000</ifrs-full:TradeAndOtherCurrentPayables>
+   <ifrs-full:OtherCurrentFinancialLiabilities contextRef="ctx13" decimals="-3" id="fact4615" unitRef="vEUR">35662000</ifrs-full:OtherCurrentFinancialLiabilities>
+   <eurowindenergi:PayablesAssociatesAndJointVenture contextRef="ctx13" decimals="-3" id="fact4616" unitRef="vEUR">6777000</eurowindenergi:PayablesAssociatesAndJointVenture>
+   <ifrs-full:TradeAndOtherCurrentPayables contextRef="ctx14" decimals="-3" id="fact4667" unitRef="vEUR">38563000</ifrs-full:TradeAndOtherCurrentPayables>
+   <ifrs-full:OtherCurrentFinancialLiabilities contextRef="ctx14" decimals="-3" id="fact4668" unitRef="vEUR">29231000</ifrs-full:OtherCurrentFinancialLiabilities>
+   <eurowindenergi:PayablesAssociatesAndJointVenture contextRef="ctx14" decimals="-3" id="fact4669" unitRef="vEUR">9098000</eurowindenergi:PayablesAssociatesAndJointVenture>
+   <ifrs-full:CurrentProvisions contextRef="ctx14" decimals="-3" id="fact4670" unitRef="vEUR">5019000</ifrs-full:CurrentProvisions>
+   <ifrs-full:CurrentProvisions contextRef="ctx13" decimals="0" id="fact4617" unitRef="vEUR">0</ifrs-full:CurrentProvisions>
+   <ifrs-full:CurrentTaxLiabilitiesCurrent contextRef="ctx13" decimals="-3" id="fact4618" unitRef="vEUR">2039000</ifrs-full:CurrentTaxLiabilitiesCurrent>
+   <ifrs-full:CurrentTaxLiabilitiesCurrent contextRef="ctx14" decimals="0" id="fact4671" unitRef="vEUR">0</ifrs-full:CurrentTaxLiabilitiesCurrent>
+   <ifrs-full:CurrentLiabilities contextRef="ctx13" decimals="-3" id="fact4619" unitRef="vEUR">323742000</ifrs-full:CurrentLiabilities>
+   <ifrs-full:Liabilities contextRef="ctx13" decimals="-3" id="fact4620" unitRef="vEUR">1878984000</ifrs-full:Liabilities>
+   <ifrs-full:CurrentLiabilities contextRef="ctx14" decimals="-3" id="fact4672" unitRef="vEUR">339636000</ifrs-full:CurrentLiabilities>
+   <ifrs-full:Liabilities contextRef="ctx14" decimals="-3" id="fact4673" unitRef="vEUR">1658370000</ifrs-full:Liabilities>
+   <ifrs-full:EquityAndLiabilities contextRef="ctx13" decimals="-3" id="fact4621" unitRef="vEUR">2646125000</ifrs-full:EquityAndLiabilities>
+   <ifrs-full:EquityAndLiabilities contextRef="ctx14" decimals="-3" id="fact4674" unitRef="vEUR">2450657000</ifrs-full:EquityAndLiabilities>
+   <ifrs-full:Equity contextRef="ctx19" decimals="-3" id="fact4684" unitRef="vEUR">224000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx20" decimals="-3" id="fact4685" unitRef="vEUR">630983000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx15" decimals="-3" id="fact4680" unitRef="vEUR">2021000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx16" decimals="-3" id="fact4681" unitRef="vEUR">6516000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx21" decimals="-3" id="fact4686" unitRef="vEUR">639744000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx17" decimals="-3" id="fact4682" unitRef="vEUR">112116000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx18" decimals="-3" id="fact4683" unitRef="vEUR">40427000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx22" decimals="-3" id="fact4687" unitRef="vEUR">792287000</ifrs-full:Equity>
+   <ifrs-full:ProfitLoss contextRef="ctx27" decimals="0" id="fact4724" unitRef="vEUR">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx28" decimals="-3" id="fact4733" unitRef="vEUR">-23440000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx23" decimals="0" id="fact4689" unitRef="vEUR">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx24" decimals="0" id="fact4698" unitRef="vEUR">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx29" decimals="-3" id="fact4742" unitRef="vEUR">-23440000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx25" decimals="-3" id="fact4707" unitRef="vEUR">6250000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx26" decimals="-3" id="fact4716" unitRef="vEUR">12882000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx11" decimals="-3" id="fact4469" unitRef="vEUR">-4308000</ifrs-full:ProfitLoss>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx27" decimals="0" id="fact4725" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx27" decimals="0" id="fact4726" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx27" decimals="0" id="fact4727" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx27" decimals="0" id="fact4728" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx28" decimals="0" id="fact4734" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx28" decimals="0" id="fact4735" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx28" decimals="0" id="fact4736" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx28" decimals="0" id="fact4737" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx23" decimals="0" id="fact4690" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx23" decimals="-3" id="fact4691" unitRef="vEUR">6467000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx23" decimals="-3" id="fact4692" unitRef="vEUR">1423000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx24" decimals="-3" id="fact4699" unitRef="vEUR">-8171000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx29" decimals="-3" id="fact4743" unitRef="vEUR">-8171000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx29" decimals="-3" id="fact4744" unitRef="vEUR">6467000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx29" decimals="-3" id="fact4745" unitRef="vEUR">1423000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx29" decimals="-3" id="fact4746" unitRef="vEUR">-3127000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx25" decimals="0" id="fact4708" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx25" decimals="0" id="fact4709" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx25" decimals="0" id="fact4710" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx25" decimals="0" id="fact4711" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx26" decimals="0" id="fact4717" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx26" decimals="-3" id="fact4718" unitRef="vEUR">-1490000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx11" decimals="-3" id="fact4474" unitRef="vEUR">-8171000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx11" decimals="-3" id="fact4476" unitRef="vEUR">4977000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx24" decimals="0" id="fact4700" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx24" decimals="0" id="fact4701" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx11" decimals="-3" id="fact4478" unitRef="vEUR">1423000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx11" decimals="-3" id="fact4484" unitRef="vEUR">-4617000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx23" decimals="-3" id="fact4693" unitRef="vEUR">5044000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx24" decimals="-3" id="fact4702" unitRef="vEUR">-8171000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx26" decimals="-3" id="fact4719" unitRef="vEUR">-1490000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx27" decimals="0" id="fact4729" unitRef="vEUR">0</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx28" decimals="-3" id="fact4738" unitRef="vEUR">-23440000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx23" decimals="-3" id="fact4694" unitRef="vEUR">5044000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx24" decimals="-3" id="fact4703" unitRef="vEUR">-8171000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx29" decimals="-3" id="fact4747" unitRef="vEUR">-26567000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx25" decimals="-3" id="fact4712" unitRef="vEUR">6250000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx26" decimals="-3" id="fact4720" unitRef="vEUR">11392000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx11" decimals="-3" id="fact4480" unitRef="vEUR">-8925000</ifrs-full:ComprehensiveIncome>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx27" decimals="0" id="fact4730" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx28" decimals="0" id="fact4739" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx28" decimals="-3" id="fact4740" unitRef="vEUR">2685000</ifrs-full:DividendsPaid>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx23" decimals="0" id="fact4695" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx24" decimals="0" id="fact4704" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx29" decimals="0" id="fact4748" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx29" decimals="-3" id="fact4749" unitRef="vEUR">2685000</ifrs-full:DividendsPaid>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx25" decimals="-3" id="fact4713" unitRef="vEUR">-6250000</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx25" decimals="0" id="fact4714" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx26" decimals="0" id="fact4721" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx26" decimals="-3" id="fact4722" unitRef="vEUR">7286000</ifrs-full:DividendsPaid>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx11" decimals="-3" id="fact4485" unitRef="vEUR">-6250000</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx11" decimals="-3" id="fact4486" unitRef="vEUR">9971000</ifrs-full:DividendsPaid>
+   <ifrs-full:DividendsPaid contextRef="ctx27" decimals="0" id="fact4731" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx27" decimals="0" id="fact4732" unitRef="vEUR">0</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:DividendsPaid contextRef="ctx23" decimals="0" id="fact4696" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx23" decimals="0" id="fact4697" unitRef="vEUR">0</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:DividendsPaid contextRef="ctx24" decimals="0" id="fact4705" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx24" decimals="0" id="fact4706" unitRef="vEUR">0</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx28" decimals="-3" id="fact4741" unitRef="vEUR">-2685000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx29" decimals="-3" id="fact4750" unitRef="vEUR">-2685000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx36" decimals="-3" id="fact4757" unitRef="vEUR">610492000</ifrs-full:Equity>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx25" decimals="-3" id="fact4715" unitRef="vEUR">-6250000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx32" decimals="-3" id="fact4753" unitRef="vEUR">112116000</ifrs-full:Equity>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx26" decimals="-3" id="fact4723" unitRef="vEUR">-7286000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx33" decimals="-3" id="fact4754" unitRef="vEUR">44533000</ifrs-full:Equity>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx11" decimals="-3" id="fact4487" unitRef="vEUR">-16221000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx13" decimals="-3" id="fact4601" unitRef="vEUR">767141000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx34" decimals="-3" id="fact4755" unitRef="vEUR">224000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx35" decimals="-3" id="fact4756" unitRef="vEUR">604858000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx30" decimals="-3" id="fact4751" unitRef="vEUR">7065000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx31" decimals="-3" id="fact4752" unitRef="vEUR">-1655000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx41" decimals="-3" id="fact4762" unitRef="vEUR">224000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx42" decimals="-3" id="fact4763" unitRef="vEUR">553746000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx37" decimals="-3" id="fact4758" unitRef="vEUR">4303000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx38" decimals="-3" id="fact4759" unitRef="vEUR">3894000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx43" decimals="-3" id="fact4764" unitRef="vEUR">562167000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx39" decimals="-3" id="fact4760" unitRef="vEUR">111855000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx40" decimals="-3" id="fact4761" unitRef="vEUR">49530000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx44" decimals="-3" id="fact4765" unitRef="vEUR">723552000</ifrs-full:Equity>
+   <ifrs-full:ProfitLoss contextRef="ctx49" decimals="0" id="fact4806" unitRef="vEUR">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx50" decimals="-3" id="fact4816" unitRef="vEUR">95078000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx45" decimals="0" id="fact4766" unitRef="vEUR">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx46" decimals="0" id="fact4776" unitRef="vEUR">0</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx51" decimals="-3" id="fact4826" unitRef="vEUR">95078000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx47" decimals="-3" id="fact4786" unitRef="vEUR">3151000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx48" decimals="-3" id="fact4796" unitRef="vEUR">3309000</ifrs-full:ProfitLoss>
+   <ifrs-full:ProfitLoss contextRef="ctx12" decimals="-3" id="fact4530" unitRef="vEUR">101538000</ifrs-full:ProfitLoss>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx49" decimals="0" id="fact4807" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx49" decimals="0" id="fact4808" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx49" decimals="0" id="fact4809" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx49" decimals="0" id="fact4810" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx50" decimals="0" id="fact4817" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx50" decimals="0" id="fact4818" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx50" decimals="0" id="fact4819" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx50" decimals="0" id="fact4820" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx45" decimals="0" id="fact4767" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx45" decimals="-3" id="fact4768" unitRef="vEUR">-2925000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx45" decimals="-3" id="fact4769" unitRef="vEUR">-643000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx46" decimals="-3" id="fact4777" unitRef="vEUR">2622000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx51" decimals="-3" id="fact4827" unitRef="vEUR">2622000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx51" decimals="-3" id="fact4828" unitRef="vEUR">-2925000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx51" decimals="-3" id="fact4829" unitRef="vEUR">-643000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx47" decimals="0" id="fact4787" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx47" decimals="0" id="fact4788" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx47" decimals="0" id="fact4789" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx47" decimals="0" id="fact4790" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx48" decimals="0" id="fact4797" unitRef="vEUR">0</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx48" decimals="0" id="fact4798" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx48" decimals="0" id="fact4799" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx48" decimals="0" id="fact4800" unitRef="vEUR">0</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax contextRef="ctx12" decimals="-3" id="fact4535" unitRef="vEUR">2622000</ifrs-full:GainsLossesOnExchangeDifferencesOnTranslationBeforeTax>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx12" decimals="-3" id="fact4537" unitRef="vEUR">-2925000</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx12" decimals="-3" id="fact4539" unitRef="vEUR">-643000</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax contextRef="ctx46" decimals="0" id="fact4778" unitRef="vEUR">0</ifrs-full:GainsLossesOnCashFlowHedgesBeforeTax>
+   <ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome contextRef="ctx46" decimals="0" id="fact4779" unitRef="vEUR">0</ifrs-full:IncomeTaxRelatingToCashFlowHedgesOfOtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx45" decimals="-3" id="fact4770" unitRef="vEUR">-2282000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx46" decimals="-3" id="fact4780" unitRef="vEUR">2622000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx51" decimals="-3" id="fact4830" unitRef="vEUR">340000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:OtherComprehensiveIncome contextRef="ctx12" decimals="-3" id="fact4545" unitRef="vEUR">340000</ifrs-full:OtherComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx49" decimals="0" id="fact4811" unitRef="vEUR">0</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx50" decimals="-3" id="fact4821" unitRef="vEUR">95078000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx45" decimals="-3" id="fact4771" unitRef="vEUR">-2282000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx46" decimals="-3" id="fact4781" unitRef="vEUR">2622000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx51" decimals="-3" id="fact4831" unitRef="vEUR">95418000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx47" decimals="-3" id="fact4791" unitRef="vEUR">3151000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx48" decimals="-3" id="fact4801" unitRef="vEUR">3309000</ifrs-full:ComprehensiveIncome>
+   <ifrs-full:ComprehensiveIncome contextRef="ctx12" decimals="-3" id="fact4541" unitRef="vEUR">101878000</ifrs-full:ComprehensiveIncome>
+   <eurowindenergi:Disposals contextRef="ctx49" decimals="0" id="fact4812" unitRef="vEUR">0</eurowindenergi:Disposals>
+   <eurowindenergi:Disposals contextRef="ctx50" decimals="-3" id="fact4822" unitRef="vEUR">15156000</eurowindenergi:Disposals>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx50" decimals="0" id="fact4823" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:Disposals contextRef="ctx45" decimals="0" id="fact4772" unitRef="vEUR">0</eurowindenergi:Disposals>
+   <eurowindenergi:Disposals contextRef="ctx46" decimals="0" id="fact4782" unitRef="vEUR">0</eurowindenergi:Disposals>
+   <eurowindenergi:Disposals contextRef="ctx51" decimals="-3" id="fact4832" unitRef="vEUR">15156000</eurowindenergi:Disposals>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx51" decimals="0" id="fact4833" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:Disposals contextRef="ctx47" decimals="0" id="fact4792" unitRef="vEUR">0</eurowindenergi:Disposals>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx47" decimals="-3" id="fact4793" unitRef="vEUR">-2890000</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx47" decimals="0" id="fact4794" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <eurowindenergi:Disposals contextRef="ctx48" decimals="-3" id="fact4802" unitRef="vEUR">6935000</eurowindenergi:Disposals>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx48" decimals="0" id="fact4803" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:Disposals contextRef="ctx12" decimals="-3" id="fact4546" unitRef="vEUR">22091000</eurowindenergi:Disposals>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx12" decimals="-3" id="fact4547" unitRef="vEUR">-2890000</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx49" decimals="0" id="fact4813" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx45" decimals="0" id="fact4773" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <eurowindenergi:CouponPaymentsOfHybridCapital contextRef="ctx46" decimals="0" id="fact4783" unitRef="vEUR">0</eurowindenergi:CouponPaymentsOfHybridCapital>
+   <ifrs-full:DividendsPaid contextRef="ctx49" decimals="0" id="fact4814" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx49" decimals="0" id="fact4815" unitRef="vEUR">0</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:DividendsPaid contextRef="ctx50" decimals="-3" id="fact4824" unitRef="vEUR">2685000</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx50" decimals="-3" id="fact4825" unitRef="vEUR">-17841000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx57" decimals="-3" id="fact4841" unitRef="vEUR">630983000</ifrs-full:Equity>
+   <ifrs-full:DividendsPaid contextRef="ctx45" decimals="0" id="fact4774" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx45" decimals="0" id="fact4775" unitRef="vEUR">0</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:DividendsPaid contextRef="ctx46" decimals="0" id="fact4784" unitRef="vEUR">0</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx46" decimals="0" id="fact4785" unitRef="vEUR">0</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:DividendsPaid contextRef="ctx51" decimals="-3" id="fact4834" unitRef="vEUR">2685000</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx51" decimals="-3" id="fact4835" unitRef="vEUR">-17841000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx58" decimals="-3" id="fact4842" unitRef="vEUR">639744000</ifrs-full:Equity>
+   <ifrs-full:DividendsPaid contextRef="ctx48" decimals="-3" id="fact4804" unitRef="vEUR">5477000</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx48" decimals="-3" id="fact4805" unitRef="vEUR">-12412000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx55" decimals="-3" id="fact4839" unitRef="vEUR">40427000</ifrs-full:Equity>
+   <ifrs-full:DividendsPaid contextRef="ctx12" decimals="-3" id="fact4548" unitRef="vEUR">8162000</ifrs-full:DividendsPaid>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx47" decimals="-3" id="fact4795" unitRef="vEUR">-2890000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx54" decimals="-3" id="fact4838" unitRef="vEUR">112116000</ifrs-full:Equity>
+   <ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners contextRef="ctx12" decimals="-3" id="fact4549" unitRef="vEUR">-33143000</ifrs-full:IncreaseDecreaseThroughTransactionsWithOwners>
+   <ifrs-full:Equity contextRef="ctx14" decimals="-3" id="fact4654" unitRef="vEUR">792287000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx56" decimals="-3" id="fact4840" unitRef="vEUR">224000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx52" decimals="-3" id="fact4836" unitRef="vEUR">2021000</ifrs-full:Equity>
+   <ifrs-full:Equity contextRef="ctx53" decimals="-3" id="fact4837" unitRef="vEUR">6516000</ifrs-full:Equity>
+   <eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda contextRef="ctx11" decimals="-3" id="fact4458" unitRef="vEUR">117098000</eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda>
+   <eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda contextRef="ctx12" decimals="-3" id="fact4519" unitRef="vEUR">200584000</eurowindenergi:OperatingProfitBeforeDepreciationAmortisationAndImpairmentEbitda>
+   <ifrs-full:OtherAdjustmentsToReconcileProfitLoss contextRef="ctx11" decimals="-3" id="fact4488" unitRef="vEUR">-35007000</ifrs-full:OtherAdjustmentsToReconcileProfitLoss>
+   <ifrs-full:OtherAdjustmentsToReconcileProfitLoss contextRef="ctx12" decimals="-3" id="fact4550" unitRef="vEUR">-72831000</ifrs-full:OtherAdjustmentsToReconcileProfitLoss>
+   <eurowindenergi:AdjustmentsToReconcileProfitBeforeTaxToNetCashFlows contextRef="ctx11" decimals="-3" id="fact4489" unitRef="vEUR">82091000</eurowindenergi:AdjustmentsToReconcileProfitBeforeTaxToNetCashFlows>
+   <eurowindenergi:AdjustmentsToReconcileProfitBeforeTaxToNetCashFlows contextRef="ctx12" decimals="-3" id="fact4551" unitRef="vEUR">127753000</eurowindenergi:AdjustmentsToReconcileProfitBeforeTaxToNetCashFlows>
+   <ifrs-full:IncreaseDecreaseInWorkingCapital contextRef="ctx11" decimals="-3" id="fact4490" unitRef="vEUR">6483000</ifrs-full:IncreaseDecreaseInWorkingCapital>
+   <ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities contextRef="ctx11" decimals="-3" id="fact4491" unitRef="vEUR">3751000</ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities>
+   <ifrs-full:IncreaseDecreaseInWorkingCapital contextRef="ctx12" decimals="-3" id="fact4552" unitRef="vEUR">-23311000</ifrs-full:IncreaseDecreaseInWorkingCapital>
+   <ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities contextRef="ctx12" decimals="-3" id="fact4553" unitRef="vEUR">3545000</ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities>
+   <ifrs-full:CashFlowsFromUsedInOperatingActivities contextRef="ctx12" decimals="-3" id="fact4554" unitRef="vEUR">147519000</ifrs-full:CashFlowsFromUsedInOperatingActivities>
+   <ifrs-full:CashFlowsFromUsedInOperatingActivities contextRef="ctx11" decimals="-3" id="fact4492" unitRef="vEUR">71857000</ifrs-full:CashFlowsFromUsedInOperatingActivities>
+   <ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities contextRef="ctx11" decimals="-3" id="fact4493" unitRef="vEUR">310886000</ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities>
+   <ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities contextRef="ctx11" decimals="-3" id="fact4494" unitRef="vEUR">10903000</ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities>
+   <ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities contextRef="ctx11" decimals="-3" id="fact4495" unitRef="vEUR">5589000</ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities>
+   <ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities contextRef="ctx12" decimals="-3" id="fact4555" unitRef="vEUR">224732000</ifrs-full:PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities>
+   <ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities contextRef="ctx12" decimals="-3" id="fact4556" unitRef="vEUR">6160000</ifrs-full:PurchaseOfFinancialInstrumentsClassifiedAsInvestingActivities>
+   <ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities contextRef="ctx12" decimals="-3" id="fact4557" unitRef="vEUR">3678000</ifrs-full:FinanceIncomeReceivedClassifiedAsOperatingActivities>
+   <ifrs-full:CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities contextRef="ctx12" decimals="-3" id="fact4558" unitRef="vEUR">54790000</ifrs-full:CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities>
+   <ifrs-full:DividendsReceivedFromAssociatesClassifiedAsInvestingActivities contextRef="ctx12" decimals="0" id="fact4559" unitRef="vEUR">0</ifrs-full:DividendsReceivedFromAssociatesClassifiedAsInvestingActivities>
+   <ifrs-full:CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities contextRef="ctx11" decimals="-3" id="fact4496" unitRef="vEUR">13680000</ifrs-full:CashFlowsFromLosingControlOfSubsidiariesOrOtherBusinessesClassifiedAsInvestingActivities>
+   <ifrs-full:DividendsReceivedFromAssociatesClassifiedAsInvestingActivities contextRef="ctx11" decimals="-3" id="fact4497" unitRef="vEUR">28858000</ifrs-full:DividendsReceivedFromAssociatesClassifiedAsInvestingActivities>
+   <ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsInvestingActivities contextRef="ctx11" decimals="-3" id="fact4498" unitRef="vEUR">-2504000</ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsInvestingActivities>
+   <ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsInvestingActivities contextRef="ctx12" decimals="0" id="fact4560" unitRef="vEUR">0</ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsInvestingActivities>
+   <ifrs-full:CashFlowsFromUsedInInvestingActivities contextRef="ctx11" decimals="-3" id="fact4499" unitRef="vEUR">-276166000</ifrs-full:CashFlowsFromUsedInInvestingActivities>
+   <ifrs-full:CashFlowsFromUsedInInvestingActivities contextRef="ctx12" decimals="-3" id="fact4561" unitRef="vEUR">-172424000</ifrs-full:CashFlowsFromUsedInInvestingActivities>
+   <ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities contextRef="ctx11" decimals="-3" id="fact4500" unitRef="vEUR">68678000</ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities>
+   <eurowindenergi:CouponPaymentsHybridCapital contextRef="ctx11" decimals="-3" id="fact4501" unitRef="vEUR">-6250000</eurowindenergi:CouponPaymentsHybridCapital>
+   <ifrs-full:DividendsPaidClassifiedAsOperatingActivities contextRef="ctx11" decimals="-3" id="fact4502" unitRef="vEUR">2685000</ifrs-full:DividendsPaidClassifiedAsOperatingActivities>
+   <ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities contextRef="ctx12" decimals="-3" id="fact4562" unitRef="vEUR">32076000</ifrs-full:FinanceCostsPaidClassifiedAsOperatingActivities>
+   <eurowindenergi:CouponPaymentsHybridCapital contextRef="ctx12" decimals="-3" id="fact4563" unitRef="vEUR">-2890000</eurowindenergi:CouponPaymentsHybridCapital>
+   <ifrs-full:DividendsPaidClassifiedAsOperatingActivities contextRef="ctx12" decimals="-3" id="fact4564" unitRef="vEUR">2685000</ifrs-full:DividendsPaidClassifiedAsOperatingActivities>
+   <ifrs-full:ProceedsFromIssueOfSubordinatedLiabilities contextRef="ctx12" decimals="-3" id="fact4565" unitRef="vEUR">-4318000</ifrs-full:ProceedsFromIssueOfSubordinatedLiabilities>
+   <ifrs-full:CashAdvancesAndLoansFromRelatedParties contextRef="ctx12" decimals="-3" id="fact4566" unitRef="vEUR">97760000</ifrs-full:CashAdvancesAndLoansFromRelatedParties>
+   <ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities contextRef="ctx12" decimals="-3" id="fact4567" unitRef="vEUR">33725000</ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities>
+   <ifrs-full:ProceedsFromBorrowingsClassifiedAsFinancingActivities contextRef="ctx12" decimals="-3" id="fact4568" unitRef="vEUR">116147000</ifrs-full:ProceedsFromBorrowingsClassifiedAsFinancingActivities>
+   <ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities contextRef="ctx12" decimals="-3" id="fact4569" unitRef="vEUR">3792000</ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities>
+   <ifrs-full:ProceedsFromContributionsOfNoncontrollingInterests contextRef="ctx12" decimals="-3" id="fact4570" unitRef="vEUR">-27568000</ifrs-full:ProceedsFromContributionsOfNoncontrollingInterests>
+   <ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities contextRef="ctx12" decimals="0" id="fact4571" unitRef="vEUR">0</ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities>
+   <ifrs-full:ProceedsFromIssueOfSubordinatedLiabilities contextRef="ctx11" decimals="-3" id="fact4503" unitRef="vEUR">100000000</ifrs-full:ProceedsFromIssueOfSubordinatedLiabilities>
+   <ifrs-full:CashAdvancesAndLoansFromRelatedParties contextRef="ctx11" decimals="-3" id="fact4504" unitRef="vEUR">31259000</ifrs-full:CashAdvancesAndLoansFromRelatedParties>
+   <ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities contextRef="ctx11" decimals="-3" id="fact4505" unitRef="vEUR">143527000</ifrs-full:RepaymentsOfBorrowingsClassifiedAsFinancingActivities>
+   <ifrs-full:ProceedsFromBorrowingsClassifiedAsFinancingActivities contextRef="ctx11" decimals="-3" id="fact4506" unitRef="vEUR">220857000</ifrs-full:ProceedsFromBorrowingsClassifiedAsFinancingActivities>
+   <ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities contextRef="ctx11" decimals="-3" id="fact4507" unitRef="vEUR">7377000</ifrs-full:PaymentsOfLeaseLiabilitiesClassifiedAsFinancingActivities>
+   <ifrs-full:ProceedsFromContributionsOfNoncontrollingInterests contextRef="ctx11" decimals="-3" id="fact4508" unitRef="vEUR">-7286000</ifrs-full:ProceedsFromContributionsOfNoncontrollingInterests>
+   <ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities contextRef="ctx11" decimals="-3" id="fact4509" unitRef="vEUR">1350000</ifrs-full:OtherInflowsOutflowsOfCashClassifiedAsFinancingActivities>
+   <ifrs-full:CashFlowsFromUsedInFinancingActivities contextRef="ctx11" decimals="-3" id="fact4510" unitRef="vEUR">117663000</ifrs-full:CashFlowsFromUsedInFinancingActivities>
+   <ifrs-full:CashFlowsFromUsedInFinancingActivities contextRef="ctx12" decimals="-3" id="fact4572" unitRef="vEUR">106853000</ifrs-full:CashFlowsFromUsedInFinancingActivities>
+   <ifrs-full:IncreaseDecreaseInCashAndCashEquivalents contextRef="ctx11" decimals="-3" id="fact4511" unitRef="vEUR">-86646000</ifrs-full:IncreaseDecreaseInCashAndCashEquivalents>
+   <ifrs-full:CashAndCashEquivalents contextRef="ctx22" decimals="-3" id="fact4688" unitRef="vEUR">231677000</ifrs-full:CashAndCashEquivalents>
+   <ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition contextRef="ctx13" decimals="-3" id="fact4622" unitRef="vEUR">145031000</ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition>
+   <ifrs-full:IncreaseDecreaseInCashAndCashEquivalents contextRef="ctx12" decimals="-3" id="fact4573" unitRef="vEUR">81948000</ifrs-full:IncreaseDecreaseInCashAndCashEquivalents>
+   <ifrs-full:CashAndCashEquivalents contextRef="ctx59" decimals="-3" id="fact4843" unitRef="vEUR">149729000</ifrs-full:CashAndCashEquivalents>
+   <ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition contextRef="ctx14" decimals="-3" id="fact4675" unitRef="vEUR">231677000</ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition>
+   <ifrs-full:Cash contextRef="ctx13" decimals="-3" id="fact4624" unitRef="vEUR">133383000</ifrs-full:Cash>
+   <ifrs-full:RestrictedCashAndCashEquivalents contextRef="ctx13" decimals="-3" id="fact4625" unitRef="vEUR">32541000</ifrs-full:RestrictedCashAndCashEquivalents>
+   <ifrs-full:Cash contextRef="ctx14" decimals="-3" id="fact4677" unitRef="vEUR">192311000</ifrs-full:Cash>
+   <ifrs-full:RestrictedCashAndCashEquivalents contextRef="ctx14" decimals="-3" id="fact4678" unitRef="vEUR">39366000</ifrs-full:RestrictedCashAndCashEquivalents>
+   <ifrs-full:BankOverdraftsClassifiedAsCashEquivalents contextRef="ctx14" decimals="0" id="fact4679" unitRef="vEUR">0</ifrs-full:BankOverdraftsClassifiedAsCashEquivalents>
+   <ifrs-full:BankOverdraftsClassifiedAsCashEquivalents contextRef="ctx13" decimals="-3" id="fact4626" unitRef="vEUR">20893000</ifrs-full:BankOverdraftsClassifiedAsCashEquivalents>
+   <ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition contextRef="ctx13" decimals="-3" id="fact4623" unitRef="vEUR">145031000</ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition>
+   <ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition contextRef="ctx14" decimals="-3" id="fact4676" unitRef="vEUR">231677000</ifrs-full:CashAndCashEquivalentsIfDifferentFromStatementOfFinancialPosition>
+</xbrli:xbrl>

@@ -1,0 +1,355 @@
+[...]
+Egenkapitalopgørelse | 16
+Pengestrømsopgørelse | 17
+Noter | 18
+0976b9nRwMg251766485
+Agreement-ID:
+esignatur
+has
+document
+This
+GR 1189 | Niisa Trawl ApS · Årsrapport for 2023
+Ledelsespåtegning
+Bestyrelse og direktion har dags dato aflagt årsrapporten for regnskabsåret 1. januar - 31. december
+2023 for Niisa Trawl ApS.
+Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven.
+Vi anser den valgte regnskabspraksis for hensigtsmæssig, og efter vores opfattelse giver årsregnskabet
+et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2023 samt af
+resultatet af selskabets aktiviteter og pengestrømme for regnskabsåret 1. januar - 31. december 2023.
+Ledelsesberetningen indeholder efter vores opfattelse en retvisende redegørelse for de forhold, som
+beretningen omhandler.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Nuuk, den 7. maj 2024
+Direktion
+0976b9nRwMg251766485
+Carl Christensen
+Agreement-ID:
+Bestyrelse | esignatur
+has
+[...]
+regnskabsåret 1. januar - 31. december 2023 i overensstemmelse med årsregnskabsloven.
+Grundlag for konklusion
+Vi har udført vores revision i overensstemmelse med internationale standarder om revision og de yder-
+ligere krav, der er gældende i Grønland. Vores ansvar ifølge disse standarder og krav er nærmere be-
+skrevet i revisionspåtegningens afsnit ”Revisors ansvar for revisionen af årsregnskabet”. Vi er uafhængi-
+ge af selskabet i overensstemmelse med International Ethics Standards Board for Accountants'
+internationale retningslinjer for revisorers etiske adfærd (IESBA Code) og de yderligere etiske krav, der
+er gældende i Grønland, ligesom vi har opfyldt vores øvrige etiske forpligtelser i henhold til disse krav og
+0976b9nRwMg251766485
+IESBA Code. Det er vores opfattelse, at det opnåede revisionsbevis er tilstrækkeligt og egnet som grund-
+lag for vores konklusion.
+Agreement-ID:
+Ledelsens ansvar for årsregnskabet
+[...]
+sigt at likvidere selskabet, indstille driften eller ikke har andet realistisk alternativ end at gøre dette.
+Revisors ansvar for revisionen af årsregnskabet
+Vores mål er at opnå høj grad af sikkerhed for, om årsregnskabet som helhed er uden væsentlig fejlin-
+formation, uanset om denne skyldes besvigelser eller fejl, og at afgive en revisionspåtegning med en
+konklusion. Høj grad af sikkerhed er et højt niveau af sikkerhed, men er ikke en garanti for, at en revisi-
+on, der udføres i overensstemmelse med internationale standarder om revision og de yderligere krav,
+der er gældende i Grønland, altid vil afdække væsentlig fejlinformation, når sådan findes. Fejlinforma-
+tioner kan opstå som følge af besvigelser eller fejl og kan betragtes som væsentlige, hvis det med rime-
+lighed kan forventes, at de enkeltvis eller samlet har indflydelse på de økonomiske beslutninger, som
+regnskabsbrugerne træffer på grundlag af årsregnskabet.
+Den uafhængige revisors revisionspåtegning
+Som led i en revision, der udføres i overensstemmelse med internationale standarder om revision og de
+yderligere krav, der er gældende i Grønland, foretager vi faglige vurderinger og opretholder professio-
+nel skepsis under revisionen. Herudover:
+ | Identificerer og vurderer vi risikoen for væsentlig fejlinformation i årsregnskabet, uanset om
+denne skyldes besvigelser eller fejl, udformer og udfører revisionshandlinger som reaktion på
+disse risici samt opnår revisionsbevis, der er tilstrækkeligt og egnet til at danne grundlag for vo-
+res konklusion. Risikoen for ikke at opdage væsentlig fejlinformation forårsaget af besvigelser er
+højere end ved væsentlig fejlinformation forårsaget af fejl, idet besvigelser kan omfatte sam-
+mensværgelser, dokumentfalsk, bevidste udeladelser, vildledning eller tilsidesættelse af intern
+kontrol.
+[...]
+Agreement-ID:
+lig usikkerhed forbundet med begivenheder eller forhold, der kan skabe betydelig tvivl om sel-
+skabets evne til at fortsætte driften. Hvis vi konkluderer, at der er en væsentlig usikkerhed, skal
+esignatur
+vi i vores revisionspåtegning gøre opmærksom på oplysninger herom i årsregnskabet eller, hvis
+has
+sådanne oplysninger ikke er tilstrækkelige, modificere vores konklusion. Vores konklusioner er
+baseret på det revisionsbevis, der er opnået frem til datoen for vores revisionspåtegning. Frem-
+document
+tidige begivenheder eller forhold kan dog medføre, at selskabet ikke længere kan fortsætte drif-
+This
+ten.
+ | Tager vi stilling til den samlede præsentation, struktur og indhold af årsregnskabet, herunder
+noteoplysningerne, samt om årsregnskabet afspejler de underliggende transaktioner og begi-
+venheder på en sådan måde, at der gives et retvisende billede heraf.
+Vi kommunikerer med den øverste ledelse om blandt andet det planlagte omfang og den tidsmæssige
+[...]
+Finansielle poster, netto | 2.415 | -700 | 2.346 | 4.055 | 12.430
+Årets resultat | 51.267 | 41.125 | 57.294 | 28.182 | 55.397
+Balance:
+Balancesum | 572.219 | 492.029 | 498.752 | 441.945 | 501.806
+Investeringer i materielle anlægsaktiver | 275 | 37.377 | 275.702 | 6.537 | 1.462
+Egenkapital | 474.525 | 406.758 | 415.633 | 378.389 | 417.782
+Pengestrømme:
+Driftsaktivitet | 69.441 | 58.894 | 365.731 | 51.107 | 63.022
+Investeringsaktivitet | 95 | -31.695 | -275.352 | -6.187 | 7.718
+0976b9nRwMg251766485
+Finansieringsaktivitet | 8 | -49.999 | -33.295 | -76.400 | -10.050
+Pengestrømme i alt | 69.544 | -22.800 | 57.084 | -31.480 | 60.690
+Medarbejdere: | Agreement-ID:
+Gennemsnitligt antal heltidsansatte
+medarbejdere | 47 | 44 | 46 | 41 | 49 | esignatur
+has
+Nøgletal i %:
+Bruttomargin | 51,6 | 53,4 | 56,0 | 41,6 | 51,4 | document
+Overskudsgrad (EBIT-margin) | 24,1 | 23,0 | 30,5 | 18,4 | 25,5 | This
+Likviditetsgrad | 494,1 | 416,8 | 517,2 | 1.779,3 | 449,1
+Soliditetsgrad | 82,9 | 82,7 | 83,3 | 85,6 | 83,3
+Egenkapitalforrentning | 11,6 | 10,0 | 14,4 | 7,1 | 14,5
+Beregningen af hoved- og nøgletal følger Finansforeningens anbefalinger.
+Ledelsesberetning
+Selskabets væsentligste aktiviteter
+Selskabets aktivitet har i lighed med tidligere år bestået i rejefiskeri i de grønlandske farvande.
+Udvikling i aktiviteter og økonomiske forhold
+Årets nettoomsætning udgør 273.424 t.kr. mod 232.690 t.kr. sidste år. Det ordinære resultat efter skat
+udgør 51.267 t.kr. mod 41.125 t.kr. sidste år. Ledelsen anser årets resultat for tilfredsstillende.
+Selskabets likvider er i 2023 steget med 69.544 t.kr., nemlig fra 152.243 t.kr. til 221.787 t.kr.
+Særlige risici
+Ingen særlige forretningsmæssige eller finansielle risici.
+Miljøforhold
+Selskabets trawler har direkte indvirkning på miljøet, men via løbende ombygning og vedligeholdelse på
+trawleren forsøger selskabet at minimere negativ påvirkning på miljøet.
+Den forventede udvikling
+Ledelsen forventer et resultat for regnskabsåret 2024 der ligger på niveau med 2023.
+0976b9nRwMg251766485
+Begivenheder efter regnskabsårets udløb
+Efter regnskabsårets afslutning er der ikke indtruffet begivenheder, som vil kunne forrykke selskabets
+Agreement-ID:
+finansielle stilling væsentligt.
+esignatur
+has
+document
+This
+Anvendt regnskabspraksis
+Årsrapporten for Niisa Trawl ApS er aflagt i overensstemmelse med årsregnskabslovens bestemmelser
+for en mellemstor klasse C-virksomhed.
+Årsrapporten er aflagt efter samme regnskabspraksis som sidste år og aflægges i danske kroner.
+Generelt om indregning og måling
+[...]
+kaler og tab på debitorer.
+Personaleomkostninger
+Personaleomkostninger omfatter løn og gager, inklusive feriepenge og pensioner samt andre omkost-
+ninger til social sikring mv. til selskabets medarbejdere.
+Af- og nedskrivninger
+Af- og nedskrivninger indeholder årets af- og nedskrivninger af immaterielle og materielle anlægsakti
+ver.
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regn-
+skabsåret. Finansielle poster omfatter renteindtægter og -omkostninger,realiserede og urealiserede
+kursgevinster og kurstab vedrørende værdipapirer, gæld og transaktioner i fremmed valuta, amortise-
+ring af finansielle aktiver og forpligtelser.
+0976b9nRwMg251766485
+Skat af årets resultat
+Årets skat, der består af årets aktuelle selskabsskat og ændring i udskudt skat, indregnes i resultatopgø-
+relsen med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der kan
+Agreement-ID:
+[...]
+0976b9nRwMg251766485
+Pengestrømme fra investeringsaktivitet
+Pengestrømme fra investeringsaktivitet omfatter betaling i forbindelse med køb og salg af virksomhe
+der og aktiviteter samt køb og salg af immaterielle, materielle og finansielle anlægsaktiver.
+Agreement-ID:
+Pengestrømme fra finansieringsaktivitet
+esignatur
+Pengestrømme fra finansieringsaktivitet omfatter ændringer i størrelse eller sammensætning af selska- | has
+bets selskabskapital og omkostninger forbundet hermed samt optagelse af lån, afdrag på rentebærende
+gæld og betaling af udbytte til selskabsdeltagere. | document
+This
+Likvider
+Likvider omfatter likvide beholdninger samt kortfristede værdipapirer med en løbetid under 3 måneder,
+og som uden hindring kan omsættes til likvide beholdninger, og hvorpå der kun er ubetydelige risici for
+værdiændringer.
+Resultatopgørelse 1. januar - 31. december
+Note | 2023 | 2022
+Nettoomsætning | 273.423.781 | 232.690.039
+Ændring i lagre af færdigvarer og varer under fremstilling | 4.974.202 | 7.541.826
+Andre driftsindtægter | 370.000 | 2.655.769
+Omkostninger til råvarer og hjælpematerialer | -102.635.309 | -88.343.976
+Andre eksterne omkostninger | -35.091.717 | -30.369.991
+Bruttoresultat | 141.040.957 | 124.173.667
+1 | Personaleomkostninger | -61.136.144 | -55.947.079
+Af- og nedskrivninger af materielle anlægsaktiver | -13.963.714 | -14.754.398
+Driftsresultat | 65.941.099 | 53.472.190
+Andre finansielle indtægter | 2.811.709 | 116.875
+2 | Øvrige finansielle omkostninger | -397.042 | -816.702
+Resultat før skat | 68.355.766 | 52.772.363
+Skat af årets resultat | -17.088.942 | -11.646.872
+0976b9nRwMg251766485
+3 | Årets resultat | 51.266.824 | 41.125.491
+Agreement-ID:
+esignatur
+has
+document
+This
+Balance 31. december
+Aktiver
+Note | 2023 | 2022
+Anlægsaktiver
+4 | Erhvervede fiskerilicenser | 0 | 0
+Immaterielle anlægsaktiver i alt | 0 | 0
+5 | Trawler | 276.495.012 | 290.173.117
+5 | Bygninger | 5.797.054 | 6.027.668
+5 | Andre anlæg, driftsmateriel og inventar | 219.979 | 0
+Materielle anlægsaktiver i alt | 282.512.045 | 296.200.785
+6 | Andre værdipapirer og kapitalandele | 2.402.483 | 2.794.224
+Finansielle anlægsaktiver i alt | 2.402.483 | 2.794.224
+Anlægsaktiver i alt | 284.914.528 | 298.995.009
+0976b9nRwMg251766485
+Omsætningsaktiver
+Råvarer og hjælpematerialer | 3.199.961 | 4.962.001
+Agreement-ID:
+Fremstillede varer og handelsvarer | 12.516.028 | 7.541.826
+Varebeholdninger i alt | 15.715.989 | 12.503.827
+esignatur
+has
+Tilgodehavender fra salg og tjenesteydelser | 37.777.270 | 24.422.586
+Andre tilgodehavender | 10.979.467 | 3.086.629
+document
+7 | Periodeafgrænsningsposter | 1.044.165 | 778.003
+This
+Tilgodehavender i alt | 49.800.902 | 28.287.218
+Likvide beholdninger | 221.787.372 | 152.243.049
+Omsætningsaktiver i alt | 287.304.263 | 193.034.094
+Aktiver i alt | 572.218.791 | 492.029.103
+Balance 31. december
+Passiver
+Note | 2023 | 2022
+Egenkapital
+Virksomhedskapital | 300.000 | 300.000
+Overført resultat | 408.224.956 | 406.458.132
+Foreslået udbytte for regnskabsåret | 66.000.000 | 0
+Egenkapital i alt | 474.524.956 | 406.758.132
+Hensatte forpligtelser
+8 | Hensættelser til udskudt skat | 39.547.214 | 38.958.272
+Hensatte forpligtelser i alt | 39.547.214 | 38.958.272
+Gældsforpligtelser
+Gæld til pengeinstitutter | 13.736 | 5.782 | 0976b9nRwMg251766485
+Leverandører af varer og tjenesteydelser | 40.032.797 | 18.222.552
+Selskabsskat | 0 | 13.423.549
+Anden gæld | 18.100.088 | 14.660.816 | Agreement-ID:
+Kortfristede gældsforpligtelser i alt | 58.146.621 | 46.312.699
+esignatur
+Gældsforpligtelser i alt | 58.146.621 | 46.312.699 | has
+document
+Passiver i alt | 572.218.791 | 492.029.103
+This
+9 | Pantsætninger og sikkerhedsstillelser
+10 Oplysninger om dagsværdi
+11 Nærtstående parter
+Egenkapitalopgørelse
+Foreslået udbyt-
+Virksomhedska- | te for regnskabs-
+pital Overført resultat | året | I alt
+Egenkapital 1. januar 2023 | 300.000 | 406.458.132 | 0 | 406.758.132
+Årets overførte overskud eller
+underskud | 0 | -14.733.176 | 66.000.000 | 51.266.824
+Udskudt skat af afsat udbytte | 0 | 16.500.000 | 0 | 16.500.000
+300.000 | 408.224.956 | 66.000.000 | 474.524.956
+0976b9nRwMg251766485
+Agreement-ID:
+esignatur
+has
+document
+This
+[...]
+Pengestrømme fra investeringsaktivitet | 95.026 | -31.694.674
+Betalt udbytte | 0 | -50.000.000 | 0976b9nRwMg251766485
+Ændring i kortfristet gæld til pengeinstitutter | 7.954 | 681
+Pengestrømme fra finansieringsaktivitet | 7.954 | -49.999.319
+Agreement-ID:
+Ændring i likvider | 69.544.323 | -22.799.751
+esignatur
+Likvider 1. januar 2023 | 152.243.049 | 175.042.800 | has
+Likvider 31. december 2023 | 221.787.372 | 152.243.049
+document
+This
+Likvider
+Likvide beholdninger | 221.787.372 | 152.243.049
+Likvider 31. december 2023 | 221.787.372 | 152.243.049
+Noter
+2023 | 2022
+1. | Personaleomkostninger
+Lønninger og gager | 61.136.144 | 55.947.079
+61.136.144 | 55.947.079
+Gennemsnitligt antal beskæftigede medarbejdere | 47 | 44
+Vederlag til ledelsen er ikke oplyst jf. ÅRL § 98b, stk. 3 nr. 2
+2. | Øvrige finansielle omkostninger
+Andre finansielle omkostninger | 397.042 | 816.702
+397.042 | 816.702
+3. | Forslag til resultatdisponering
+0976b9nRwMg251766485
+Udbytte for regnskabsåret | 66.000.000 | 0
+[...]
+Kostpris 1. januar 2023 | 314.121.088 | 12.439.745 | 2.175.433
+Tilgang | 0 | 0 | 274.974
+Afgang | -490.249 | 0 | -630.000
+Kostpris 31. december 2023 | 313.630.839 | 12.439.745 | 1.820.407
+Af- og nedskrivninger 1. januar 2023 | 23.947.971 | 6.412.077 | 2.175.433
+Årets afskrivninger | 13.678.105 | 230.614 | 54.995
+Tilbageførsel af af- og nedskrivninger på
+afhændede aktiver | -490.249 | 0 | -630.000
+Af- og nedskrivninger 31. december 2023 | 37.135.827 | 6.642.691 | 1.600.428
+0976b9nRwMg251766485
+Regnskabsmæssig værdi 31. december 2023 | 276.495.012 | 5.797.054 | 219.979
+Agreement-ID:
+esignatur
+6. | Andre værdipapirer og kapitalandele
+has
+Kostpris 1. januar 2023 | 1.377.105 | 1.377.105
+Kostpris 31. december 2023 | 1.377.105 | 1.377.105 | document
+This
+Opskrivninger 1. januar 2023 | 1.417.120 | 1.563.690
+Tilbageførsel af tidligere års opskrivninger | -391.742 | -146.571
+Opskrivninger 31. december 2023 | 1.025.378 | 1.417.119
+Regnskabsmæssig værdi 31. december 2023 | 2.402.483 | 2.794.224
+7. | Periodeafgrænsningsposter
+Forudbetalt forsikring | 1.044.165 | 778.003
+1.044.165 | 778.003
+Noter
+31/12 2023 | 31/12 2022
+8. | Hensættelser til udskudt skat
+Hensættelser til udskudt skat 1. januar 2023 | 38.958.272 | 40.734.949
+Udskudt skat af årets resultat | 17.088.942 | 560.820
+Nedsættelse af selskabsskat fra 26,5% til 25,0% | 0 | -2.337.497
+Udskudt skat af udbytte | -16.500.000 | 0
+39.547.214 | 38.958.272
+9. | Pantsætninger og sikkerhedsstillelser
+Selskabet har deponeret ejerpantebreve på i alt 40.000 t.kr. til sikkerhed for bankengagement.
+Ejerpantebrevene giver pant i fiskerilicenser.
+10. | Oplysninger om dagsværdi
+0976b9nRwMg251766485
+Andre
+børsnoterede
+værdipapirer
+Agreement-ID:
+Dagsværdi 31. december 2023 | 2.402.483
+[...]
+overensstemmelse med årsregnskabslovens § 98c, stk. 7 oplyses transaktionerne ikke yderligere.
+Noter
+2023 | 2022
+12. | Reguleringer
+Af- og nedskrivninger af materielle og immaterielle
+anlægsaktiver | 13.963.714 | 14.754.398
+Avance ved afhændelse af anlægsaktiver | -370.000 | -2.655.769
+Andre finansielle indtægter | -2.811.709 | -116.875
+Øvrige finansielle omkostninger | 397.042 | 816.702
+Skat af årets resultat | 17.088.942 | 11.646.872
+28.267.989 | 24.445.328
+13. | Ændring i driftskapital
+Ændring i varebeholdninger | -3.212.162 | -8.036.613
+Ændring i tilgodehavender | -21.513.684 | 11.409.308
+Ændring i leverandørgæld og anden gæld | 25.249.517 | -3.430.405
+523.671 | -57.710 | 0976b9nRwMg251766485
+Agreement-ID:
+esignatur
+has
+document
+This
+Dette dokument er underskrevet af nedenstående parter, der med deres underskrift har bekræftet dokumentets indhold samt alle datoer i dokumentet.
+[...]

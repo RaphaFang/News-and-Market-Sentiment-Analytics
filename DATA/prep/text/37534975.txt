@@ -1,0 +1,193 @@
+TJDK Holding ApS
+Valnøddevænget 18, Saksild, 8300 Odder
+Årsrapport for
+2024
+CVR-nr. 40 17 52 88
+Årsrapporten er fremlagt og godkendt på selskabets ordinære generalforsamling den 28. maj 2025.
+Thomas Callesen Jensen
+dirigent
+Banegårdsgade 2 . DK-8300 Odder . Tlf.: 86 55 16 00 . CVR-nr.: 32 28 52 01 . martinsen.dk
+Medlem af det landsdækkende samarbejde RevisorGruppen Danmark og det internationale PrimeGlobal
+Indholdsfortegnelse
+Side
+Påtegninger
+1 | Ledelsespåtegning
+2 | Revisors erklæring om opstilling af årsregnskab
+Selskabsoplysninger
+3 | Selskabsoplysninger
+Årsregnskab 1. januar - 31. december 2024
+4 | Resultatopgørelse
+5 | Balance
+7 | Egenkapitalopgørelse
+8 | Noter
+9 | Anvendt regnskabspraksis
+750735 | TJDK Holding ApS · Årsrapport for 2024
+Ledelsespåtegning
+Direktionen har dags dato aflagt årsrapporten for 2024 for TJDK Holding ApS.
+Årsrapporten er aflagt i overensstemmelse med årsregnskabsloven.
+Jeg anser den valgte regnskabspraksis for hensigtsmæssig, og efter min opfattelse giver årsregnskabet
+et retvisende billede af selskabets aktiver, passiver og finansielle stilling pr. 31. december 2024 samt af
+resultatet af selskabets aktiviteter for regnskabsåret 1. januar - 31. december 2024.
+Direktionen anser betingelserne for at undlade revision af årsregnskabet for 2024 for opfyldt.
+Årsrapporten indstilles til generalforsamlingens godkendelse.
+Odder, den 26. maj 2025
+Direktion
+Thomas Callesen Jensen
+Revisors erklæring om opstilling af årsregnskab
+Til kapitalejeren i TJDK Holding ApS
+Vi har opstillet årsregnskabet for TJDK Holding ApS for regnskabsåret 1. januar - 31. december 2024 på
+grundlag af selskabets bogføring og øvrige oplysninger, som De har tilvejebragt.
+Årsregnskabet omfatter resultatopgørelse, balance, egenkapitalopgørelse, noter og anvendt regnskabs-
+praksis.
+Vi har udført opgaven i overensstemmelse med ISRS 4410, Opgaver om opstilling af finansielle oplysnin-
+ger.
+Vi har anvendt vores faglige ekspertise til at assistere Dem med at udarbejde og præsentere årsregn-
+skabet i overensstemmelse med årsregnskabsloven. Vi har overholdt relevante bestemmelser i revisorlo-
+ven og International Ethics Standards Board for Accountants’ internationale retningslinjer for revisorers
+etiske adfærd (IESBA Code), herunder principper om integritet, objektivitet, professionel kompetence
+og fornøden omhu.
+Årsregnskabet samt nøjagtigheden og fuldstændigheden af de oplysninger, der er anvendt til opstillin-
+gen af årsregnskabet, er Deres ansvar.
+Da en opgave om opstilling af finansielle oplysninger ikke er en erklæringsopgave med sikkerhed, er vi
+ikke forpligtet til at verificere nøjagtigheden eller fuldstændigheden af de oplysninger, De har givet os
+til brug for at opstille årsregnskabet. Vi udtrykker derfor ingen revisions- eller reviewkonklusion om,
+hvorvidt årsregnskabet er udarbejdet i overensstemmelse med årsregnskabsloven.
+Odder, den 26. maj 2025
+Martinsen
+Statsautoriseret Revisionspartnerselskab
+CVR-nr. 32 28 52 01
+Erling Kirk Brødbæk
+statsautoriseret revisor
+mne11645
+Selskabsoplysninger
+Selskabet | TJDK Holding ApS
+Valnøddevænget 18
+Saksild
+8300 Odder
+CVR-nr.: | 40 17 52 88
+Stiftet: | 29. december 2018
+Hjemsted: | Odder
+Regnskabsår: | 1. januar - 31. december
+6. regnskabsår
+Direktion | Thomas Callesen Jensen
+Revisor | Martinsen
+Statsautoriseret Revisionspartnerselskab
+Banegårdsgade 2
+8300 Odder
+Kapitalinteresser | Farver & Striber ApS, ApS, Odder
+LPJ og TJ Ejendomme ApS, ApS, Odder
+Resultatopgørelse 1. januar - 31. december
+Note | 2024 | 2023
+Bruttotab | -8.250 | -8.075
+Indtægt af kapitalinteresse | 160.000 | 110.000
+Øvrige finansielle omkostninger | -10.333 | -11.321
+Årets resultat | 141.417 | 90.604
+Forslag til resultatdisponering:
+Udbytte for regnskabsåret | 150.000 | 100.000
+Disponeret fra overført resultat | -8.583 | -9.396
+Disponeret i alt | 141.417 | 90.604
+Balance 31. december
+Aktiver
+Note | 2024 | 2023
+Anlægsaktiver
+Kapitalinteresse | 633.400 | 633.400
+Finansielle anlægsaktiver i alt | 633.400 | 633.400
+Anlægsaktiver i alt | 633.400 | 633.400
+Omsætningsaktiver
+Likvide beholdninger | 412 | 3
+Omsætningsaktiver i alt | 412 | 3
+Aktiver i alt | 633.812 | 633.403
+Balance 31. december
+Passiver
+Note | 2024 | 2023
+Egenkapital
+Virksomhedskapital | 50.000 | 50.000
+Overført resultat | 85.534 | 94.117
+Foreslået udbytte for regnskabsåret | 150.000 | 100.000
+Egenkapital i alt | 285.534 | 244.117
+Gældsforpligtelser
+Anden gæld | 283.853 | 373.765
+2 | Langfristede gældsforpligtelser i alt | 283.853 | 373.765
+2 | Kortfristet del af langfristet gæld | 50.000 | 0
+Leverandører af varer og tjenesteydelser | 6.000 | 6.000
+Gæld til selskabsdeltagere og ledelse | 0 | 1.341
+Anden gæld | 8.425 | 8.180
+Kortfristede gældsforpligtelser i alt | 64.425 | 15.521
+Gældsforpligtelser i alt | 348.278 | 389.286
+Passiver i alt | 633.812 | 633.403
+1 | Virksomhedens væsentligste aktiviteter
+3 | Eventualposter
+Egenkapitalopgørelse
+Foreslået udbyt-
+Virksomhedska- | te for regnskabs-
+pital Overført resultat | året | I alt
+Egenkapital 1. januar 2023 | 50.000 | 103.513 | 80.000 | 233.513
+Udloddet udbytte | 0 | 0 | -80.000 | -80.000
+Årets overførte overskud eller
+underskud | 0 | -9.396 | 100.000 | 90.604
+Egenkapital 1. januar 2024 | 50.000 | 94.117 | 100.000 | 244.117
+Udloddet udbytte | 0 | 0 | -100.000 | -100.000
+Årets overførte overskud eller
+underskud | 0 | -8.583 | 150.000 | 141.417
+50.000 | 85.534 | 150.000 | 285.534
+Noter
+1. | Virksomhedens væsentligste aktiviteter
+Selskabets aktivitet har i lighed med tidligere år bestået af at eje kapitalandele i andre
+selskaber.
+2. | Gældsforpligtelser
+Kortfristet | Langfristet
+Gæld i alt | del af lang- | gæld
+31/12 2024 | fristet gæld | 31/12 2024
+Anden gæld | 333.853 | 50.000 | 283.853
+333.853 | 50.000 | 283.853
+Af virksomhedens samlede gæld forfalder 0 t.kr. efter mere end 5 år efter balancetidspunktet.
+3. | Eventualposter
+Eventualaktiver
+Selskabet har et ikke indregnet skatteaktiv på 20 t.kr.
+Anvendt regnskabspraksis
+Årsrapporten for TJDK Holding ApS er aflagt i overensstemmelse med årsregnskabslovens bestemmelser
+for en klasse B-virksomhed. Herudover har virksomheden valgt at følge enkelte regler for klasse C-virk-
+somheder.
+Årsrapporten er aflagt efter samme regnskabspraksis som sidste år og aflægges i danske kroner.
+Generelt om indregning og måling
+I resultatopgørelsen indregnes indtægter i takt med, at de indtjenes. Herunder indregnes værdiregule-
+ringer af finansielle aktiver og forpligtelser. I resultatopgørelsen indregnes ligeledes alle omkostninger,
+herunder afskrivninger, nedskrivninger og hensatte forpligtelser samt tilbageførsler som følge af ændre-
+de regnskabsmæssige skøn af beløb, der tidligere har været indregnet i resultatopgørelsen.
+Aktiver indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil tilflyde sel-
+skabet, og aktivets værdi kan måles pålideligt.
+Forpligtelser indregnes i balancen, når det er sandsynligt, at fremtidige økonomiske fordele vil fragå
+selskabet, og forpligtelsens værdi kan måles pålideligt.
+Ved første indregning måles aktiver og forpligtelser til kostpris. Efterfølgende måles aktiver og forplig-
+telser som beskrevet nedenfor for hver enkelt regnskabspost.
+Ved indregning og måling tages hensyn til forudsigelige tab og risici, der fremkommer inden årsrappor-
+ten aflægges, og som vedrører forhold, der eksisterede på balancedagen.
+Resultatopgørelsen
+Bruttotab
+Bruttotab indeholder eksterne omkostninger.
+Andre eksterne omkostninger omfatter omkostninger til administration.
+Finansielle indtægter og omkostninger
+Finansielle indtægter og omkostninger indregnes i resultatopgørelsen med de beløb, der vedrører regn-
+skabsåret. Finansielle poster omfatter renteindtægter og -omkostninger.
+Indtægter af kapitalinteresse
+Udbytte fra kapitalinteresse indtægtsføres i det regnskabsår, hvor udbyttet deklareres.
+Overstiger det modtagne udbytte den forholdsmæssige andel af årets resultat anses dette som indika-
+tion på værdiforringelse, der medfører krav om at udarbejde nedskrivningstest.
+Anvendt regnskabspraksis
+Skat af årets resultat
+Årets skat, der består af årets aktuelle selskabsskat og ændring i udskudt skat, indregnes i resultatop-
+gørelsen med den del, der kan henføres til årets resultat, og direkte i egenkapitalen med den del, der
+kan henføres til posteringer direkte i egenkapitalen.
+Balancen
+Finansielle anlægsaktiver
+Kapitalinteresse
+Kapitalinteresse indregnes og måles til kostpris. Er genindvindingsværdien lavere end kostprisen, ned-
+skrives til denne lavere værdi.
+Likvide beholdninger
+Likvide beholdninger omfatter indeståender i pengeinstitutter.
+Egenkapital
+Udbytte
+Udbytte, som forventes udbetalt for året, vises som en særskilt post under egenkapitalen.
+Gældsforpligtelser
+Øvrige gældsforpligtelser, som omfatter gæld til leverandører, tilknyttede virksomheder samt anden
+gæld, måles til amortiseret kostpris, hvilket sædvanligvis svarer til nominel værdi.

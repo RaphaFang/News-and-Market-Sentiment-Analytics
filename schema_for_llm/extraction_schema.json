@@ -77,7 +77,7 @@
       }
     },
     "auditor_assistance": {
-      "description": "Type of auditor involvement. 'audit' = 'Revisionspåtegning' (auditor's report on audited financial statements). 'review' = review statement ('erklæring om review'). 'compilation' = compilation or other statement without assurance ('erklæring om opstilling', 'Andre erklæringer uden sikkerhed'). 'none' = no auditor assistance ('Ingen bistand', or the report states that the financial statements are exempted from audit and no auditor statement is included).",
+      "description": "Type of auditor involvement. 'audit' = 'Revisionspåtegning' (auditor's report on audited financial statements). 'extended_review' = 'Erklæring om udvidet gennemgang' (Danish extended review for class B companies: a review plus extra required procedures). 'review' = review statement ('erklæring om review'). 'compilation' = compilation or other statement without assurance ('erklæring om opstilling', 'Andre erklæringer uden sikkerhed'). 'none' = no auditor assistance ('Ingen bistand', or the report states that the financial statements are exempted from audit and no auditor statement is included).",
       "type": "object",
       "additionalProperties": false,
       "required": [
@@ -89,6 +89,7 @@
           "type": "string",
           "enum": [
             "audit",
+            "extended_review",
             "review",
             "compilation",
             "none"
@@ -259,9 +260,10 @@
             "units",
             "thousands",
             "millions",
+            "billions",
             null
           ],
-          "description": "The unit stated for this number in the table heading or the sentence. 'units' = kr. or DKK, 'thousands' = t.kr., tkr. or DKK '000, 'millions' = mio. kr. Null if the value is not stated."
+          "description": "The unit stated for this number in the table heading or the sentence. 'units' = kr. or DKK, 'thousands' = t.kr., tkr. or DKK '000, 'millions' = mio. kr., m or million, 'billions' = mia. kr., bn or billion. Null if the value is not stated."
         },
         "evidence": {
           "$ref": "#/$defs/evidence"
