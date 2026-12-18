@@ -31,7 +31,8 @@ env/
 # ===== Model / training artifacts =====
 checkpoints/
 outputs/
-runs/
+**/runs/*
+!DATA/runs/.gitkeep
 wandb/
 lightning_logs/
 *.pt
@@ -57,3 +58,17 @@ graphify-out/
 
 *.csv
 *.parquet
+!DATA/sample_100.csv
+!DATA/manual/xbrl_text_judgments.csv
+!DATA/manual/hand_check_claude.csv
+
+# ===== Data: raw downloads, extracted text and logs (folders kept with .gitkeep) =====
+*.pdf
+*.xhtml
+*.html
+DATA/raw/*
+!DATA/raw/.gitkeep
+DATA/prep/*
+!DATA/prep/.gitkeep
+DATA/logs/*
+!DATA/logs/.gitkeep
