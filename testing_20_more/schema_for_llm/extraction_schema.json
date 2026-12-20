@@ -1,0 +1,294 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DanishAnnualReportExtraction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profit_loss",
+    "equity",
+    "total_assets",
+    "gross_profit",
+    "cash",
+    "short_term_liabilities",
+    "avg_employees",
+    "auditor_assistance",
+    "going_concern_uncertainty",
+    "assets_pledged",
+    "pledge_amounts",
+    "lease_obligation",
+    "annual_lease_amount",
+    "operating_status",
+    "funding_dependency",
+    "risk_factors",
+    "outlook"
+  ],
+  "properties": {
+    "profit_loss": {
+      "description": "Profit or loss for the current reporting period (Danish: 'Årets resultat'). Negative for a loss.",
+      "$ref": "#/$defs/amount"
+    },
+    "equity": {
+      "description": "Total equity at the end of the current reporting period (Danish: 'Egenkapital i alt'). Can be negative.",
+      "$ref": "#/$defs/amount"
+    },
+    "total_assets": {
+      "description": "Total assets at the end of the current reporting period (Danish: 'Aktiver i alt' or 'Balancesum').",
+      "$ref": "#/$defs/amount"
+    },
+    "gross_profit": {
+      "description": "Gross profit or loss for the current reporting period (Danish: 'Bruttofortjeneste', 'Bruttotab' or 'Bruttoresultat'). Negative for a gross loss.",
+      "$ref": "#/$defs/amount"
+    },
+    "cash": {
+      "description": "Cash and cash equivalents at the end of the current reporting period (Danish: 'Likvide beholdninger').",
+      "$ref": "#/$defs/amount"
+    },
+    "short_term_liabilities": {
+      "description": "Total short-term liabilities other than provisions at the end of the current reporting period (Danish: 'Kortfristede gældsforpligtelser i alt').",
+      "$ref": "#/$defs/amount"
+    },
+    "avg_employees": {
+      "description": "Average number of full-time employees in the current reporting period (Danish: 'Gennemsnitligt antal ansatte' or 'Gennemsnitligt antal heltidsansatte'). status 'disclosed' = the number is stated. 'exempt' = the report states that it uses the exemption from disclosing the number of employees. 'not_stated' = the number is not stated and no exemption is mentioned.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "value",
+        "evidence"
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "enum": [
+            "disclosed",
+            "exempt",
+            "not_stated"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "auditor_assistance": {
+      "description": "Type of auditor involvement. 'audit' = 'Revisionspåtegning' (auditor's report on audited financial statements). 'extended_review' = 'Erklæring om udvidet gennemgang' (Danish extended review for class B companies: a review plus extra required procedures). 'review' = review statement ('erklæring om review'). 'compilation' = compilation or other statement without assurance ('erklæring om opstilling', 'Andre erklæringer uden sikkerhed'). 'none' = no auditor assistance ('Ingen bistand', or the report states that the financial statements are exempted from audit and no auditor statement is included).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "audit",
+            "extended_review",
+            "review",
+            "compilation",
+            "none"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "going_concern_uncertainty": {
+      "description": "Does the report describe a material uncertainty about the company's ability to continue as a going concern (Danish: 'fortsat drift', 'væsentlig usikkerhed vedrørende fortsat drift')? Answer 'yes' only if continued operation is described as uncertain or conditional on something, for example continued bank financing or support from owners. A plain statement that the report is prepared on a going concern basis without any uncertainty is 'no'.",
+      "$ref": "#/$defs/yes_no"
+    },
+    "assets_pledged": {
+      "description": "Does the report state that assets are pledged or provided as security, for example a mortgage, a company charge ('virksomhedspant'), or security for bank debt (Danish: 'pant', 'pantsætning', 'sikkerhedsstillelse')?",
+      "$ref": "#/$defs/yes_no"
+    },
+    "pledge_amounts": {
+      "description": "Every pledge or security amount stated in the report, one entry per amount, for example the nominal amount of a company charge. Empty list if no amount is stated or nothing is pledged.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/amount"
+      }
+    },
+    "lease_obligation": {
+      "description": "Does the report disclose lease or rental obligations, for example for premises, offices, warehouses, vehicles or equipment (Danish: 'leje', 'lejeforpligtelser', 'leasingforpligtelser')? Do not count joint taxation liability ('sambeskatning', joint and several liability for group corporation tax) or other contingent liabilities that are not leases.",
+      "$ref": "#/$defs/yes_no"
+    },
+    "annual_lease_amount": {
+      "description": "Annual lease or rent payment stated in the report. Null if no annual amount is stated.",
+      "$ref": "#/$defs/amount"
+    },
+    "operating_status": {
+      "description": "Operating status of the company in the current period, judged from the whole report. 'active' = normal business activity. 'holding_only' = the company only owns shares in other companies or investments and has no other business activity of its own. 'dormant' = no or almost no activity (for example 'ingen aktivitet', 'stillestående'). 'winding_down' = the company is being closed, liquidated or plans to close.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "active",
+            "holding_only",
+            "dormant",
+            "winding_down"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "funding_dependency": {
+      "description": "Sources of funding that the report says the company depends on to continue operating. 'bank' = bank credit facilities or loans. 'owner_or_parent' = support from owners, shareholders or a parent company. 'public_support' = government support or compensation schemes. List one entry per source, each with its own evidence sentence. If the report mentions no such dependency, return a single entry with item 'none_mentioned' and evidence null.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item",
+          "evidence"
+        ],
+        "properties": {
+          "item": {
+            "type": "string",
+            "enum": [
+              "bank",
+              "owner_or_parent",
+              "public_support",
+              "none_mentioned"
+            ]
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "risk_factors": {
+      "description": "Risks that the report explicitly mentions. 'liquidity' = cash, financing or liquidity risk. 'demand_or_external_shock' = falling demand or revenue, or an external shock such as a pandemic. 'customer_concentration' = dependence on few customers. 'cost_increase' = rising costs of inputs, materials, energy or wages. 'key_person' = dependence on key people. 'regulation' = legal or regulatory risk. List one entry per risk, each with its own evidence sentence. If the report mentions no risks, return a single entry with item 'none_mentioned' and evidence null.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item",
+          "evidence"
+        ],
+        "properties": {
+          "item": {
+            "type": "string",
+            "enum": [
+              "liquidity",
+              "demand_or_external_shock",
+              "customer_concentration",
+              "cost_increase",
+              "key_person",
+              "regulation",
+              "none_mentioned"
+            ]
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "outlook": {
+      "description": "Management's expectations for the next period (Danish: 'forventet udvikling', 'forventninger til fremtiden'). 'not_stated' if the report contains no expectations.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "positive",
+            "neutral",
+            "negative",
+            "not_stated"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "description": "One sentence or table row copied exactly from the report text that supports the answer. Null only when the answer is null, 'not_disclosed', 'no', 'none_mentioned' or 'not_stated' and nothing in the text supports it.",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "amount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "as_shown",
+        "scale",
+        "evidence"
+      ],
+      "properties": {
+        "as_shown": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "The number exactly as written in the report, including any minus sign or parentheses, for example '-370.198' or '(1.000)'. Do not convert it. Null if the value is not stated."
+        },
+        "scale": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "units",
+            "thousands",
+            "millions",
+            "billions",
+            null
+          ],
+          "description": "The unit stated for this number in the table heading or the sentence. 'units' = kr. or DKK, 'thousands' = t.kr., tkr. or DKK '000, 'millions' = mio. kr., m or million, 'billions' = mia. kr., bn or billion. Null if the value is not stated."
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "yes_no": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "enum": [
+            "yes",
+            "no"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    }
+  }
+}

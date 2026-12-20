@@ -72,3 +72,12 @@ DATA/prep/*
 !DATA/prep/.gitkeep
 DATA/logs/*
 !DATA/logs/.gitkeep
+
+# ===== testing_20_more: data kept local like DATA/ (sample list and hand judgments kept) =====
+testing_20_more/DATA/*
+!testing_20_more/DATA/sample_long.csv
+!testing_20_more/DATA/manual/
+!testing_20_more/DATA/manual/xbrl_text_judgments.csv
+
+
+*.xlsx
