@@ -1,7 +1,5 @@
 # Extracting information from Danish annual reports with LLMs
 
-# Extracting information from Danish annual reports with LLMs
-
 Can a language model on my own computer read company reports reliably, so that nothing has to be sent to a cloud service?
 
 I gave a local model (Qwen3.8 27B, on a machine with 32 GB of memory) 110 real annual reports from the Danish Business Authority. It answered the same 17 questions about each one, with a quote as evidence. I compared the answers with the figures the companies filed and with a cloud model (Claude Opus 5.5).
